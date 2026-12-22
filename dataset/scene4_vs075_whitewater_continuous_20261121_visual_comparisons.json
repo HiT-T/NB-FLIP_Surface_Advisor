@@ -1,0 +1,673 @@
+{
+  "run_id": "S04_continuous_whitewater_20261121",
+  "scene_id": "S04",
+  "frame_range": [
+    31,
+    60
+  ],
+  "frame_count": 30,
+  "voxel_scale": 0.75,
+  "actual_voxel_size": 0.001125,
+  "material": "/mat/whitewater",
+  "simulation_input": "User-reported new continuous simulation, separate from the domain-switch run.",
+  "variant_labels": {
+    "A": "A | Polygon adt 0",
+    "B": "B | Polygon adt 0.005",
+    "C": "C | Polygon adt 0.020",
+    "D": "D | VDB method 0",
+    "E": "E | VDB method 1"
+  },
+  "single_material": true,
+  "matching_render_settings": "User-confirmed; current saved bindings inspected read-only.",
+  "observations": {
+    "BA": {
+      "left": "B",
+      "reference": "A",
+      "items": [
+        {
+          "item": "Sheet bends, openings and narrow links",
+          "item_zh": "液片弯折、孔洞与窄连接",
+          "observation": "Main bends, holes and narrow links remain matchable; no clear B-only structural omission confirmed.",
+          "observation_zh": "主要弯折、孔洞及窄连接位置接近，未确认B独有的明显结构缺失。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "液丝、分叉与分离液滴",
+          "observation": "Main strands, branches and drops correspond. Complete retention of the smallest subpixel structures is undetermined.",
+          "observation_zh": "主要液丝、分叉与液滴可对应；最细小、亚像素结构是否完全保留，无法判断。"
+        },
+        {
+          "item": "Highlights, local shading and faceting",
+          "item_zh": "高光、局部明暗与面片感",
+          "observation": "Fine highlights and shading boundaries differ visibly in enlarged central crops at 52 and 60; no clear new large facets.",
+          "observation_zh": "中央弯折处的细碎高光、亮暗边界有可辨变化，52、60帧放大时较易比较；未见明显新增大面片。"
+        },
+        {
+          "item": "Temporal changes and structural visibility",
+          "item_zh": "连续帧中的突兀跳变或结构消失",
+          "observation": "No B-only abrupt structural disappearance localized in 31-60. Moving bright points do not establish geometric flicker.",
+          "observation_zh": "31–60帧未定位到B独有的突兀结构消失；局部亮点随帧变化，不能据此认定几何闪烁。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Viable Polygon candidate for this view; principal structures remain, but highlights are not identical to A.",
+          "observation_zh": "可作为当前镜头的Polygon候选；保留主要结构，但不能称与A的高光完全一致。"
+        }
+      ]
+    },
+    "CA": {
+      "left": "C",
+      "reference": "A",
+      "items": [
+        {
+          "item": "Sheet bends, openings and narrow links",
+          "item_zh": "液片弯折、孔洞与窄连接",
+          "observation": "Main bends, holes and links correspond; small rim changes do not confirm gross hole closure or missing bridges.",
+          "observation_zh": "主要弯折、孔洞和连接仍可对应；局部边缘略变，未确认明显的孔洞闭合或液桥整体丢失。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "液丝、分叉与分离液滴",
+          "observation": "Main strands, branches and drops remain visible. No extensive detail loss confirmed; subpixel retention is undetermined.",
+          "observation_zh": "主要液丝、分叉与液滴仍可辨；未确认成片细节丢失，最细结构的完整保留无法判断。"
+        },
+        {
+          "item": "Highlights, local shading and faceting",
+          "item_zh": "高光、局部明暗与面片感",
+          "observation": "Highlight shifts and merged fine shading exceed B, especially in central crops at 52 and 57-60. Image changes are not negligible.",
+          "observation_zh": "高光位置、细碎明暗与局部平滑合并比B更明显；52、57–60帧中央弯折处较易辨认，不能再写成几乎无图像变化。"
+        },
+        {
+          "item": "Temporal changes and structural visibility",
+          "item_zh": "连续帧中的突兀跳变或结构消失",
+          "observation": "No clear C-only break or abrupt structural disappearance localized. Bright-spot changes at 57-60 do not establish abnormal topology changes.",
+          "observation_zh": "未定位到C独有的明确断裂或突兀结构消失；57–60帧亮斑变化较多，尚不足以判为异常拓扑跳变。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Lowest-cost candidate when local highlight changes are acceptable and principal visible structures are the priority. Compare B when matching A is important.",
+          "observation_zh": "在允许局部高光变化、主要关注可见结构时可接受且成本最低；若需贴近A的局部外观，应优先比较B。"
+        }
+      ]
+    },
+    "AD": {
+      "left": "A",
+      "reference": "D",
+      "items": [
+        {
+          "item": "Sheet bends, openings and narrow links",
+          "item_zh": "整体轮廓与液片弯折",
+          "observation": "Principal contours and arc-shaped bends correspond. Dark VDB shading reduces sheet visibility without establishing missing geometry.",
+          "observation_zh": "主要外轮廓与弧形弯折位置接近；VDB暗面使局部液片不易看清，不等于已经确认液片缺失。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "开口边缘、细连接、液丝与液滴",
+          "observation": "Principal openings, links, strands and drops correspond. Visibility against black differs; superior geometric retention is undetermined.",
+          "observation_zh": "主要开口、窄连接、液丝和液滴可对应；暗背景中的细结构显著性不同，无法判定谁保留更多几何。"
+        },
+        {
+          "item": "Highlights, local shading and faceting",
+          "item_zh": "褶皱处的高光与局部明暗",
+          "observation": "A is broadly bright while D has dark sheet interiors and bright bands. The lower sheet at 31 is an obvious example; central/lower differences persist through 31-60. m0 bright points are relatively fragmented.",
+          "observation_zh": "A的液片整体偏亮白，D呈暗底和亮带；31帧下段最直观，中央及下段差异贯穿31–60帧。m0亮点较碎。"
+        },
+        {
+          "item": "Temporal changes and structural visibility",
+          "item_zh": "连续帧中的突兀跳变或面片感",
+          "observation": "No clear A-only or D-only abnormal face flip localized. Lower-sheet contrast persists across 31-40 rather than appearing as a single-frame flash. Bright-point changes do not establish geometric instability.",
+          "observation_zh": "未定位到A或D独有的明确异常翻面；31–40帧下段明暗反差持续存在，不是单帧闪烁。细碎亮点的时间变化不能直接判作几何不稳定。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Appearance is not equivalent. VDB is not a close-appearance substitute for a bright Polygon-sheet target. It can be another candidate if its dark-interior/bright-band look is acceptable; accuracy is undetermined.",
+          "observation_zh": "两者外观不等价：若目标是Polygon的亮白液片，VDB不能直接作为外观相近的替代；若接受暗底加亮带的效果，VDB可列为另一外观候选，准确性优劣未定。"
+        }
+      ]
+    },
+    "BD": {
+      "left": "B",
+      "reference": "D",
+      "items": [
+        {
+          "item": "Sheet bends, openings and narrow links",
+          "item_zh": "整体轮廓与液片弯折",
+          "observation": "Principal contours and arc-shaped bends correspond. Dark VDB shading reduces sheet visibility without establishing missing geometry.",
+          "observation_zh": "主要外轮廓与弧形弯折位置接近；VDB暗面使局部液片不易看清，不等于已经确认液片缺失。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "开口边缘、细连接、液丝与液滴",
+          "observation": "Principal openings, links, strands and drops correspond. Visibility against black differs; superior geometric retention is undetermined.",
+          "observation_zh": "主要开口、窄连接、液丝和液滴可对应；暗背景中的细结构显著性不同，无法判定谁保留更多几何。"
+        },
+        {
+          "item": "Highlights, local shading and faceting",
+          "item_zh": "褶皱处的高光与局部明暗",
+          "observation": "B is broadly bright while D has dark sheet interiors and bright bands. The lower sheet at 31 is an obvious example; central/lower differences persist through 31-60. m0 bright points are relatively fragmented.",
+          "observation_zh": "B的液片整体偏亮白，D呈暗底和亮带；31帧下段最直观，中央及下段差异贯穿31–60帧。m0亮点较碎。"
+        },
+        {
+          "item": "Temporal changes and structural visibility",
+          "item_zh": "连续帧中的突兀跳变或面片感",
+          "observation": "No clear B-only or D-only abnormal face flip localized. Lower-sheet contrast persists across 31-40 rather than appearing as a single-frame flash. Bright-point changes do not establish geometric instability.",
+          "observation_zh": "未定位到B或D独有的明确异常翻面；31–40帧下段明暗反差持续存在，不是单帧闪烁。细碎亮点的时间变化不能直接判作几何不稳定。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Appearance is not equivalent. VDB is not a close-appearance substitute for a bright Polygon-sheet target. It can be another candidate if its dark-interior/bright-band look is acceptable; accuracy is undetermined.",
+          "observation_zh": "两者外观不等价：若目标是Polygon的亮白液片，VDB不能直接作为外观相近的替代；若接受暗底加亮带的效果，VDB可列为另一外观候选，准确性优劣未定。"
+        }
+      ]
+    },
+    "CD": {
+      "left": "C",
+      "reference": "D",
+      "items": [
+        {
+          "item": "Sheet bends, openings and narrow links",
+          "item_zh": "整体轮廓与液片弯折",
+          "observation": "Principal contours and arc-shaped bends correspond. Dark VDB shading reduces sheet visibility without establishing missing geometry.",
+          "observation_zh": "主要外轮廓与弧形弯折位置接近；VDB暗面使局部液片不易看清，不等于已经确认液片缺失。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "开口边缘、细连接、液丝与液滴",
+          "observation": "C also has decimation-related local rim and highlight changes. Principal openings, links, strands and drops correspond. Visibility against black differs; superior geometric retention is undetermined.",
+          "observation_zh": "C的局部边缘及高光另有减面变化；主要开口、窄连接、液丝和液滴可对应；暗背景中的细结构显著性不同，无法判定谁保留更多几何。"
+        },
+        {
+          "item": "Highlights, local shading and faceting",
+          "item_zh": "褶皱处的高光与局部明暗",
+          "observation": "C is broadly bright while D has dark sheet interiors and bright bands. The lower sheet at 31 is an obvious example; central/lower differences persist through 31-60. m0 bright points are relatively fragmented.",
+          "observation_zh": "C的液片整体偏亮白，D呈暗底和亮带；31帧下段最直观，中央及下段差异贯穿31–60帧。m0亮点较碎。"
+        },
+        {
+          "item": "Temporal changes and structural visibility",
+          "item_zh": "连续帧中的突兀跳变或面片感",
+          "observation": "No clear C-only or D-only abnormal face flip localized. Lower-sheet contrast persists across 31-40 rather than appearing as a single-frame flash. Bright-point changes do not establish geometric instability.",
+          "observation_zh": "未定位到C或D独有的明确异常翻面；31–40帧下段明暗反差持续存在，不是单帧闪烁。细碎亮点的时间变化不能直接判作几何不稳定。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Appearance is not equivalent. VDB is not a close-appearance substitute for a bright Polygon-sheet target. It can be another candidate if its dark-interior/bright-band look is acceptable; accuracy is undetermined.",
+          "observation_zh": "两者外观不等价：若目标是Polygon的亮白液片，VDB不能直接作为外观相近的替代；若接受暗底加亮带的效果，VDB可列为另一外观候选，准确性优劣未定。"
+        }
+      ]
+    },
+    "AE": {
+      "left": "A",
+      "reference": "E",
+      "items": [
+        {
+          "item": "Sheet bends, openings and narrow links",
+          "item_zh": "整体轮廓与液片弯折",
+          "observation": "Principal contours and arc-shaped bends correspond. Dark VDB shading reduces sheet visibility without establishing missing geometry.",
+          "observation_zh": "主要外轮廓与弧形弯折位置接近；VDB暗面使局部液片不易看清，不等于已经确认液片缺失。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "开口边缘、细连接、液丝与液滴",
+          "observation": "Principal openings, links, strands and drops correspond. Visibility against black differs; superior geometric retention is undetermined.",
+          "observation_zh": "主要开口、窄连接、液丝和液滴可对应；暗背景中的细结构显著性不同，无法判定谁保留更多几何。"
+        },
+        {
+          "item": "Highlights, local shading and faceting",
+          "item_zh": "褶皱处的高光与局部明暗",
+          "observation": "A is broadly bright while E has dark sheet interiors and bright bands. The lower sheet at 31 is an obvious example; central/lower differences persist through 31-60. Some m1 bands are more continuous, but the broad brightness difference remains.",
+          "observation_zh": "A的液片整体偏亮白，E呈暗底和亮带；31帧下段最直观，中央及下段差异贯穿31–60帧。m1部分亮带较连续，但大面积黑白差异仍在。"
+        },
+        {
+          "item": "Temporal changes and structural visibility",
+          "item_zh": "连续帧中的突兀跳变或面片感",
+          "observation": "No clear A-only or E-only abnormal face flip localized. Lower-sheet contrast persists across 31-40 rather than appearing as a single-frame flash. Bright-point changes do not establish geometric instability.",
+          "observation_zh": "未定位到A或E独有的明确异常翻面；31–40帧下段明暗反差持续存在，不是单帧闪烁。细碎亮点的时间变化不能直接判作几何不稳定。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Appearance is not equivalent. VDB is not a close-appearance substitute for a bright Polygon-sheet target. It can be another candidate if its dark-interior/bright-band look is acceptable; accuracy is undetermined.",
+          "observation_zh": "两者外观不等价：若目标是Polygon的亮白液片，VDB不能直接作为外观相近的替代；若接受暗底加亮带的效果，VDB可列为另一外观候选，准确性优劣未定。"
+        }
+      ]
+    },
+    "BE": {
+      "left": "B",
+      "reference": "E",
+      "items": [
+        {
+          "item": "Sheet bends, openings and narrow links",
+          "item_zh": "整体轮廓与液片弯折",
+          "observation": "Principal contours and arc-shaped bends correspond. Dark VDB shading reduces sheet visibility without establishing missing geometry.",
+          "observation_zh": "主要外轮廓与弧形弯折位置接近；VDB暗面使局部液片不易看清，不等于已经确认液片缺失。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "开口边缘、细连接、液丝与液滴",
+          "observation": "Principal openings, links, strands and drops correspond. Visibility against black differs; superior geometric retention is undetermined.",
+          "observation_zh": "主要开口、窄连接、液丝和液滴可对应；暗背景中的细结构显著性不同，无法判定谁保留更多几何。"
+        },
+        {
+          "item": "Highlights, local shading and faceting",
+          "item_zh": "褶皱处的高光与局部明暗",
+          "observation": "B is broadly bright while E has dark sheet interiors and bright bands. The lower sheet at 31 is an obvious example; central/lower differences persist through 31-60. Some m1 bands are more continuous, but the broad brightness difference remains.",
+          "observation_zh": "B的液片整体偏亮白，E呈暗底和亮带；31帧下段最直观，中央及下段差异贯穿31–60帧。m1部分亮带较连续，但大面积黑白差异仍在。"
+        },
+        {
+          "item": "Temporal changes and structural visibility",
+          "item_zh": "连续帧中的突兀跳变或面片感",
+          "observation": "No clear B-only or E-only abnormal face flip localized. Lower-sheet contrast persists across 31-40 rather than appearing as a single-frame flash. Bright-point changes do not establish geometric instability.",
+          "observation_zh": "未定位到B或E独有的明确异常翻面；31–40帧下段明暗反差持续存在，不是单帧闪烁。细碎亮点的时间变化不能直接判作几何不稳定。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Appearance is not equivalent. VDB is not a close-appearance substitute for a bright Polygon-sheet target. It can be another candidate if its dark-interior/bright-band look is acceptable; accuracy is undetermined.",
+          "observation_zh": "两者外观不等价：若目标是Polygon的亮白液片，VDB不能直接作为外观相近的替代；若接受暗底加亮带的效果，VDB可列为另一外观候选，准确性优劣未定。"
+        }
+      ]
+    },
+    "CE": {
+      "left": "C",
+      "reference": "E",
+      "items": [
+        {
+          "item": "Sheet bends, openings and narrow links",
+          "item_zh": "整体轮廓与液片弯折",
+          "observation": "Principal contours and arc-shaped bends correspond. Dark VDB shading reduces sheet visibility without establishing missing geometry.",
+          "observation_zh": "主要外轮廓与弧形弯折位置接近；VDB暗面使局部液片不易看清，不等于已经确认液片缺失。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "开口边缘、细连接、液丝与液滴",
+          "observation": "C also has decimation-related local rim and highlight changes. Principal openings, links, strands and drops correspond. Visibility against black differs; superior geometric retention is undetermined.",
+          "observation_zh": "C的局部边缘及高光另有减面变化；主要开口、窄连接、液丝和液滴可对应；暗背景中的细结构显著性不同，无法判定谁保留更多几何。"
+        },
+        {
+          "item": "Highlights, local shading and faceting",
+          "item_zh": "褶皱处的高光与局部明暗",
+          "observation": "C is broadly bright while E has dark sheet interiors and bright bands. The lower sheet at 31 is an obvious example; central/lower differences persist through 31-60. Some m1 bands are more continuous, but the broad brightness difference remains.",
+          "observation_zh": "C的液片整体偏亮白，E呈暗底和亮带；31帧下段最直观，中央及下段差异贯穿31–60帧。m1部分亮带较连续，但大面积黑白差异仍在。"
+        },
+        {
+          "item": "Temporal changes and structural visibility",
+          "item_zh": "连续帧中的突兀跳变或面片感",
+          "observation": "No clear C-only or E-only abnormal face flip localized. Lower-sheet contrast persists across 31-40 rather than appearing as a single-frame flash. Bright-point changes do not establish geometric instability.",
+          "observation_zh": "未定位到C或E独有的明确异常翻面；31–40帧下段明暗反差持续存在，不是单帧闪烁。细碎亮点的时间变化不能直接判作几何不稳定。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Appearance is not equivalent. VDB is not a close-appearance substitute for a bright Polygon-sheet target. It can be another candidate if its dark-interior/bright-band look is acceptable; accuracy is undetermined.",
+          "observation_zh": "两者外观不等价：若目标是Polygon的亮白液片，VDB不能直接作为外观相近的替代；若接受暗底加亮带的效果，VDB可列为另一外观候选，准确性优劣未定。"
+        }
+      ]
+    }
+  },
+  "vdb_method_comparison": {
+    "observation": "D and E have similar principal structures and broad dark interiors. In enlarged crops at 31, 48 and 60, some E fold bands, strand rims and upper bright patches are more continuous; D bright points are more fragmented. E retains some grain. Method 1 does not reproduce the broadly bright Polygon sheet or establish additional structure or better geometric temporal stability. Closeness to Polygon is not a quality criterion.",
+    "observation_zh": "D、E的主要结构和大面积暗面接近。31、48、60帧放大时，E在部分弯折亮带、液丝边缘和顶部亮斑上更连续，D的细亮点较碎；E仍保留一些颗粒感。method 1没有把下段暗液片变成Polygon的亮白外观，也未确认增加了可见结构或改善了几何时间稳定性。不能把“更接近Polygon”作为method 1是否更好的判据。"
+  },
+  "review_windows": [
+    {
+      "frames": [
+        31,
+        35
+      ],
+      "rect": [
+        420,
+        780,
+        1020,
+        1200
+      ],
+      "note": "Broad lower sheet: Polygon is bright while both VDB methods are dark. Principal rims and holes still correspond."
+    },
+    {
+      "frames": [
+        48,
+        52
+      ],
+      "rect": [
+        400,
+        400,
+        1000,
+        1000
+      ],
+      "note": "Central folds and right links: separate highlight changes from opening or bridge loss."
+    },
+    {
+      "frames": [
+        57,
+        60
+      ],
+      "rect": [
+        450,
+        400,
+        1000,
+        1150
+      ],
+      "note": "Fine Polygon highlight differences and local shading merges become easier to compare. D/E remain visibly different from all Polygons."
+    }
+  ],
+  "metric_comparisons": {
+    "BA": {
+      "left": "B",
+      "right": "A",
+      "role": "requested",
+      "regions": {
+        "fluid_context": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.8860073056870187,
+          "mean_mae_rgb_8bit": 6.956196406806104,
+          "minimum_frame_ssim": 0.8546251870170917,
+          "minimum_ssim_frame": 60,
+          "maximum_frame_mae": 8.905102384086588,
+          "maximum_mae_frame": 60
+        },
+        "folded_core": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.7948309816046056,
+          "mean_mae_rgb_8bit": 12.602443033854167,
+          "minimum_frame_ssim": 0.7602673405994032,
+          "minimum_ssim_frame": 60,
+          "maximum_frame_mae": 14.859421657986111,
+          "maximum_mae_frame": 60
+        },
+        "edge_breakup": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.9123985065760537,
+          "mean_mae_rgb_8bit": 7.101642983386356,
+          "minimum_frame_ssim": 0.8920857444196703,
+          "minimum_ssim_frame": 52,
+          "maximum_frame_mae": 8.544409685401202,
+          "maximum_mae_frame": 52
+        }
+      }
+    },
+    "CA": {
+      "left": "C",
+      "right": "A",
+      "role": "requested",
+      "regions": {
+        "fluid_context": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.8452913404890371,
+          "mean_mae_rgb_8bit": 8.444460338355029,
+          "minimum_frame_ssim": 0.8073622061320336,
+          "minimum_ssim_frame": 60,
+          "maximum_frame_mae": 10.64900870264736,
+          "maximum_mae_frame": 60
+        },
+        "folded_core": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.7194264163323119,
+          "mean_mae_rgb_8bit": 15.295812065972225,
+          "minimum_frame_ssim": 0.681807569078515,
+          "minimum_ssim_frame": 57,
+          "maximum_frame_mae": 17.70076171875,
+          "maximum_mae_frame": 60
+        },
+        "edge_breakup": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.8748024841373255,
+          "mean_mae_rgb_8bit": 8.870239366089313,
+          "minimum_frame_ssim": 0.8501693875163974,
+          "minimum_ssim_frame": 52,
+          "maximum_frame_mae": 10.463379285966774,
+          "maximum_mae_frame": 52
+        }
+      }
+    },
+    "AD": {
+      "left": "A",
+      "right": "D",
+      "role": "requested",
+      "regions": {
+        "fluid_context": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.48908331648026837,
+          "mean_mae_rgb_8bit": 45.60428468870362,
+          "minimum_frame_ssim": 0.46075787601914,
+          "minimum_ssim_frame": 60,
+          "maximum_frame_mae": 51.41349787918678,
+          "maximum_mae_frame": 34
+        },
+        "folded_core": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.1845164497230352,
+          "mean_mae_rgb_8bit": 74.17276511863427,
+          "minimum_frame_ssim": 0.17325342382501305,
+          "minimum_ssim_frame": 35,
+          "maximum_frame_mae": 83.35318793402777,
+          "maximum_mae_frame": 31
+        },
+        "edge_breakup": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.529972347551275,
+          "mean_mae_rgb_8bit": 41.29062925650995,
+          "minimum_frame_ssim": 0.4870104248740128,
+          "minimum_ssim_frame": 48,
+          "maximum_frame_mae": 46.198829975256274,
+          "maximum_mae_frame": 48
+        }
+      }
+    },
+    "BD": {
+      "left": "B",
+      "right": "D",
+      "role": "requested",
+      "regions": {
+        "fluid_context": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.48915626160803494,
+          "mean_mae_rgb_8bit": 45.57171596947979,
+          "minimum_frame_ssim": 0.46060742548157185,
+          "minimum_ssim_frame": 60,
+          "maximum_frame_mae": 51.35313368436449,
+          "maximum_mae_frame": 34
+        },
+        "folded_core": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.18451419300283825,
+          "mean_mae_rgb_8bit": 74.10219288917824,
+          "minimum_frame_ssim": 0.17213453257041847,
+          "minimum_ssim_frame": 35,
+          "maximum_frame_mae": 83.36331922743055,
+          "maximum_mae_frame": 31
+        },
+        "edge_breakup": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.5300278380241603,
+          "mean_mae_rgb_8bit": 41.277524508071174,
+          "minimum_frame_ssim": 0.48663401428130093,
+          "minimum_ssim_frame": 48,
+          "maximum_frame_mae": 46.165706963591376,
+          "maximum_mae_frame": 48
+        }
+      }
+    },
+    "CD": {
+      "left": "C",
+      "right": "D",
+      "role": "requested",
+      "regions": {
+        "fluid_context": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.488411384874235,
+          "mean_mae_rgb_8bit": 45.49009464433719,
+          "minimum_frame_ssim": 0.45906908040499866,
+          "minimum_ssim_frame": 60,
+          "maximum_frame_mae": 51.25054848617815,
+          "maximum_mae_frame": 34
+        },
+        "folded_core": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.1831724607062562,
+          "mean_mae_rgb_8bit": 73.93408528645836,
+          "minimum_frame_ssim": 0.1712561149282351,
+          "minimum_ssim_frame": 35,
+          "maximum_frame_mae": 83.12174370659723,
+          "maximum_mae_frame": 31
+        },
+        "edge_breakup": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.5296598101269808,
+          "mean_mae_rgb_8bit": 41.223372923294455,
+          "minimum_frame_ssim": 0.4846859980883882,
+          "minimum_ssim_frame": 49,
+          "maximum_frame_mae": 46.16215093672676,
+          "maximum_mae_frame": 48
+        }
+      }
+    },
+    "AE": {
+      "left": "A",
+      "right": "E",
+      "role": "requested",
+      "regions": {
+        "fluid_context": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.4827159085500393,
+          "mean_mae_rgb_8bit": 46.363629345229384,
+          "minimum_frame_ssim": 0.4549287440230401,
+          "minimum_ssim_frame": 60,
+          "maximum_frame_mae": 52.14692408951294,
+          "maximum_mae_frame": 34
+        },
+        "folded_core": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.18005115628400845,
+          "mean_mae_rgb_8bit": 75.32014973958333,
+          "minimum_frame_ssim": 0.16911771492535427,
+          "minimum_ssim_frame": 35,
+          "maximum_frame_mae": 84.41041666666666,
+          "maximum_mae_frame": 31
+        },
+        "edge_breakup": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.518858584931958,
+          "mean_mae_rgb_8bit": 42.27003128313891,
+          "minimum_frame_ssim": 0.4730570136351801,
+          "minimum_ssim_frame": 48,
+          "maximum_frame_mae": 47.323199010250974,
+          "maximum_mae_frame": 48
+        }
+      }
+    },
+    "BE": {
+      "left": "B",
+      "right": "E",
+      "role": "requested",
+      "regions": {
+        "fluid_context": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.4830961972476427,
+          "mean_mae_rgb_8bit": 46.32158773341134,
+          "minimum_frame_ssim": 0.4550713122836006,
+          "minimum_ssim_frame": 60,
+          "maximum_frame_mae": 52.07147798742138,
+          "maximum_mae_frame": 34
+        },
+        "folded_core": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.18039541244531646,
+          "mean_mae_rgb_8bit": 75.23336295572916,
+          "minimum_frame_ssim": 0.1679571489964031,
+          "minimum_ssim_frame": 35,
+          "maximum_frame_mae": 84.41112521701389,
+          "maximum_mae_frame": 31
+        },
+        "edge_breakup": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.5194263891554598,
+          "mean_mae_rgb_8bit": 42.243247496170625,
+          "minimum_frame_ssim": 0.4740827258856323,
+          "minimum_ssim_frame": 48,
+          "maximum_frame_mae": 47.28761223047013,
+          "maximum_mae_frame": 48
+        }
+      }
+    },
+    "CE": {
+      "left": "C",
+      "right": "E",
+      "role": "requested",
+      "regions": {
+        "fluid_context": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.4826896287226177,
+          "mean_mae_rgb_8bit": 46.2228490322266,
+          "minimum_frame_ssim": 0.4538261041820361,
+          "minimum_ssim_frame": 60,
+          "maximum_frame_mae": 51.957464531227146,
+          "maximum_mae_frame": 34
+        },
+        "folded_core": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.1794825120856779,
+          "mean_mae_rgb_8bit": 75.04138266782407,
+          "minimum_frame_ssim": 0.1691084620970394,
+          "minimum_ssim_frame": 35,
+          "maximum_frame_mae": 84.14620551215278,
+          "maximum_mae_frame": 31
+        },
+        "edge_breakup": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.5192813436586039,
+          "mean_mae_rgb_8bit": 42.161053611405684,
+          "minimum_frame_ssim": 0.47243581726895123,
+          "minimum_ssim_frame": 48,
+          "maximum_frame_mae": 47.314642983386356,
+          "maximum_mae_frame": 48
+        }
+      }
+    }
+  },
+  "analysis": [
+    {
+      "question_zh": "正式帧段里形成了哪些结构，主要分布在哪些区域？",
+      "finding_zh": "中央有连续排列、随时间变化的弧形液片弯折；上部及两侧有网状液丝、分叉、开口和窄连接，外缘有分离液滴。31–40帧下段仍有较连贯的液片，随后开口与网状结构更明显。复杂程度在画面中分布不均，不能描述成全表面都是同等密集的细液丝。",
+      "finding": "The central region contains evolving arc-shaped folded sheets. Upper and lateral regions contain web-like strands, branches, openings and narrow links; detached drops occur at the perimeter. A broad lower sheet persists in early frames before more openings appear. Complexity is spatially uneven."
+    },
+    {
+      "question_zh": "相对adt0，adt0.005和adt0.020各减少多少面数、缓存及渲染时间？是否有可见损失？",
+      "finding_zh": "B相对A：第60帧面数减少16.2%，30帧缓存减少20.1%，渲染减少7.6%（648→599秒），几何处理减少17.9%。C相对A：面数减少45.2%，缓存减少49.2%，渲染减少21.0%（648→512秒），几何处理减少30.9%。主要可见结构未发现明确的大范围缺失，但局部外观并非无损：52、57–60帧中央弯折的高光位置、细碎明暗和局部合并可辨，C更明显。面数比例只代表第60帧；缓存和时间对应31–60帧。",
+      "finding": "Relative to A, B reduces frame60 faces by 16.2%, reported cache by 20.1%, rendering by 7.6%, processing by 17.9%. C reduces these by 45.2%, 49.2%, 21.0% and 30.9%. No clear gross structural omission was confirmed, but native crops at 52 and 57-60 show highlight shifts and merged fine shading, especially for C. Face percentages describe frame60 only."
+    },
+    {
+      "question_zh": "哪些Polygon设置的画面可以接受？adt0的额外几何是否带来值得保留的改善？",
+      "finding_zh": "若以主要轮廓、孔洞和液丝可辨为要求，A、B、C均可列为候选。B是成本与接近A局部外观之间的折中；C适合允许高光变化、优先节省成本的情况。A保留了不同的细碎高光分布，但没有显示出B、C明显缺失的主体结构。本轮不足以证明A的额外几何具有当前镜头必须保留的视觉收益，也不宜再把C描述为几乎没有图像变化。",
+      "finding": "A/B/C are candidates if principal visible structures are the criterion. B offers a compromise in retaining local appearance closer to A; C costs least if local highlight changes are acceptable. A has different fine highlight patterns without an established essential structural benefit. C is not image-identical to A."
+    },
+    {
+      "question_zh": "各Polygon与VDB的差异涉及结构、明暗、连续帧表现，还是暂时无法确定原因？",
+      "finding_zh": "最确定的是持续、显著的明暗与反射折射外观差异，而不是已经证实的拓扑损失。31帧Polygon下段亮、VDB下段暗，在后续帧中仍有对应反差。adt0与两种VDB也明显不同，因此不能主要归咎于提高Adaptivity。method 1未消除反差。当前保存HIP中四个渲染对象都绑定/mat/whitewater，其Transmission=1、IOR=1.333、Roughness=0.02；这支持“不是单纯漏绑对象材质”的检查，但不能替代每次渲染的最终材质、法线、交点和光路诊断。本轮没有完成这些因果隔离，不能直接判Polygon过度平滑或VDB渲染错误。",
+      "finding": "The strongest finding is persistent shading/appearance non-equivalence. At 31, Polygon is bright and both VDB methods dark over corresponding lower-sheet regions, with differences continuing later. A versus D/E is also very different, so increasing Adaptivity is not a sufficient explanation. Current saved objects share /mat/whitewater; no per-render final-USD, normal, intersection or light-path diagnosis was performed. Cause and physical accuracy remain undetermined."
+    },
+    {
+      "question_zh": "VDB method 1相对method 0改善了什么，增加多少渲染时间？",
+      "finding_zh": "m1部分弯折亮带及液丝边缘更连续，m0的亮点较碎；改善是局部的，大面积暗面仍在。总渲染由1001秒增至1226秒，多225秒，即3分45秒、22.5%。D、E共用几何，method变化不增加这份缓存。尚未确认几何保留或时间稳定性的额外优势。",
+      "finding": "Method1 makes some local fold bands and strand rims more continuous; it does not remove the dark sheet interiors or establish added structure or temporal stability. Rendering increases from 1001 to 1226 seconds, +225 seconds (+22.5%). Geometry cache is shared."
+    },
+    {
+      "question_zh": "直接VDB是否提供了足以抵偿额外成本的收益，或在某项成本上更有优势？",
+      "finding_zh": "VDB有明确的几何处理时间优势：1404秒，分别比A、B、C少38.6%、25.2%、11.1%。但其缓存为3.85 GB，超过全部Polygon候选，m0/m1渲染也更慢。处理加渲染的报告时间之和分别为A 48:54、B 41:15、C 34:51、D 40:05、E 43:50；因此m0总和比B短1分10秒、比A也短，不能说VDB所有成本都更高；C仍是本轮该总和最低且缓存最少的候选。VDB提供的是明显不同的外观，尚未证明它在当前镜头具有足以抵偿额外缓存和较长渲染的质量优势。若目标改为这种外观或只关注几何处理速度，选择可能不同。峰值RAM、显存未测，不从磁盘缓存推断。",
+      "finding": "VDB processing takes 1404 seconds: 38.6%, 25.2% and 11.1% less than A/B/C. Its 3.85 GB cache is larger than every Polygon cache and both renders take longer. Reported processing-plus-render sums are A2934, B2475, C2091, D2405, E2630 seconds. D is 70 seconds below B, so VDB is not more expensive in every measure; C has the smallest sum and cache. No required visual-quality benefit has been established. Appearance preference could change the choice. RAM/VRAM were not measured."
+    }
+  ],
+  "acceptability_scope": "Conditional on target appearance, current view, material, MP4 and frames31-60; no physical-truth ranking or proof of geometric losslessness.",
+  "evidence": {
+    "metric_protocol": "analysis/scene4_v075_whitewater_continuous_20261121/metrics_summary.json",
+    "frame_metrics": "analysis/scene4_v075_whitewater_continuous_20261121/frame_metrics.csv",
+    "viewer": "analysis/scene4_v075_whitewater_continuous_20261121/viewer.html",
+    "analysis_report": "analysis/scene4_v075_whitewater_continuous_20261121/REPORT.md",
+    "performance": "dataset/scene4_vs075_whitewater_continuous_20261121_results.json",
+    "copyable_record": "analysis/scene4_v075_whitewater_continuous_20261121/EXPERIMENT_RECORD.txt"
+  },
+  "comparison_to_previous_run": "Simulation input and material both changed. Differences from the old run do not isolate a material-only effect."
+}

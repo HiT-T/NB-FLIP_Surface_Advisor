@@ -1,0 +1,6 @@
+﻿variant_id,representation,polygon_adaptivity,levelset_method,voxel_scale,particle_separation,actual_voxel_size,frame_start,frame_end,frame_count,pfs_processing_seconds_reported,cache_total_gb_reported,cache_total_bytes_verified,whole_render_job_seconds_reported,geometry_count_frame,polygon_primitives_reported,polygon_points_reported,active_voxels_reported,shared_geometry_with,peak_ram_bytes,peak_vram_bytes
+A,Polygon,0,,0.75,0.0015,0.001125,31,60,30,1006,1.96,2110561864,322,60,7309004,7309274,,,,
+B,Polygon,0.005,,0.75,0.0015,0.001125,31,60,30,1009,1.67,1801486909,302,60,6273377,5833463,,,,
+C,Polygon,0.02,,0.75,0.0015,0.001125,31,60,30,862,1.08,1167768411,252,60,4135046,3654485,,,,
+D,Surface VDB,,0,0.75,0.0015,0.001125,31,60,30,842,2.41,2595668462,352,60,,,28705490,,,
+E,Surface VDB,,1,0.75,0.0015,0.001125,31,60,30,842,2.41,2595668462,391,60,,,28705490,D,,

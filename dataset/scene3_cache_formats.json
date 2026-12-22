@@ -1,0 +1,89 @@
+{
+  "scene_id": "S03",
+  "recorded_date": "2026-11-06",
+  "measurement_date": null,
+  "frame_range": [51, 80],
+  "frame_count": 30,
+  "voxel_scale": 0.75,
+  "actual_voxel_size": 0.015,
+  "provenance": {
+    "source": "User-reported Scene 3 cache-format follow-up in this conversation.",
+    "files_independently_inspected": false,
+    "size_units": "Retain the user's MB labels; exact bytes and decimal/binary convention were not supplied for this follow-up.",
+    "timing_scope": "User labels these as PFS processing times. Reconstruction and writing/compression were not independently timed or separated.",
+    "geometry_equivalence": "Same Scene 3 configurations as reported by the user; newly saved files, precision, attributes and grid values were not independently compared.",
+    "rendering": "No new-format rendering times were supplied. Do not reuse historical JSON whole-job render times as measured compressed-cache timings."
+  },
+  "identifier_note": "A/B identify Polygon geometry configurations. VDB storage formats are not rendering methods: both method 0 and method 1 can share either VDB cache format. The user's follow-up row D denotes native .vdb storage, not render candidate D (method 1).",
+  "formats": [
+    {
+      "storage_id": "polygon_adt005_bgeo_sc",
+      "geometry_variant": "A",
+      "representation": "Polygon",
+      "polygon_adaptivity": 0.005,
+      "file_format": ".bgeo.sc",
+      "pfs_processing_seconds_reported": 46,
+      "cache_total_mb_reported": 70,
+      "cache_frame_mb_range_reported": [2.24, 2.41],
+      "cache_total_bytes_verified": null,
+      "whole_render_job_seconds_reported": null,
+      "peak_ram": null,
+      "peak_vram": null
+    },
+    {
+      "storage_id": "polygon_adt0_bgeo_sc",
+      "geometry_variant": "B",
+      "representation": "Polygon",
+      "polygon_adaptivity": 0.0,
+      "file_format": ".bgeo.sc",
+      "pfs_processing_seconds_reported": 45,
+      "cache_total_mb_reported": 108,
+      "cache_frame_mb_range_reported": [3.53, 3.69],
+      "cache_total_bytes_verified": null,
+      "whole_render_job_seconds_reported": null,
+      "peak_ram": null,
+      "peak_vram": null
+    },
+    {
+      "storage_id": "vdb_bgeo_sc",
+      "geometry_variant": "C_D_shared_sdf",
+      "representation": "Surface VDB",
+      "polygon_adaptivity": null,
+      "file_format": ".bgeo.sc",
+      "pfs_processing_seconds_reported": 44,
+      "cache_total_mb_reported": 130,
+      "cache_frame_mb_range_reported": [4.23, 4.41],
+      "cache_total_bytes_verified": null,
+      "whole_render_job_seconds_reported": null,
+      "peak_ram": null,
+      "peak_vram": null
+    },
+    {
+      "storage_id": "vdb_native",
+      "geometry_variant": "C_D_shared_sdf",
+      "representation": "Surface VDB",
+      "polygon_adaptivity": null,
+      "file_format": ".vdb",
+      "pfs_processing_seconds_reported": 44,
+      "cache_total_mb_reported": 144,
+      "cache_frame_mb_range_reported": [4.71, 4.98],
+      "cache_total_bytes_verified": null,
+      "whole_render_job_seconds_reported": null,
+      "peak_ram": null,
+      "peak_vram": null
+    }
+  ],
+  "analysis": {
+    "primary_comparison_format": ".bgeo.sc",
+    "bgeo_sc_B_vs_A_cache_increase_percent": 54.2857142857,
+    "bgeo_sc_VDB_vs_A_cache_increase_percent": 85.7142857143,
+    "bgeo_sc_VDB_vs_B_cache_increase_percent": 20.3703703704,
+    "native_vdb_vs_bgeo_sc_vdb_cache_increase_percent": 10.7692307692,
+    "bgeo_sc_reduction_from_legacy_json_percent": {
+      "A": 78.7878787879,
+      "B": 80.3636363636,
+      "VDB": 73.6842105263
+    },
+    "conclusion": "The historical VDB storage advantage over Polygon adt0 applies only to the original JSON files. In this .bgeo.sc follow-up, VDB is larger than both Polygon configurations. Native .vdb is also larger than the reported .bgeo.sc VDB. No memory, render-speed or geometry-accuracy advantage is inferred from file sizes."
+  }
+}

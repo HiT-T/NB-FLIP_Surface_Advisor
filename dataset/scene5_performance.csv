@@ -1,0 +1,21 @@
+variant_id,representation,voxel_scale,expected_voxel_size,verified_vdb_voxel_size_f79,polygon_adaptivity,levelset_method,frame_start,frame_end,frame_count,geometry_frame,pfs_processing_seconds_reported,pfs_processing_seconds_upper_exclusive,render_seconds_reported,processing_plus_render_seconds,total_seconds_lower_inclusive,total_seconds_upper_exclusive,cache_total_value_reported,cache_total_unit_reported,cache_frame_min_reported,cache_frame_min_unit,cache_frame_max_reported,cache_frame_max_unit,primitives_reported,points_reported,active_voxels_reported,active_bbox_voxels_x,active_bbox_voxels_y,active_bbox_voxels_z,cache_f79_relative,video_relative
+A,Polygon,0.75,0.01125,,0.005,,71,80,10,79,8,,109,117,,,11.6,MB,1.05,MB,1.28,MB,99344,92496,,,,,A/polygon_v0.75_adt005_f79.bgeo.sc,videos/A_polygon_v0.75_adt005_f71-80.mp4
+B,Polygon,0.75,0.01125,,0.02,,71,80,10,79,8,,107,115,,,8.95,MB,827.0,KB,0.99,MB,78852,71288,,,,,B/polygon_v0.75_adt020_f79.bgeo.sc,videos/B_polygon_v0.75_adt020_f71-80.mp4
+C,Polygon,1.0,0.015,,0.005,,71,80,10,79,5,,105,110,,,7.23,MB,667.0,KB,825.0,KB,61553,58505,,,,,C/polygon_v1.00_adt005_f79.bgeo.sc,videos/C_polygon_v1.00_adt005_f71-80.mp4
+D,Surface VDB,0.75,0.01125,0.01125,,1,71,80,10,79,7,,394,401,,,17.6,MB,1.66,MB,1.89,MB,,,616881,143,151,141,D/vdb_v0.75_f79.bgeo.sc,videos/D_VDB_v0.75_m1_f71-80.mp4
+E,Surface VDB,1.0,0.015,0.015,,1,71,80,10,79,4,,423,427,,,9.92,MB,974.0,KB,1.04,MB,,,329737,109,115,108,E/vdb_v1.00_f79.bgeo.sc,videos/E_VDB_v1.00_m1_f71-80.mp4
+F,Polygon,1.0,0.015,,0.02,,71,80,10,79,4,,105,109,,,5.85,MB,537.0,KB,675.0,KB,51675,47274,,,,,F/polygon_v1.00_adt020_f79.bgeo.sc,videos/F_polygon_v1.00_adt020_f71-80.mp4
+G,Polygon,0.75,0.01125,,0.0,,71,80,10,79,8,,109,117,,,16.3,MB,1.47,MB,1.81,MB,140330,141285,,,,,G/polygon_v0.75_adt0_f79.bgeo.sc,videos/G_polygon_v0.75_adt0_f71-80.mp4
+H,Polygon,0.25,0.00375,,0.02,,71,80,10,79,112,,112,224,,,27.3,MB,2.51,MB,3.17,MB,231907,201474,,,,,H/polygon_v0.25_adt020_f79.bgeo.sc,videos/H_polygon_v0.25_adt020_f71-80.mp4
+I,Surface VDB,0.25,0.00375,0.00375,,1,71,80,10,79,110,,404,514,,,173.0,MB,15.8,MB,19.3,MB,,,6524899,417,441,415,I/vdb_v0.25_f79.bgeo.sc,videos/I_VDB_v0.25_m1_f71-80.mp4
+J,Polygon,0.68,0.0102,,0.0844,,71,80,10,79,10,,106,116,,,6.57,MB,591.0,KB,770.0,KB,61991,53554,,,,,J/polygon_v0.68_adt0844_f79.bgeo.sc,videos/J_polygon_v0.68_adt0844_f71-80.mp4
+K,Surface VDB,0.68,0.0102,0.0102,,1,71,80,10,79,9,,388,397,,,21.3,MB,2.0,MB,2.29,MB,,,765303,157,166,155,K/vdb_v0.68_f79.bgeo.sc,videos/K_VDB_v0.68_m1_f71-80.mp4
+L,Polygon,1.27,0.01905,,0.0054,,71,80,10,79,3,,99,102,,,4.49,MB,408.0,KB,513.0,KB,37471,36190,,,,,L/polygon_v1.27_adt0054_f79.bgeo.sc,videos/L_polygon_v1.27_adt0054_f71-80.mp4
+M,Surface VDB,1.27,0.01905,0.01905,,1,71,80,10,79,3,,440,443,,,6.54,MB,647.0,KB,697.0,KB,,,201892,87,91,86,M/vdb_v1.27_f79.bgeo.sc,videos/M_VDB_v1.27_m1_f71-80.mp4
+N,Polygon,2.0,0.03,,0.02,,71,80,10,79,1,,90,91,,,1.69,MB,146.0,KB,194.0,KB,14038,13638,,,,,N/polygon_v2.00_adt020_f79.bgeo.sc,videos/N_polygon_v2.00_adt020_f71-80.mp4
+O,Surface VDB,2.0,0.03,0.03,,1,71,80,10,79,,1,424,,424,425,2.38,MB,237.0,KB,252.0,KB,,,69060,57,60,56,O/vdb_v2.00_f79.bgeo.sc,videos/O_VDB_v2.00_m1_f71-80.mp4
+P,Polygon,0.75,0.01125,,0.1,,71,80,10,79,8,,106,114,,,5.95,MB,525.0,KB,705.0,KB,55651,48832,,,,,P/polygon_v0.75_adt100_f79.bgeo.sc,videos/P_polygon_v0.75_adt100_f71-80.mp4
+Q,Polygon,0.25,0.00375,,0,,71,80,10,79,114,,125,239,,,136,MB,12.3,MB,15.2,MB,1281684,1284744,,,,,Q/polygon_v0.25_adt0_f79.bgeo.sc,videos/Q_polygon_v0.25_adt0_f71-80.mp4
+R1,Polygon,0.25,0.00375,,0,,71,80,10,79,115,,145,260,,,164,MB,14.9,MB,18.3,MB,1520858,1520822,,,,,R1/polygon_v0.25_adt0_unmasked_f79.bgeo.sc,videos/R1_polygon_v0.25_adt0_unmasked_f.mp4
+R2,Polygon,0.25,0.00375,,0,,71,80,10,79,,,142,256,,,164,MB,14.9,MB,18.3,MB,1520858,1520822,,,,,R2/vtop_v0.25_adt0_unmasked_f79.bgeo.sc,videos/R2_vtop_v0.25_adt0_unmasked_f71-80.mp4
+S,Polygon,0.25,0.00375,,0,,71,80,10,79,118,,141,259,,,151,MB,13.1,MB,16.1,MB,1354426,1354394,,,,,S/polygon_v0.25_adt0_unmasked_cup-refined_f79.bgeo.sc,videos/S_polygon_v0.25_adt0_unmasked_cup-refined_f.mp4

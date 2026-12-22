@@ -1,0 +1,173 @@
+{
+  "scene_id": "S02",
+  "recorded_date": "2026-11-06",
+  "measurement_date": null,
+  "frame_range": [
+    91,
+    120
+  ],
+  "frame_count": 30,
+  "particle_separation": 0.015,
+  "provenance": {
+    "source": "User-reported compressed-cache follow-up in this conversation.",
+    "files_independently_inspected": false,
+    "size_units": "Retain the reported MB and KB labels; exact bytes and decimal/binary conventions were not supplied.",
+    "timing_scope": "User-reported geometry/PFS processing time. Reconstruction, compression and disk writing were not independently separated.",
+    "geometry_equivalence": "File precision, attributes, grid values, topology and transforms have not been independently compared across newly saved formats.",
+    "rendering": "New-format rendering times are not measured here. Historical render timings retain their original cache and device conditions."
+  },
+  "primary_comparison_format": ".bgeo.sc",
+  "native_vdb_role": "Supplementary file-format comparison; not a separate level-set rendering method.",
+  "formats": [
+    {
+      "storage_id": "polygon_adt0p005_vs0p75_bgeo_sc",
+      "voxel_scale": 0.75,
+      "actual_voxel_size": 0.01125,
+      "representation": "Polygon",
+      "polygon_adaptivity": 0.005,
+      "file_format": ".bgeo.sc",
+      "geometry_processing_seconds_reported": 5,
+      "cache_total_mb_reported": 4.2,
+      "cache_frame_size_range_reported": [
+        133,
+        153
+      ],
+      "cache_frame_size_unit_reported": "KB",
+      "cache_total_bytes_verified": null,
+      "whole_render_job_seconds_reported": null,
+      "peak_ram": null,
+      "peak_vram": null,
+      "total_size_status": "reported_not_independently_verified",
+      "eligible_for_total_size_comparisons": true
+    },
+    {
+      "storage_id": "polygon_adt0p0_vs0p75_bgeo_sc",
+      "voxel_scale": 0.75,
+      "actual_voxel_size": 0.01125,
+      "representation": "Polygon",
+      "polygon_adaptivity": 0.0,
+      "file_format": ".bgeo.sc",
+      "geometry_processing_seconds_reported": 5,
+      "cache_total_mb_reported": 4.95,
+      "cache_frame_size_range_reported": [
+        155,
+        182
+      ],
+      "cache_frame_size_unit_reported": "KB",
+      "cache_total_bytes_verified": null,
+      "whole_render_job_seconds_reported": null,
+      "peak_ram": null,
+      "peak_vram": null,
+      "total_size_status": "reported_not_independently_verified",
+      "eligible_for_total_size_comparisons": true
+    },
+    {
+      "storage_id": "vdb_vs0p75_bgeo_sc",
+      "voxel_scale": 0.75,
+      "actual_voxel_size": 0.01125,
+      "representation": "Surface VDB",
+      "polygon_adaptivity": null,
+      "file_format": ".bgeo.sc",
+      "geometry_processing_seconds_reported": 5,
+      "cache_total_mb_reported": 7.95,
+      "cache_frame_size_range_reported": [
+        249,
+        294
+      ],
+      "cache_frame_size_unit_reported": "KB",
+      "cache_total_bytes_verified": null,
+      "whole_render_job_seconds_reported": null,
+      "peak_ram": null,
+      "peak_vram": null,
+      "total_size_status": "reported_not_independently_verified",
+      "eligible_for_total_size_comparisons": true
+    },
+    {
+      "storage_id": "vdb_vs0p75_vdb",
+      "voxel_scale": 0.75,
+      "actual_voxel_size": 0.01125,
+      "representation": "Surface VDB",
+      "polygon_adaptivity": null,
+      "file_format": ".vdb",
+      "geometry_processing_seconds_reported": 5,
+      "cache_total_mb_reported": 8.81,
+      "cache_frame_size_range_reported": [
+        276,
+        326
+      ],
+      "cache_frame_size_unit_reported": "KB",
+      "cache_total_bytes_verified": null,
+      "whole_render_job_seconds_reported": null,
+      "peak_ram": null,
+      "peak_vram": null,
+      "total_size_status": "user_confirmed_not_independently_verified",
+      "eligible_for_total_size_comparisons": true,
+      "validation_note": "User explicitly corrected the 30-frame total to 8.81 MB and confirmed 276-326 KB per frame. The original 29.9 MB entry is retained only as correction history.",
+      "original_total_mb_reported_before_correction": 29.9
+    },
+    {
+      "storage_id": "polygon_adt0p005_vs1p0_bgeo_sc",
+      "voxel_scale": 1.0,
+      "actual_voxel_size": 0.015,
+      "representation": "Polygon",
+      "polygon_adaptivity": 0.005,
+      "file_format": ".bgeo.sc",
+      "geometry_processing_seconds_reported": 4,
+      "cache_total_mb_reported": 2.54,
+      "cache_frame_size_range_reported": [
+        81.5,
+        91.9
+      ],
+      "cache_frame_size_unit_reported": "KB",
+      "cache_total_bytes_verified": null,
+      "whole_render_job_seconds_reported": null,
+      "peak_ram": null,
+      "peak_vram": null,
+      "total_size_status": "reported_not_independently_verified",
+      "eligible_for_total_size_comparisons": true
+    },
+    {
+      "storage_id": "vdb_vs1p0_bgeo_sc",
+      "voxel_scale": 1.0,
+      "actual_voxel_size": 0.015,
+      "representation": "Surface VDB",
+      "polygon_adaptivity": null,
+      "file_format": ".bgeo.sc",
+      "geometry_processing_seconds_reported": 4,
+      "cache_total_mb_reported": 4.53,
+      "cache_frame_size_range_reported": [
+        142,
+        168
+      ],
+      "cache_frame_size_unit_reported": "KB",
+      "cache_total_bytes_verified": null,
+      "whole_render_job_seconds_reported": null,
+      "peak_ram": null,
+      "peak_vram": null,
+      "total_size_status": "reported_not_independently_verified",
+      "eligible_for_total_size_comparisons": true
+    },
+    {
+      "storage_id": "vdb_vs1p0_vdb",
+      "voxel_scale": 1.0,
+      "actual_voxel_size": 0.015,
+      "representation": "Surface VDB",
+      "polygon_adaptivity": null,
+      "file_format": ".vdb",
+      "geometry_processing_seconds_reported": 4,
+      "cache_total_mb_reported": 5.18,
+      "cache_frame_size_range_reported": [
+        163,
+        192
+      ],
+      "cache_frame_size_unit_reported": "KB",
+      "cache_total_bytes_verified": null,
+      "whole_render_job_seconds_reported": null,
+      "peak_ram": null,
+      "peak_vram": null,
+      "total_size_status": "reported_not_independently_verified",
+      "eligible_for_total_size_comparisons": true
+    }
+  ],
+  "summary_csv": "dataset/scene2_cache_formats.csv"
+}

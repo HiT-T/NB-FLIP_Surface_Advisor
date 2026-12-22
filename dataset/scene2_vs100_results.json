@@ -1,0 +1,120 @@
+{
+  "scene_id": "S02",
+  "related_visual_comparison_id": "S02_close_vs100_adt0005_polygon_vs_vdb_f0091_0120",
+  "source": "user-reported current experiment; no new geometry cook or render performed",
+  "configuration": {
+    "voxel_scale": 1.0,
+    "particle_separation": 0.015,
+    "candidate_voxel_size": 0.015,
+    "polygon_adaptivity": 0.005,
+    "frame_start": 91,
+    "frame_end": 120,
+    "frame_count": 30,
+    "vdb_levelset_method": 0,
+    "confirmation": "User confirmed same input cache, fixed PFS base settings except Voxel Scale/Adaptivity, and VDB level-set method 0"
+  },
+  "performance": {
+    "units": {
+      "time": "seconds",
+      "cache_size": "user-reported MB; exact bytes and decimal/binary convention unspecified"
+    },
+    "polygon": {
+      "reconstruction_seconds": 4,
+      "cache_mb_reported": 12.3,
+      "per_frame_cache_reported": "394-447 KB",
+      "render_seconds": 348,
+      "geometry_frame": 120,
+      "primitive_count": 8286,
+      "point_count": 7745,
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null
+    },
+    "vdb": {
+      "reconstruction_seconds": 4,
+      "cache_mb_reported": 17.2,
+      "per_frame_cache_reported": "542-641 KB",
+      "render_seconds": 415,
+      "geometry_frame": 120,
+      "active_voxels": 41652,
+      "active_voxel_dimensions_reported": [
+        48,
+        78,
+        57
+      ],
+      "levelset_method": 0,
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null
+    },
+    "repeat_count": null
+  },
+  "surface_error": {
+    "direction": "Polygon VS1.00 surface samples -> fixed reference SDF VS0.75 at matching scene frame",
+    "distance_statistic": "absolute sampled SDF value; one-sided, not physical ground truth",
+    "distance_units": "Houdini scene length units",
+    "reference": {
+      "representation": "Surface VDB",
+      "voxel_scale": 0.75,
+      "voxel_size": 0.01125,
+      "node_path": "/obj/Scene_2/filecache_VDB",
+      "grid_name": "surface",
+      "cache_pattern": "E:/experiments/Scene_2/VDB/frame_$F"
+    },
+    "sample_count_note": "Current HIP has 10000 points and seed 0; historical per-frame counts were not separately reported, so counts remain null",
+    "surface_region_and_sampling_seed": null,
+    "frames": [
+      {
+        "frame": 91,
+        "sample_count": null,
+        "mean_error": 0.00117934,
+        "mean_voxels_reported": 0.104831,
+        "p95_error": 0.00242322,
+        "p95_voxels_reported": 0.215398,
+        "mean_voxels": 0.10483022222222223,
+        "p95_voxels": 0.21539733333333333
+      },
+      {
+        "frame": 106,
+        "sample_count": null,
+        "mean_error": 0.00119163,
+        "mean_voxels_reported": 0.105923,
+        "p95_error": 0.0024277,
+        "p95_voxels_reported": 0.215796,
+        "mean_voxels": 0.10592266666666666,
+        "p95_voxels": 0.21579555555555557
+      },
+      {
+        "frame": 120,
+        "sample_count": null,
+        "mean_error": 0.0011073,
+        "mean_voxels_reported": 0.0984266,
+        "p95_error": 0.00237381,
+        "p95_voxels_reported": 0.211005,
+        "mean_voxels": 0.09842666666666668,
+        "p95_voxels": 0.21100533333333335
+      }
+    ],
+    "summary": {
+      "measured_frame_count": 3,
+      "average_frame_mean_error": 0.0011594233333333333,
+      "average_frame_p95": 0.002408243333333333,
+      "max_frame_mean_error": 0.00119163,
+      "max_frame_mean_error_frame": 106,
+      "max_frame_p95_error": 0.0024277,
+      "max_frame_p95_error_frame": 106,
+      "average_frame_mean_voxels": 0.10305985185185186,
+      "average_frame_p95_voxels": 0.21406607407407408,
+      "scope": "Only frames 91,106,120; not a measurement of all 30 frames. P95 summary is mean of frame P95s, not pooled P95. Frame means are equally weighted; sample-weighted mean unavailable without sample counts."
+    },
+    "sampling_configuration_in_inspected_hip": {
+      "point_count": 10000,
+      "seed": 0,
+      "node_path": "/obj/Scene_2/scatter1"
+    },
+    "boundary_filter_in_inspected_hip": "attribwrangle_CAP -> blast_CAP removes artificial_cap group before scatter; coordinate tests use bbox side/bottom planes with eps=0.001",
+    "normalization": "Absolute error / 0.01125, the fixed reference voxel size; not candidate voxel size 0.015"
+  },
+  "visual_metrics_and_evidence": "analysis/scene2_v100_20261028/metrics_summary.json",
+  "common_configuration": "dataset/scene2_configuration.json",
+  "cache_format_followup_record": "dataset/scene2_cache_formats.json",
+  "historical_cost_scope_note": "Original performance fields retain the historical measurements and original cache conditions. Compressed-cache follow-up is separate; no new render timings are inferred."
+}

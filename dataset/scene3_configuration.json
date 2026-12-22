@@ -1,0 +1,307 @@
+{
+  "scene_id": "S03",
+  "scene_name": "Overflowing water and curved liquid sheet",
+  "provenance": {
+    "saved_hip_path": "C:\\Users\\Lenovo\\NB-FLIP.hipnc",
+    "saved_hip_sha256": "896e13a3c7d346c4876a2b7d8352b3df5d9a23ed726f921f63b9fc1fce25e601",
+    "parameter_snapshot": "analysis/scene3_record_audit_20261106/parameter_snapshot.hipnc",
+    "raw_parameter_record": "analysis/scene3_record_audit_20261106/saved_hip_settings.json",
+    "inspection_date": "2026-11-06",
+    "original_record": "E:/experiments/Scene_3/情景三.txt",
+    "scope": "Current saved parameters were read without cooking or modifying the original HIP; they are not independent historical proof of every completed render."
+  },
+  "simulation": {
+    "input_node": "/obj/Scene_3/original_water",
+    "input_cache_pattern": "E:/experiments/Scene_3/ORIGINAL_WATER/original_$F",
+    "solver_node": "/obj/Scene_3/flipsolver",
+    "container_node": "/obj/Scene_3/flipcontainer",
+    "source_node": "/obj/Scene_3/flipsource",
+    "same_input_across_variants": true,
+    "cached_frame_range": [
+      1,
+      80
+    ],
+    "cache_files_present": 80,
+    "fps": 24.0,
+    "particle_separation": 0.02,
+    "grid_scale": 2.0,
+    "solver_override_resolution": false,
+    "resolution_note": "Solver resolution override is off; its disabled standalone particle-separation value is not the effective input resolution.",
+    "narrow_band": true,
+    "pressure_band": 1.0,
+    "velocity_band": 2.0,
+    "source_band": 2.0,
+    "global_substeps": 3,
+    "minimum_substeps": 1,
+    "maximum_substeps": 2,
+    "reseeding_enabled": true,
+    "viscosity_enabled": false,
+    "surface_tension_enabled": false,
+    "source_additional_velocity": [
+      0.0,
+      0.0,
+      1.8
+    ],
+    "file_writer_version": "21.0.440"
+  },
+  "pfs_common": {
+    "template_node": "/obj/Scene_3/pfs_polygon_005",
+    "polygon_A_node": "/obj/Scene_3/pfs_polygon_005",
+    "polygon_B_node": "/obj/Scene_3/pfs_polygon_0",
+    "vdb_node": "/obj/Scene_3/pfs_vdb",
+    "node_type": "particlefluidsurface::3.0",
+    "method": "Average Position",
+    "particle_separation": 0.02,
+    "voxel_scale": 0.75,
+    "actual_voxel_size": [
+      0.014999999664723873,
+      0.014999999664723873,
+      0.014999999664723873
+    ],
+    "isovalue": 0.0,
+    "union_compressed_surface": true,
+    "smooth_enabled": true,
+    "smooth_operation": "meancurvature",
+    "smooth_iterations": 2,
+    "dilate_enabled": false,
+    "erode_enabled": false,
+    "final_smooth_enabled": false,
+    "container_region_enabled": true,
+    "container_closed_boundaries": true,
+    "bounding_box_enabled": false,
+    "closed_boundaries_note": "Container/Closed Boundaries and the separate explicit Bounding Box/Closed Boundaries are different controls. Container is on with closure on; explicit Bounding Box is off with its closure off. Do not infer that container closure is disabled or that all artificial boundaries are absent.",
+    "closed_ends": false,
+    "closed_frustum": false,
+    "attribute_transfer_enabled": false,
+    "disabled_attribute_transfer_list": "v vorticity rest rest2",
+    "audit": "B differs from A only in Adaptivity; VDB differs from A only in Convert To. Disabled Adaptivity on VDB is not an optimization variable."
+  },
+  "render_common": {
+    "software": "Houdini 21.0.440",
+    "engine": "xpu",
+    "render_node": "/out/karma1",
+    "camera_node": "/obj/cam_3",
+    "camera_translation": [
+      3.13,
+      2.56,
+      5.82
+    ],
+    "camera_rotation_degrees": [
+      -15.0,
+      31.0,
+      0.0
+    ],
+    "camera_focal_length_mm": 50.0,
+    "camera_aperture_mm": 41.4214,
+    "resolution": [
+      1280,
+      720
+    ],
+    "path_traced_samples": 64,
+    "denoiser": "off",
+    "motion_blur_enabled": false,
+    "diffuse_limit": 1.0,
+    "reflection_limit": 4.0,
+    "refraction_limit": 4.0,
+    "volume_limit": 0.0,
+    "single_process_for_all_frames": false,
+    "frame_range": [
+      51.0,
+      80.0,
+      1.0
+    ],
+    "output_exr_pattern": "E:/experiments/Scene_3/RENDER_RESULT/$F.exr",
+    "material_node": "/mat/whitewater",
+    "material_type": "mtlxstandard_surface",
+    "material": {
+      "base": 0.0,
+      "specular": 1.0,
+      "transmission": 1.0,
+      "specular_IOR": 1.333,
+      "specular_roughness": 0.02,
+      "thin_walled": false
+    },
+    "material_note": "whitewater is the node name of a transparent MaterialX Standard Surface, not a foam shader.",
+    "render_objects": {
+      "A": {
+        "geo": "/obj/polygon_adt005_S3",
+        "object_merge": "/obj/polygon_adt005_S3/object_merge1",
+        "source": "/obj/Scene_3/polygon_005"
+      },
+      "B": {
+        "geo": "/obj/polygon_adt0_S3",
+        "object_merge": "/obj/polygon_adt0_S3/object_merge1",
+        "source": "/obj/Scene_3/polygon_0"
+      },
+      "C_D": {
+        "geo": "/obj/VDB_S3",
+        "object_merge": "/obj/VDB_S3/object_merge1",
+        "source": "/obj/Scene_3/VDB"
+      }
+    },
+    "environment_light_node": "/obj/envlight1",
+    "environment_translation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "environment_rotation_degrees": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "environment_intensity": 1.0,
+    "environment_exposure": 0.0,
+    "environment_image_verified_path": "C:/Users/Lenovo/OneDrive - Rutgers University/桌面/air_museum_playground_8k.exr",
+    "environment_image_bytes": 87084577,
+    "environment_rat_bytes": 181868580,
+    "environment_path_provenance": "Exact user-supplied long path was verified with read-only elevated filesystem access. Standalone HIP short-path text contained replacement characters; the source HIP was not rewritten.",
+    "levelset_method_provenance": "User-supplied experiment labels C=0,D=1. Session environment variables are not reconstructable from the saved HIP or MP4 pixels."
+  },
+  "hardware": {
+    "cpu": "Intel Core i7-12700H",
+    "ram_gb": 16,
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "gpu_vram_gb": 6,
+    "driver_at_inspection": "621.14",
+    "driver_source": "NVIDIA GeForce RTX 3060 Laptop GPU, 621.14, 6144 MiB",
+    "device_condition": "Scene3 uses XPU OptiX plus Embree CPU after the driver update. Historical Scene1/2 device conditions differ or were not fully verified.",
+    "latest_available_exr_device_evidence": {
+      "path": "E:\\experiments\\Scene_3\\RENDER_RESULT\\80.exr",
+      "sha256": "5e75243733d642c7f1950d37b3f848ba97e4f7e7cb71a0504c00f92e6a874d3f",
+      "software": "Karma (xpu) 21.0.440",
+      "render_time": 5.695967,
+      "date_time": "2026:11:04 23:39:00",
+      "engine": "xpu",
+      "camera": "/cameras/cam_3",
+      "geometry_counts": {
+        "curve": {
+          "total": 0,
+          "unique": 0
+        },
+        "diced_polys": {
+          "total": 0,
+          "unique": 0
+        },
+        "point": {
+          "total": 0,
+          "unique": 0
+        },
+        "polygon": {
+          "total": 286067,
+          "unique": 286067
+        }
+      },
+      "devices": [
+        {
+          "type": "Optix",
+          "label": "NVIDIA GeForce RTX 3060 Laptop GPU",
+          "samples": 57,
+          "contribution": 89.0625,
+          "error": ""
+        },
+        {
+          "type": "EmbreeCPU",
+          "label": "Embree CPU device",
+          "samples": 7,
+          "contribution": 10.9375,
+          "error": ""
+        }
+      ]
+    },
+    "device_evidence_limit": "The remaining EXRs belong to the latest output batch and do not verify all four historical render environments."
+  },
+  "cache_evidence": {
+    "scope": "Original JSON cache and render runs. Compressed-format follow-up is recorded separately from this saved-HIP audit.",
+    "format_followup_record": "dataset/scene3_cache_formats.json",
+    "primary_storage_comparison_format": ".bgeo.sc",
+    "outer_container": "Houdini JSON Geometry (hjson), verified from input/Polygon/VDB file headers",
+    "filename_extension": "none",
+    "internal_compression_codec": null,
+    "format_note": "The File Cache File Type menu shows bgeo.sc, but the explicit extensionless files have Houdini JSON headers; do not identify them as bgeo.sc or standalone OpenVDB files.",
+    "polygon_contents": {
+      "point_attributes": [
+        "P"
+      ],
+      "vertex_attributes": [],
+      "primitive_attributes": [
+        "name"
+      ],
+      "detail_attributes": [
+        "rest2_ratio",
+        "rest_ratio",
+        "timescale"
+      ]
+    },
+    "vdb_contents": {
+      "grid_name": "surface",
+      "type": "float level set",
+      "saved_as_half_float": false
+    },
+    "cache_patterns": {
+      "A": "E:/experiments/Scene_3/polygon_adt005/frame_$F",
+      "B": "E:/experiments/Scene_3/polygon_adt0/frame_$F",
+      "C_D": "E:/experiments/Scene_3/VDB/frame_$F"
+    },
+    "reported_size_units": "Original user-reported MB/KB labels retained; exact bytes are recorded separately. Reported MB values are approximately MiB in these files."
+  },
+  "measurement_scope": {
+    "geometry_processing_frames": [
+      51,
+      80
+    ],
+    "cache_frames": [
+      51,
+      80
+    ],
+    "render_frames": [
+      51,
+      80
+    ],
+    "geometry_count_frame": 80,
+    "simulation_fps": 24,
+    "video_export_fps": 24,
+    "timing_source": "User-reported processing times and Render to Disk control-panel whole-job elapsed times.",
+    "timing_caution": "Per-frame EXR renderTime metadata has a different scope from control-panel whole-job elapsed time; do not substitute or combine these timing scopes.",
+    "repeat_count": null,
+    "peak_ram": null,
+    "peak_vram": null
+  },
+  "fixed_reference_sdf": {
+    "node": "/obj/Scene_3/pfs_vdb",
+    "filecache": "/obj/Scene_3/vdb",
+    "output_null": "/obj/Scene_3/VDB",
+    "cache_pattern": "E:/experiments/Scene_3/VDB/frame_$F",
+    "grid_name": "surface",
+    "voxel_scale": 0.75,
+    "actual_voxel_size": 0.015,
+    "pairing": "same scene frame; reference files exist for 51-80",
+    "role": "Numerical reference, not physical ground truth."
+  },
+  "experiment_status": {
+    "scale_0_75_comparison": "completed",
+    "scale_1_00_comparison": "not conducted",
+    "formal_area_uniform_surface_error": "not conducted",
+    "auxiliary_geometry_diagnosis": {
+      "status": "completed",
+      "purpose": "Interpret image differences only; not extra formal experiment metrics.",
+      "frames": [
+        51,
+        65,
+        75,
+        76,
+        77,
+        80
+      ],
+      "sampling": "10,000 randomly selected existing vertices per mesh, not uniform area sampling.",
+      "record": "analysis/scene3_v075_methods_20261104/geometry_diagnostic.json"
+    }
+  },
+  "evidence": {
+    "visual_record": "dataset/scene3_vs075_visual_comparisons.json",
+    "performance_record": "dataset/scene3_vs075_results.json",
+    "visual_report": "docs/SCENE3_EXPERIMENT_RECORD.md",
+    "complete_record": "docs/SCENE3_EXPERIMENT_RECORD.md",
+    "offline_viewer": "analysis/scene3_v075_methods_20261104/viewer.html"
+  }
+}

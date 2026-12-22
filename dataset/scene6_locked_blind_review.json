@@ -1,0 +1,189 @@
+{
+  "schema": "s06-blind-review-1",
+  "state": "locked",
+  "locked_at": "2026-12-07T22:30:56.555Z",
+  "frames": [
+    {
+      "frame": 9,
+      "event": "最后连接"
+    },
+    {
+      "frame": 10,
+      "event": "刚好断裂"
+    },
+    {
+      "frame": 13,
+      "event": "接触池面"
+    }
+  ],
+  "reviews": [
+    {
+      "frame": 9,
+      "blind_id": "X01",
+      "verdict": "可用",
+      "preference": 1,
+      "note": "液滴形态圆润饱满，液丝连接保留充分，高光和对环境的反射非常清晰"
+    },
+    {
+      "frame": 9,
+      "blind_id": "X02",
+      "verdict": "可用",
+      "preference": 2,
+      "note": "液滴形态比较方，感觉几何比较粗"
+    },
+    {
+      "frame": 9,
+      "blind_id": "X03",
+      "verdict": "不可用",
+      "preference": "",
+      "note": "连接液丝消失or断裂，液滴形态方方的不圆润"
+    },
+    {
+      "frame": 9,
+      "blind_id": "X04",
+      "verdict": "可用",
+      "preference": 1,
+      "note": "液滴形态圆润饱满，液丝连接保留充分，高光和对环境的反射非常清晰"
+    },
+    {
+      "frame": 9,
+      "blind_id": "X05",
+      "verdict": "可用",
+      "preference": 1,
+      "note": "液滴形态圆润饱满，液丝连接保留充分，高光和对环境的反射非常清晰"
+    },
+    {
+      "frame": 9,
+      "blind_id": "X06",
+      "verdict": "可用",
+      "preference": 1,
+      "note": "液滴形态圆润饱满，液丝连接保留充分，高光和对环境的反射非常清晰"
+    },
+    {
+      "frame": 9,
+      "blind_id": "X07",
+      "verdict": "可用",
+      "preference": 1,
+      "note": "液滴形态圆润饱满，液丝连接保留充分，高光和对环境的反射非常清晰"
+    },
+    {
+      "frame": 9,
+      "blind_id": "X08",
+      "verdict": "可用",
+      "preference": 1,
+      "note": "液滴形态圆润饱满，液丝连接保留充分，高光和对环境的反射非常清晰"
+    },
+    {
+      "frame": 10,
+      "blind_id": "X01",
+      "verdict": "不可用",
+      "preference": "",
+      "note": "悬挂液滴轮廓尖锐，坠落液滴液量减少轮廓有点几何感，内部发生断裂。"
+    },
+    {
+      "frame": 10,
+      "blind_id": "X02",
+      "verdict": "可用",
+      "preference": 1,
+      "note": "悬挂液滴圆润饱满，坠落液滴液量充分没有内部断裂，高光复杂反射清晰并且轮廓自然。"
+    },
+    {
+      "frame": 10,
+      "blind_id": "X03",
+      "verdict": "可用",
+      "preference": 2,
+      "note": "悬挂液滴轮廓尖锐，其他都还好"
+    },
+    {
+      "frame": 10,
+      "blind_id": "X04",
+      "verdict": "可用",
+      "preference": 2,
+      "note": "悬挂液滴轮廓尖锐，其他都还好"
+    },
+    {
+      "frame": 10,
+      "blind_id": "X05",
+      "verdict": "不可用",
+      "preference": "",
+      "note": "垃圾。"
+    },
+    {
+      "frame": 10,
+      "blind_id": "X06",
+      "verdict": "可用",
+      "preference": 2,
+      "note": "悬挂液滴轮廓尖锐，其他都还好"
+    },
+    {
+      "frame": 10,
+      "blind_id": "X07",
+      "verdict": "可用",
+      "preference": 1,
+      "note": "悬挂液滴圆润饱满，坠落液滴液量充分没有内部断裂，高光复杂反射清晰并且轮廓自然。"
+    },
+    {
+      "frame": 10,
+      "blind_id": "X08",
+      "verdict": "可用",
+      "preference": 2,
+      "note": "悬挂液滴轮廓尖锐，其他都还好"
+    },
+    {
+      "frame": 13,
+      "blind_id": "X01",
+      "verdict": "可用",
+      "preference": 2,
+      "note": ""
+    },
+    {
+      "frame": 13,
+      "blind_id": "X02",
+      "verdict": "可用",
+      "preference": 1,
+      "note": ""
+    },
+    {
+      "frame": 13,
+      "blind_id": "X03",
+      "verdict": "可用",
+      "preference": 1,
+      "note": ""
+    },
+    {
+      "frame": 13,
+      "blind_id": "X04",
+      "verdict": "可用",
+      "preference": 2,
+      "note": ""
+    },
+    {
+      "frame": 13,
+      "blind_id": "X05",
+      "verdict": "可用",
+      "preference": 2,
+      "note": ""
+    },
+    {
+      "frame": 13,
+      "blind_id": "X06",
+      "verdict": "可用",
+      "preference": 2,
+      "note": ""
+    },
+    {
+      "frame": 13,
+      "blind_id": "X07",
+      "verdict": "可用",
+      "preference": 3,
+      "note": ""
+    },
+    {
+      "frame": 13,
+      "blind_id": "X08",
+      "verdict": "不可用",
+      "preference": "",
+      "note": ""
+    }
+  ]
+}

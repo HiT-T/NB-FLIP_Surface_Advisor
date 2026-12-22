@@ -1,0 +1,105 @@
+{
+  "measurement_id": "S02_vs075_adt0_polygon_to_sdf_f0091_0106_0120",
+  "related_visual_comparison_id": "S02_close_vs075_adt0_polygon_vs_vdb_f0091_0120",
+  "scene_id": "S02",
+  "common_configuration": "dataset/scene2_configuration.json",
+  "configuration": {
+    "voxel_scale": 0.75,
+    "candidate_voxel_size": 0.01125,
+    "reference_voxel_size": 0.01125,
+    "particle_separation": 0.015,
+    "polygon_adaptivity": 0.0,
+    "measured_frames": [
+      91,
+      106,
+      120
+    ]
+  },
+  "measurement": {
+    "direction": "Polygon surface samples -> reference SDF at matching frame",
+    "distance_statistic": "absolute sampled SDF value",
+    "distance_units": "Houdini scene length units",
+    "reference": {
+      "node_path": "/obj/Scene_2/filecache_VDB",
+      "upstream_pfs_node": "/obj/Scene_2/pfs_vdb",
+      "cache_pattern": "E:/experiments/Scene_2/VDB/frame_$F",
+      "grid_name": "surface",
+      "voxel_scale": 0.75,
+      "voxel_size": 0.01125,
+      "frames": [
+        91,
+        106,
+        120
+      ],
+      "direction": "Polygon surface samples -> reference SDF at matching frame",
+      "reference_role": "Fixed numerical comparison surface, not physical ground truth",
+      "normalization": "Absolute distance divided by reference voxel size 0.01125, including Scale 1.00 candidates",
+      "sampling_configuration_in_inspected_hip": {
+        "point_count": 10000,
+        "seed": 0,
+        "node_path": "/obj/Scene_2/scatter1"
+      },
+      "sampling_history_note": "Current HIP sampling settings are known; actual point counts for previously supplied measurements were not separately reported",
+      "boundary_filter_in_inspected_hip": "attribwrangle_CAP -> blast_CAP removes artificial_cap group before scatter; coordinate tests use bbox side/bottom planes with eps=0.001",
+      "boundary_filter_limit": "The nodes and intended rule were inspected; actual excluded faces for historical measurements were not revalidated"
+    },
+    "sampling_configuration_source": "Inspected HIP has 10000 points and seed 0; historical counts not separately reported, so sample_count remains null",
+    "source": "Previously supplied user measurements; no new geometry measurements",
+    "normalization_correction": "Reported normalized values used 0.03; recomputed from unchanged absolute errors divided by 0.01125. Original rounded values retained in *_reported fields"
+  },
+  "frames": [
+    {
+      "frame": 91,
+      "sample_count": null,
+      "mean_error": 0.000148618,
+      "p95_error": 0.000422725,
+      "mean_voxels_reported": 0.00495393,
+      "p95_voxels_reported": 0.0140908,
+      "mean_voxels": 0.013210488888888889,
+      "p95_voxels": 0.037575555555555556
+    },
+    {
+      "frame": 106,
+      "sample_count": null,
+      "mean_error": 0.000141112,
+      "p95_error": 0.000409905,
+      "mean_voxels_reported": 0.00470374,
+      "p95_voxels_reported": 0.0136635,
+      "mean_voxels": 0.012543288888888888,
+      "p95_voxels": 0.036436
+    },
+    {
+      "frame": 120,
+      "sample_count": null,
+      "mean_error": 0.000136962,
+      "p95_error": 0.000393772,
+      "mean_voxels_reported": 0.0045654,
+      "p95_voxels_reported": 0.0131257,
+      "mean_voxels": 0.0121744,
+      "p95_voxels": 0.03500195555555556
+    }
+  ],
+  "summary": {
+    "frame_count": 3,
+    "total_sample_count": null,
+    "average_frame_mean_error": 0.00014223066666666667,
+    "sample_weighted_mean_error": null,
+    "average_frame_p95": 0.00040880066666666666,
+    "max_frame_mean_error": 0.000148618,
+    "max_frame_mean_error_frame": 91,
+    "max_frame_p95_error": 0.000422725,
+    "max_frame_p95_error_frame": 91
+  },
+  "summary_in_reference_voxels": {
+    "average_frame_mean_voxels": 0.012642725925925927,
+    "sample_weighted_mean_voxels": null,
+    "average_frame_p95_voxels": 0.03633783703703704,
+    "max_frame_mean_voxels": 0.013210488888888889,
+    "max_frame_p95_voxels": 0.037575555555555556
+  },
+  "summary_definitions": {
+    "average_frame_mean_error": "Equal-weight mean of measured frame means; not the full 30-frame interval",
+    "average_frame_p95": "Mean of the three per-frame P95s, not pooled P95",
+    "sample_weighted_mean_error": "Unavailable without confirmed historical per-frame sample counts"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "scene_id": "S03",
+  "frame_range": [
+    51,
+    80
+  ],
+  "configuration_record": "dataset/scene3_configuration.json",
+  "provenance": {
+    "timings_and_reported_sizes": "User-supplied Scene3 experiment results; not newly rerendered.",
+    "geometry_counts_and_exact_bytes": "Read-only frame80 geometry and current file metadata, matching user counts.",
+    "render_timing_scope": "Render to Disk control-panel total job elapsed time, including overhead; not summed EXR renderTime.",
+    "memory": "Not measured; no inference from cache sizes.",
+    "variant_scope": "variants retains the original JSON cache and render measurements; compressed-format follow-up is separate."
+  },
+  "variants": [
+    {
+      "variant_id": "A",
+      "representation": "Polygon",
+      "voxel_scale": 0.75,
+      "actual_voxel_size": 0.015,
+      "cache_format": "Houdini JSON Geometry (hjson)",
+      "polygon_adaptivity": 0.005,
+      "levelset_method": null,
+      "frame_start": 51,
+      "frame_end": 80,
+      "frame_count": 30,
+      "pfs_processing_seconds_reported": 44,
+      "cache_total_mb_reported": 330,
+      "cache_frame_mb_range_reported": [
+        10.5,
+        11.3
+      ],
+      "cache_total_bytes_verified": 346398146,
+      "cache_frame_bytes_range_verified": [
+        11077757,
+        11931584
+      ],
+      "whole_render_job_seconds_reported": 386,
+      "geometry_count_frame": 80,
+      "polygon_primitives": 186641,
+      "polygon_points": 172197,
+      "active_voxels": null,
+      "active_voxel_dimensions": null,
+      "shared_geometry_with": null,
+      "peak_ram": null,
+      "peak_vram": null
+    },
+    {
+      "variant_id": "B",
+      "representation": "Polygon",
+      "voxel_scale": 0.75,
+      "actual_voxel_size": 0.015,
+      "cache_format": "Houdini JSON Geometry (hjson)",
+      "polygon_adaptivity": 0.0,
+      "levelset_method": null,
+      "frame_start": 51,
+      "frame_end": 80,
+      "frame_count": 30,
+      "pfs_processing_seconds_reported": 45,
+      "cache_total_mb_reported": 550,
+      "cache_frame_mb_range_reported": [
+        17.9,
+        18.8
+      ],
+      "cache_total_bytes_verified": 577622901,
+      "cache_frame_bytes_range_verified": [
+        18771632,
+        19749479
+      ],
+      "whole_render_job_seconds_reported": 384,
+      "geometry_count_frame": 80,
+      "polygon_primitives": 286066,
+      "polygon_points": 286038,
+      "active_voxels": null,
+      "active_voxel_dimensions": null,
+      "shared_geometry_with": null,
+      "peak_ram": null,
+      "peak_vram": null
+    },
+    {
+      "variant_id": "C",
+      "representation": "Surface VDB",
+      "voxel_scale": 0.75,
+      "actual_voxel_size": 0.015,
+      "cache_format": "Houdini JSON Geometry (hjson)",
+      "polygon_adaptivity": null,
+      "levelset_method": 0,
+      "frame_start": 51,
+      "frame_end": 80,
+      "frame_count": 30,
+      "pfs_processing_seconds_reported": 44,
+      "cache_total_mb_reported": 494,
+      "cache_frame_mb_range_reported": [
+        16.0,
+        16.9
+      ],
+      "cache_total_bytes_verified": 518116341,
+      "cache_frame_bytes_range_verified": [
+        16860038,
+        17815287
+      ],
+      "whole_render_job_seconds_reported": 646,
+      "geometry_count_frame": 80,
+      "polygon_primitives": null,
+      "polygon_points": null,
+      "active_voxels": 1209474,
+      "active_voxel_dimensions": [
+        265,
+        178,
+        292
+      ],
+      "shared_geometry_with": null,
+      "peak_ram": null,
+      "peak_vram": null
+    },
+    {
+      "variant_id": "D",
+      "representation": "Surface VDB",
+      "voxel_scale": 0.75,
+      "actual_voxel_size": 0.015,
+      "cache_format": "Houdini JSON Geometry (hjson)",
+      "polygon_adaptivity": null,
+      "levelset_method": 1,
+      "frame_start": 51,
+      "frame_end": 80,
+      "frame_count": 30,
+      "pfs_processing_seconds_reported": 44,
+      "cache_total_mb_reported": 494,
+      "cache_frame_mb_range_reported": [
+        16.0,
+        16.9
+      ],
+      "cache_total_bytes_verified": 518116341,
+      "cache_frame_bytes_range_verified": [
+        16860038,
+        17815287
+      ],
+      "whole_render_job_seconds_reported": 741,
+      "geometry_count_frame": 80,
+      "polygon_primitives": null,
+      "polygon_points": null,
+      "active_voxels": 1209474,
+      "active_voxel_dimensions": [
+        265,
+        178,
+        292
+      ],
+      "shared_geometry_with": "C",
+      "peak_ram": null,
+      "peak_vram": null
+    }
+  ],
+  "cache_format_followup_record": "dataset/scene3_cache_formats.json",
+  "cache_format_summary_csv": "dataset/scene3_cache_formats.csv",
+  "visual_comparison_record": "dataset/scene3_vs075_visual_comparisons.json",
+  "analysis": {
+    "preferred_candidate": "A",
+    "reason": "Acceptable current-view appearance, smallest cache in both reported formats, and historical JSON-run render duration indistinguishable from B within two seconds.",
+    "primary_storage_comparison": {
+      "primary_comparison_format": ".bgeo.sc",
+      "bgeo_sc_B_vs_A_cache_increase_percent": 54.2857142857,
+      "bgeo_sc_VDB_vs_A_cache_increase_percent": 85.7142857143,
+      "bgeo_sc_VDB_vs_B_cache_increase_percent": 20.3703703704,
+      "native_vdb_vs_bgeo_sc_vdb_cache_increase_percent": 10.7692307692,
+      "bgeo_sc_reduction_from_legacy_json_percent": {
+        "A": 78.7878787879,
+        "B": 80.3636363636,
+        "VDB": 73.6842105263
+      },
+      "conclusion": "The historical VDB storage advantage over Polygon adt0 applies only to the original JSON files. In this .bgeo.sc follow-up, VDB is larger than both Polygon configurations. Native .vdb is also larger than the reported .bgeo.sc VDB. No memory, render-speed or geometry-accuracy advantage is inferred from file sizes."
+    },
+    "historical_comparison_scope": "The following B_versus_A/D_versus_C/D_versus_A entries describe the original JSON runs, not new compressed-cache renders.",
+    "B_versus_A": {
+      "frame80_face_increase_percent": 53.27,
+      "reported_cache_increase_percent": 66.67,
+      "render_difference_seconds": -2
+    },
+    "D_versus_C": {
+      "render_increase_seconds": 95,
+      "render_increase_percent": 14.71,
+      "shared_geometry_cache": true
+    },
+    "D_versus_A": {
+      "reported_cache_increase_percent": 49.7,
+      "render_increase_seconds": 355,
+      "render_increase_percent": 91.97
+    },
+    "scope": "Only the measured Scene3 settings. No universal quality/physical-accuracy or memory ranking."
+  }
+}

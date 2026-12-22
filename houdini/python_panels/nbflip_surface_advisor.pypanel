@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pythonPanelDocument>
+  <interface name="nbflip_surface_advisor" label="Surface Advisor" icon="SOP_particlefluidsurface" showNetworkNavigationBar="false">
+    <script><![CDATA[
+from pathlib import Path
+import runpy
+import hou
+
+
+def onCreateInterface():
+    panel_file = Path(hou.findFile("python_panels/nbflip_surface_advisor.pypanel"))
+    ui = runpy.run_path(str(panel_file.parents[1] / "panel_ui.py"))
+    return ui["create_panel"]()
+]]></script>
+    <includeInPaneTabMenu menu_position="501" create_separator="false"/>
+    <includeInToolbarMenu menu_position="501" create_separator="false"/>
+  </interface>
+</pythonPanelDocument>

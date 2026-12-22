@@ -1,0 +1,35 @@
+{
+  "measurement": "Intrinsic activevoxeldimensions and activevoxelcount of the named surface VDB in the original simulation File Cache, before PFS. Each sample is [scene frame, XYZ dimensions, active voxels].",
+  "S01": {
+    "label": "Character impact and splashing",
+    "source": "Scene_1/ORIGINAL_WATER/original_$F",
+    "samples": [[30,[133,85,213],414523],[35,[133,85,213],419477],[40,[133,85,213],410381]],
+    "detail_scale": 0.75,
+    "balanced_scale_limit": 1.0,
+    "visual_note": "At 1.25 the splash region changed locally relative to the 0.75 reference."
+  },
+  "S02": {
+    "label": "Viscous stream and accumulation",
+    "source": "Scene_2/ORIGINAL_WATER/original_$F",
+    "samples": [[91,[24,43,29],9508],[106,[25,43,30],10393],[120,[27,43,33],11332]],
+    "detail_scale": 0.75,
+    "balanced_scale_limit": 1.0,
+    "visual_note": "Scale 1.00 increased distance to the reference SDF. Highlights on the pile also depended on the VDB method."
+  },
+  "S03": {
+    "label": "Overflow and curved sheet",
+    "source": "Scene_3/ORIGINAL_WATER/original_$F",
+    "samples": [[51,[105,64,117],113269],[65,[105,63,118],113645],[80,[105,72,117],119291]],
+    "detail_scale": 0.75,
+    "balanced_scale_limit": 0.75,
+    "visual_note": "Only scale 0.75 was tested. The curved sheet and its edges were evaluated in this shot."
+  },
+  "S04": {
+    "label": "Impinging jets and sheet breakup",
+    "source": "Scene_4/ORIGINAL_WATER/original_$F2.bgeo.sc",
+    "samples": [[51,[261,901,635],132350241],[55,[261,900,635],132383934],[60,[261,901,635],132575344]],
+    "detail_scale": 0.75,
+    "balanced_scale_limit": 1.0,
+    "visual_note": "At 1.00 some tiny droplets were lost. At 0.50 the shot showed little visible gain over 0.75. The timed comparison used ray bias 1e-5."
+  }
+}

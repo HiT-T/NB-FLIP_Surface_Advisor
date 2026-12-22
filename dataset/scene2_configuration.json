@@ -1,0 +1,209 @@
+{
+  "scene_id": "S02",
+  "scene_name": "黏性液体倾倒与堆积",
+  "scene_name_en": "Viscous liquid pouring and accumulation",
+  "scope": "Continuous viscous liquid pouring, bending and accumulation; no clearly developed layered folding or coiling",
+  "provenance": {
+    "user_confirmation": "All Scene 2 experiments used the same simulation cache. Only Voxel Scale and Adaptivity were changed on the PFS nodes. The Scale 1.00 VDB used level-set method 0.",
+    "settings_source": "User statements plus preceding read-only inspection of C:/Users/Lenovo/NB-FLIP.hipnc and representative cache files; not a newly generated simulation or render",
+    "hip_path": "C:/Users/Lenovo/NB-FLIP.hipnc",
+    "archived_hip_snapshot": null
+  },
+  "simulation": {
+    "same_input_across_experiments": true,
+    "input_node": "/obj/Scene_2/original_water",
+    "input_cache_pattern": "E:/experiments/Scene_2/ORIGINAL_WATER/original_$F",
+    "simulation_frame_range": {
+      "start": 1,
+      "end": 120,
+      "step": 1
+    },
+    "simulation_fps": 24,
+    "particle_separation": 0.015,
+    "narrow_band": true,
+    "viscosity": 2000.0,
+    "varying_viscosity": false,
+    "density": 1000.0,
+    "grid_scale": 2.0,
+    "global_substeps": 3,
+    "minimum_substeps": 1,
+    "maximum_substeps": 2,
+    "surface_tension_enabled": false,
+    "reseeding_enabled": true,
+    "settings_source": "Inspected HIP; fixed input cache across experiment variants confirmed by user"
+  },
+  "pfs_common": {
+    "polygon_node": "/obj/Scene_2/pfs_polygon",
+    "vdb_node": "/obj/Scene_2/pfs_vdb",
+    "node_type": "particlefluidsurface::3.0",
+    "input_node": "/obj/Scene_2/original_water",
+    "method": "Average Position",
+    "particle_separation": 0.015,
+    "influence_scale": 2.0,
+    "droplet_scale": 0.9,
+    "union_compressed_fluid_surface": true,
+    "isovalue": 0.0,
+    "smoothing_enabled": true,
+    "smoothing_operation": "Mean Curvature",
+    "smoothing_iterations": 2,
+    "smoothing_mask_enabled": false,
+    "dilate_enabled": false,
+    "erode_enabled": false,
+    "final_smoothing_enabled": false,
+    "bounding_box_enabled": false,
+    "closed_boundaries": true,
+    "closed_ends": false,
+    "attribute_transfer_enabled": false,
+    "varied_parameters": [
+      "voxel_scale",
+      "polygon_adaptivity"
+    ],
+    "voxel_sizes": {
+      "scale_0.75": 0.01125,
+      "scale_1.00": 0.015
+    },
+    "adaptivity_note": "Adaptivity applies to polygon extraction, not direct Surface VDB output"
+  },
+  "render_common": {
+    "software": "Houdini 21.0.440",
+    "engine": "Karma XPU",
+    "render_node": "/out/karma1",
+    "camera_node": "/obj/cam1",
+    "camera_translation": [
+      24.17752310197461,
+      18.811233205351613,
+      30.178639553599734
+    ],
+    "camera_rotation_degrees": [
+      -30.0,
+      45.0,
+      0.0
+    ],
+    "camera_focal_length_mm": 50.0,
+    "camera_aperture_mm": 41.4213562373095,
+    "resolution": [
+      1280,
+      720
+    ],
+    "path_traced_samples": 64,
+    "denoiser": "off",
+    "motion_blur": false,
+    "diffuse_limit": 1,
+    "reflection_limit": 4,
+    "refraction_limit": 4,
+    "volume_limit": 0,
+    "light_sampling_quality": 1.0,
+    "material_node": "/mat/whitewater",
+    "material_type": "mtlxstandard_surface",
+    "material_role": "Uniform transparent liquid test material; node name does not mean a foam shader or a calibrated honey material",
+    "material": {
+      "base": 0.0,
+      "specular": 1.0,
+      "specular_roughness": 0.02,
+      "specular_IOR": 1.333,
+      "transmission": 1.0,
+      "transmission_color": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "transmission_depth": 0.0,
+      "thin_walled": false,
+      "normal_or_bump_input_connected": false
+    },
+    "environment_light_node": "/obj/envlight1",
+    "environment_image": "C:/Users/Lenovo/OneDrive - Rutgers University/桌面/air_museum_playground_8k.exr",
+    "environment_intensity": 1.0,
+    "environment_exposure": 0.0,
+    "levelset_methods": {
+      "scale_0.75": [
+        0,
+        1
+      ],
+      "scale_1.00": [
+        0
+      ]
+    },
+    "levelset_method_source": "User-confirmed per experiment; environment variable is recorded separately from HIP settings",
+    "frame_range": {
+      "start": 91,
+      "end": 120,
+      "step": 1
+    },
+    "diagnostic_4k_images": "Separate frame-106 diagnostic at 3840x2160 and 64/1024 samples; not mixed into the 30-frame video performance comparison"
+  },
+  "hardware": {
+    "cpu": "Intel Core i7-12700H",
+    "ram_gb": 16,
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "gpu_vram_gb": 6,
+    "source": "Previously supplied user hardware screenshots; not a render-device log",
+    "active_xpu_devices": null
+  },
+  "cache_evidence": {
+    "input_and_reference_vdb_container_format": "hjson (Houdini JSON Geometry), verified with gstat",
+    "polygon_cache_container_format": null,
+    "internal_compression_codec": null,
+    "input_contents": "Packed particle geometries and two VDB grids in inspected frame 120",
+    "reference_contents": "One float level-set grid named surface; not saved as half float",
+    "polygon_cache_pattern_in_hip": "E:/experiments/Scene_2/polygon/frame_$F",
+    "polygon_cache_status_at_inspection": "frame_120 was absent; historical counts and sizes retained from user measurements",
+    "size_units": "User-reported MB/KB; exact bytes and decimal/binary convention not supplied"
+  },
+  "measurement_scope": {
+    "reconstruction_and_cache_frames": {
+      "start": 91,
+      "end": 120,
+      "count": 30
+    },
+    "render_frames": {
+      "start": 91,
+      "end": 120,
+      "count": 30
+    },
+    "geometry_counts_frame": 120,
+    "surface_error_frames": [
+      91,
+      106,
+      120
+    ],
+    "video_pairing": "By scene frame index, not elapsed playback seconds; original VS0.75 Polygon adt0.005 video is 24 FPS, other compared videos are 21 FPS",
+    "timing_start_stop_boundary": null,
+    "historical_foreground_background_mode_by_variant": null,
+    "repeat_count": null,
+    "peak_ram_bytes": null,
+    "peak_vram_bytes": null
+  },
+  "surface_error_reference": {
+    "node_path": "/obj/Scene_2/filecache_VDB",
+    "upstream_pfs_node": "/obj/Scene_2/pfs_vdb",
+    "cache_pattern": "E:/experiments/Scene_2/VDB/frame_$F",
+    "grid_name": "surface",
+    "voxel_scale": 0.75,
+    "voxel_size": 0.01125,
+    "frames": [
+      91,
+      106,
+      120
+    ],
+    "direction": "Polygon surface samples -> reference SDF at matching frame",
+    "reference_role": "Fixed numerical comparison surface, not physical ground truth",
+    "normalization": "Absolute distance divided by reference voxel size 0.01125, including Scale 1.00 candidates",
+    "sampling_configuration_in_inspected_hip": {
+      "point_count": 10000,
+      "seed": 0,
+      "node_path": "/obj/Scene_2/scatter1"
+    },
+    "sampling_history_note": "Current HIP sampling settings are known; actual point counts for previously supplied measurements were not separately reported",
+    "boundary_filter_in_inspected_hip": "attribwrangle_CAP -> blast_CAP removes artificial_cap group before scatter; coordinate tests use bbox side/bottom planes with eps=0.001",
+    "boundary_filter_limit": "The nodes and intended rule were inspected; actual excluded faces for historical measurements were not revalidated"
+  },
+  "interpretation": {
+    "research_question": "Does keeping the reconstructed SDF for direct rendering offer enough value to offset costs compared with polygon extraction and rendering?",
+    "shared_reconstruction": "Both PFS outputs share implicit reconstruction; liquid merging is not an exclusive advantage of direct VDB output",
+    "visual_limit": "Smoother highlights and pairwise SSIM/MAE do not establish physical truth; fine-detail and geometry-stability superiority remain unproven",
+    "memory_limit": "RAM and VRAM costs were not measured and are not inferred from disk cache size"
+  },
+  "cache_format_followup_record": "dataset/scene2_cache_formats.json",
+  "historical_cost_scope_note": "Original performance fields retain the historical measurements and original cache conditions. Compressed-cache follow-up is separate; no new render timings are inferred."
+}

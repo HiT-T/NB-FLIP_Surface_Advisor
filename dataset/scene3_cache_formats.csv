@@ -1,0 +1,5 @@
+﻿storage_id,representation,polygon_adaptivity,file_format,frame_start,frame_end,pfs_processing_seconds_reported,cache_total_mb_reported,cache_frame_mb_min_reported,cache_frame_mb_max_reported,whole_render_job_seconds_reported
+polygon_adt005_bgeo_sc,Polygon,0.005,.bgeo.sc,51,80,46,70,2.24,2.41,
+polygon_adt0_bgeo_sc,Polygon,0.0,.bgeo.sc,51,80,45,108,3.53,3.69,
+vdb_bgeo_sc,Surface VDB,,.bgeo.sc,51,80,44,130,4.23,4.41,
+vdb_native,Surface VDB,,.vdb,51,80,44,144,4.71,4.98,

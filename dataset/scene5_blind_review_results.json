@@ -1,0 +1,564 @@
+{
+  "run_id": "S05_cup_filling_f0071_0080",
+  "scene_id": "S05",
+  "title": "Liquid pouring and container filling",
+  "performance_file": "scene5_performance.csv",
+  "report": "../docs/SCENE5_EXPERIMENT_RECORD.md",
+  "source_record": {
+    "path": "E:/experiments/Scene_5/情景五.txt",
+    "sha256": "f212082dac6621d174e1ce2e194c7d373346518a0ecfa43e6f546513fd9506ab"
+  },
+  "inputs": {
+    "hip": "C:/Users/Lenovo/NB-FLIP.hipnc",
+    "saved_hip_local": "2026-11-30T19:21",
+    "cache_root": "E:/experiments/Scene_5",
+    "simulation_cache": "ORIGINAL_WATER/original_$F.bgeo.sc",
+    "simulation_length_reported_frames": 120,
+    "simulation_files_present_at_audit": [
+      1,
+      90
+    ],
+    "frame_range": [
+      71,
+      80
+    ],
+    "frame_count": 10,
+    "fps": 24,
+    "geometry_frame": 79,
+    "cache_format": ".bgeo.sc",
+    "effective_particle_separation": 0.015,
+    "vdb_grid_name_f79": "surface"
+  },
+  "saved_setup": {
+    "scope": "Saved HIP and historical template; no per-run scene snapshots or render logs for all 16 variants.",
+    "houdini_version": "21.0.440",
+    "viscosity_solve": false,
+    "viscosity_source": "/obj/Scene_5/flipcontainer/viscosity was off. No physical viscosity value was established by this experiment.",
+    "template_at_recommendation": "/obj/Scene_5/pfs_check",
+    "inputs_one_based": [
+      [
+        "original_water",
+        1
+      ],
+      [
+        "flipcontainer",
+        2
+      ],
+      [
+        "flipcollide",
+        3
+      ]
+    ],
+    "transfer_attributes": false,
+    "smoothing": "Mean Curvature",
+    "smoothing_iterations": 1,
+    "subtract_collision_volumes": true,
+    "collision_offset": 0.001,
+    "camera": "/obj/cam_5",
+    "render_node": "/out/karma1",
+    "material": "/mat/whitewater",
+    "environment_map": "studio_small_09_2k.exr",
+    "renderer": "Karma XPU",
+    "resolution": [
+      1280,
+      1280
+    ],
+    "path_traced_samples": 64,
+    "motion_blur": false,
+    "denoising": false,
+    "reflection_limit": 4,
+    "refraction_limit": 4,
+    "automatic_ray_bias": true,
+    "ray_bias_parameter": 1e-05,
+    "effective_ray_bias_per_run": null,
+    "device_contributions_per_run": null
+  },
+  "measurement_notes": {
+    "performance_file_scope": "Rows A-P belong to the original blind review. Q, R1 and R2 are supplementary known-identity comparisons using the original simulation. S is a separate collider diagnostic using a new simulation and is excluded from same-input representation comparisons.",
+    "time_basis": "Processing plus rendering across the same ten frames. No repeated timings or separately measured I/O, export or process launch overhead.",
+    "cache_units": "As reported; KB/MB conversion and rounding convention unspecified.",
+    "variant_O": "Processing below 1 s; total in [424,425) s. Exact processing and total seconds are empty in the CSV.",
+    "variant_K": "765303 active voxels at frame 79.",
+    "variant_J": "Video identity confirmed by the author after an initial naming error.",
+    "variant_R2": "The 4 s conversion starts from I's cached SDF. CSV processing_plus_render_seconds uses the sum of three reported stages from the common simulation input: 110 + 4 + 142 = 256 s. The single-pass PFS processing field is empty. The 164 MB cache entry is the final mesh alone.",
+    "exr_archive": "RENDER_RESULT was empty at record audit.",
+    "peak_ram": null,
+    "peak_vram": null
+  },
+  "validation": {
+    "frozen_manifest": "NB-FLIP_advisor_runs/advisor_20261129T231618Z_1cba86a1/advisor.json",
+    "evidence_scenes": [
+      "S01",
+      "S02",
+      "S03",
+      "S04"
+    ],
+    "input_frame": 68,
+    "evidence_basis": "cross_case_vote",
+    "frozen_roles": {
+      "detail": "G",
+      "cost": "C",
+      "balanced": "A"
+    },
+    "reviewers": 1,
+    "reviewer": "Project author",
+    "hidden_at_rating": [
+      "parameter values",
+      "output representation",
+      "cost",
+      "recommendation identity",
+      "source filename"
+    ],
+    "review_method": "Anonymous clips, normal playback then synchronized same-frame inspection. Loop wrap excluded. Ties allowed.",
+    "focus": [
+      "top neck and side sheet silhouette",
+      "trackability of lower strands and openings",
+      "highlights and tonal changes around the curved surface"
+    ],
+    "time_tie_margin_seconds": 0,
+    "preregistered_balanced_rule": "Among ordinary passes with trackable openings, prefer the shortest total time; at equal time prefer the smaller cache.",
+    "scale_sampling_seed": 20261130,
+    "openings_null_means": "unsure",
+    "final_visual_tier_definition": "Rank 1 is the highest; null denotes unacceptable. Corrected tiers were elicited after reveal.",
+    "observations_are": "Original single-reviewer visual judgements; apparent triangulation, particles and volume changes have no independent causal confirmation."
+  },
+  "assessments": [
+    {
+      "variant_id": "A",
+      "blind_id": "X04",
+      "locked_ordinary_pass": true,
+      "locked_detail_grade": "best",
+      "locked_openings_trackable": true,
+      "locked_observation_zh": "肉眼看X04和X03几乎没有任何区别，相比于X03没有丢失细节和改变液体形态。",
+      "final_acceptable": true,
+      "final_visual_tier": 3
+    },
+    {
+      "variant_id": "B",
+      "blind_id": "X08",
+      "locked_ordinary_pass": true,
+      "locked_detail_grade": "best",
+      "locked_openings_trackable": true,
+      "locked_observation_zh": "看上去和X03/X04几乎没有区别，区别可以忽略。",
+      "final_acceptable": true,
+      "final_visual_tier": 3
+    },
+    {
+      "variant_id": "C",
+      "blind_id": "X05",
+      "locked_ordinary_pass": true,
+      "locked_detail_grade": "best",
+      "locked_openings_trackable": true,
+      "locked_observation_zh": "左下角锯齿边缘液面的程度介于X01和X03/X04之间，小液滴等细节的保留程度也介于两者之间，但说不上明显变弱。所以detail grade还是best。高光和整体形态并未明显简化。",
+      "final_acceptable": false,
+      "final_visual_tier": null
+    },
+    {
+      "variant_id": "D",
+      "blind_id": "X02",
+      "locked_ordinary_pass": false,
+      "locked_detail_grade": "low",
+      "locked_openings_trackable": true,
+      "locked_observation_zh": "中下段出现奇怪的密集细条纹，明暗相间，不知道是什么成因；放大看杯沿附近，发现polygon的几何被渲染出来了，这令人很不快。",
+      "final_acceptable": false,
+      "final_visual_tier": null
+    },
+    {
+      "variant_id": "E",
+      "blind_id": "X06",
+      "locked_ordinary_pass": false,
+      "locked_detail_grade": "low",
+      "locked_openings_trackable": true,
+      "locked_observation_zh": "非常明显低把三角形和粒子的几何感给渲染了出来，这是严重的问题，直接导致不可取。小液滴比X03/X04更小，但下部液面的厚度更大，液量更多，高光的复杂程度更高",
+      "final_acceptable": false,
+      "final_visual_tier": null
+    },
+    {
+      "variant_id": "F",
+      "blind_id": "X10",
+      "locked_ordinary_pass": false,
+      "locked_detail_grade": "low",
+      "locked_openings_trackable": true,
+      "locked_observation_zh": "弱于X03/X04/X08，好于X01/X07，和X05差不多。所以还是因为左下角边缘液面的锯齿较为明显不要。",
+      "final_acceptable": false,
+      "final_visual_tier": null
+    },
+    {
+      "variant_id": "G",
+      "blind_id": "X03",
+      "locked_ordinary_pass": true,
+      "locked_detail_grade": "best",
+      "locked_openings_trackable": true,
+      "locked_observation_zh": "放大看左下角液面，还是可以发现锯齿状的边缘，但这个明显比X01更细密更准确；相比于X02还是存在明显的液量减少、液面变薄，但相比之下，细节的丢失并不明显，也未观察到几何直接被渲染出来。",
+      "final_acceptable": true,
+      "final_visual_tier": 3
+    },
+    {
+      "variant_id": "H",
+      "blind_id": "X12",
+      "locked_ordinary_pass": true,
+      "locked_detail_grade": "best",
+      "locked_openings_trackable": true,
+      "locked_observation_zh": "X12应该是01-12没有明显锯齿和几何条纹问题的最佳渲染，因为液滴保留最大，液量最多最平滑，高光最复杂但平滑高光看着也很舒爽。",
+      "final_acceptable": true,
+      "final_visual_tier": 2
+    },
+    {
+      "variant_id": "I",
+      "blind_id": "X16",
+      "locked_ordinary_pass": true,
+      "locked_detail_grade": "best",
+      "locked_openings_trackable": true,
+      "locked_observation_zh": "X16是最佳渲染，相当于X02去掉了明暗条纹的问题（其实还是有，但不放大根本看不出来），液体形态比X12/X15更完整，不过没有解决杯沿的凹凸纹理问题，但这无伤大雅。",
+      "final_acceptable": true,
+      "final_visual_tier": 1
+    },
+    {
+      "variant_id": "J",
+      "blind_id": "X15",
+      "locked_ordinary_pass": true,
+      "locked_detail_grade": "best",
+      "locked_openings_trackable": true,
+      "locked_observation_zh": "虽然左下角边缘液面的锯齿有一点点，但杯沿渲染更平滑，而X12则把杯沿渲染出了奇怪的凹凸纹理感。细节保留程度可以把X12和X15并列为01-15的最佳。",
+      "final_acceptable": true,
+      "final_visual_tier": 2
+    },
+    {
+      "variant_id": "K",
+      "blind_id": "X09",
+      "locked_ordinary_pass": false,
+      "locked_detail_grade": "low",
+      "locked_openings_trackable": true,
+      "locked_observation_zh": "细节保留非常充分，看上去跟X02几乎没有区别，如果没有明暗条纹的话，X02/X09肯定是最佳渲染，但因为条纹的存在，绝对不能要。",
+      "final_acceptable": false,
+      "final_visual_tier": null
+    },
+    {
+      "variant_id": "L",
+      "blind_id": "X07",
+      "locked_ordinary_pass": false,
+      "locked_detail_grade": "low",
+      "locked_openings_trackable": true,
+      "locked_observation_zh": "左下角液面边缘锯齿和X01差不多，这是直接导致不选择的严重问题。但是细节保留比X01略好，下部液量明显多余X01,不过和X03/X04相比就弱一些。",
+      "final_acceptable": false,
+      "final_visual_tier": null
+    },
+    {
+      "variant_id": "M",
+      "blind_id": "X11",
+      "locked_ordinary_pass": false,
+      "locked_detail_grade": "low",
+      "locked_openings_trackable": true,
+      "locked_observation_zh": "X11的粒子几何被渲染出来的程度有点恶心了，肯定不能要。",
+      "final_acceptable": false,
+      "final_visual_tier": null
+    },
+    {
+      "variant_id": "N",
+      "blind_id": "X01",
+      "locked_ordinary_pass": false,
+      "locked_detail_grade": "low",
+      "locked_openings_trackable": true,
+      "locked_observation_zh": "71-76帧左下角液面明显存在锯齿状边缘；中下区域液面出现更精细几何原本不存在的开口；71-74帧的顶端坠落小液滴被删除；下部液片液丝被大量切断或删除；高光被明显简化。",
+      "final_acceptable": false,
+      "final_visual_tier": null
+    },
+    {
+      "variant_id": "O",
+      "blind_id": "X14",
+      "locked_ordinary_pass": false,
+      "locked_detail_grade": "low",
+      "locked_openings_trackable": null,
+      "locked_observation_zh": "几何感太重，恶心，绝对不能要。",
+      "final_acceptable": false,
+      "final_visual_tier": null
+    },
+    {
+      "variant_id": "P",
+      "blind_id": "X13",
+      "locked_ordinary_pass": true,
+      "locked_detail_grade": "best",
+      "locked_openings_trackable": true,
+      "locked_observation_zh": "看上去跟X03/X04/X08都差不多。",
+      "final_acceptable": true,
+      "final_visual_tier": 3
+    }
+  ],
+  "locked_outcome": {
+    "ordinary_passes": [
+      "A",
+      "B",
+      "C",
+      "G",
+      "H",
+      "I",
+      "J",
+      "P"
+    ],
+    "highest_tier_ties": [
+      "A",
+      "B",
+      "C",
+      "G",
+      "H",
+      "I",
+      "J",
+      "P"
+    ],
+    "fastest_eligible": "C",
+    "smallest_eligible_cache": "P",
+    "balanced_under_original_rule": "C"
+  },
+  "post_reveal_outcome": {
+    "correction": "The reviewer had left X05/C at pass by mistake. Sawtoothing on the lower-left sheet was as objectionable as in X10/F.",
+    "acceptable_variants": [
+      "A",
+      "B",
+      "G",
+      "H",
+      "I",
+      "J",
+      "P"
+    ],
+    "tier_1": [
+      "I"
+    ],
+    "tier_2": [
+      "H",
+      "J"
+    ],
+    "tier_3": [
+      "G",
+      "A",
+      "B",
+      "P"
+    ],
+    "reviewer_choices": {
+      "cost": "P",
+      "balanced": "J",
+      "detail": "I"
+    },
+    "balanced_under_original_rule_after_correction": "P",
+    "frozen_shortlist_acceptable": [
+      "G",
+      "A"
+    ],
+    "extra_shortlist_time_seconds": 3,
+    "extra_shortlist_disk_mb": 5.65,
+    "best_choice_role_matches": 0,
+    "role_count": 3,
+    "selected_variants_outside_historical_candidate_pool": [
+      "P",
+      "I",
+      "J"
+    ],
+    "balanced_vs_cost": {
+      "extra_seconds": 2,
+      "extra_disk_mb": 0.62
+    },
+    "detail_vs_balanced": {
+      "extra_seconds": 398,
+      "extra_disk_mb": 166.43
+    },
+    "user_wait_or_extra_trials_measured": false
+  },
+  "cross_scene_finding": {
+    "scope": "S01-S05, measured configurations and shots only.",
+    "paper_summary": "In the original cup-filling comparison the reviewer preferred direct Surface VDB (I) for detail. At scale 0.25 and Adaptivity 0, the PFS container mask cut the lower-left polygon sheet. In a subsequent comparison, disabling the container on direct polygon output (R1) and meshing I's SDF without the mask (R2) both restored the rounded sheet. The reviewer judged R1, R2 and I visually comparable at normal viewing size. From the same simulation input the three workflows took 260, 256 and 514 s respectively for ten frames. This shot supports unmasked Polygon for users seeking that appearance with a shorter render.",
+    "basis": "The reviewer called X16 (I) the best render in the blind viewing notes. Several clips shared the original highest score. The reviewer placed I alone in the highest tier after reveal.",
+    "same_scale_comparison": {
+      "variants": ["I", "H"],
+      "vdb_minus_polygon_total_seconds": 290,
+      "vdb_minus_polygon_disk_mb": 145.7
+    },
+    "interpretation": "Resolution affects visible detail and banding in this shot. At VDB scales 0.68 and 0.75, bands in the middle and lower liquid distracted the reviewer. At 0.25 they were hard to notice at normal size. At fixed scale 0.25, matching the effective clipping also changed the visual conclusion. Together with the colliding-jet shot at scale 0.50, these comparisons show that a direct-VDB visual advantage cannot be assumed at matched resolution and clipping.",
+    "limits": "One reviewer, one cup-filling shot and ten frames. Q, R1 and R2 were compared after reveal. Physical volume and the separate effects of shading and reconstruction scale on appearance have not been quantified. Other shots, clipping requirements or rendering conditions may change the choice.",
+    "evidence_reports": [
+      "../docs/SCENE5_EXPERIMENT_RECORD.md",
+      "../docs/SCENE4_EXPERIMENT_RECORD.md",
+      "../docs/ADVISOR_V4_VALIDATION.md"
+    ]
+  },
+  "post_reveal_followup": {
+    "comparison": ["I", "Q"],
+    "comparison_type": "Known-identity paired comparison by the original reviewer after the A-P results were revealed. I is the existing render. Q is a new polygon render.",
+    "question": "Does the visual preference for I persist when polygon Adaptivity is set to 0 at the same Voxel Scale of 0.25?",
+    "frame_range": [71, 80],
+    "measurement_provenance": "The author reported Q processing time, rendering time and cache sizes for the ten frames. Houdini ginfo independently confirmed 1,281,684 polygons and 1,284,744 points in the frame 79 Q cache named in the performance CSV.",
+    "reviewer_preference": "I for detail in this shot",
+    "observations": "The reviewer found I's edges more rounded and the liquid fuller looking. In the paired videos at frames 79-80, the lower-left sheet has a sharper margin in Q; by frame 80 it resembles two thin flaps. In I this region looks rounded and more fluid.",
+    "geometry_diagnosis": {
+      "frame": 80,
+      "source_sdf": "I/vdb_v0.25_f80.bgeo.sc",
+      "polygon_comparison": "Q/polygon_v0.25_adt0_f80.bgeo.sc",
+      "method": "In a separate Houdini 21.0.440 process, feed I's cached surface SDF into convertvdb1 inside the saved S05 PFS. The mask-on and mask-off conversions use the same SDF, including any upstream collision subtraction, at isovalue 0 and Adaptivity 0.",
+      "pfs_crop_settings": {
+        "container": true,
+        "closed_boundaries": false,
+        "use_bounding_box": false,
+        "camera_clipping": false,
+        "surface_mask_offset": -0.03
+      },
+      "mask_on": {
+        "polygons": 1249711,
+        "points": 1252886,
+        "open_edges": 6432,
+        "maximum_absolute_point_component_difference_vs_Q_in_original_order": 0
+      },
+      "mask_off": {
+        "polygons": 1493046,
+        "points": 1493006,
+        "open_edges": 0,
+        "additional_polygons": 243335
+      },
+      "exact_Q_faces_in_unmasked_conversion": 1249711,
+      "projection_check": {
+        "camera": "/obj/cam_5",
+        "method": "First-hit geometry test on an 8-pixel grid, using the saved camera, identity object transform, and the f80 Q cache and unmasked conversion of I. Pixel coordinates start at top left. Samples start 4 pixels inside the rectangle and use pixel centers.",
+        "lower_left_roi_xyxy_half_open": [50, 525, 650, 1225],
+        "missed_both": 2597,
+        "hit_unmasked_only": 454,
+        "hit_Q_only": 0,
+        "hit_both": 3474
+      },
+      "conclusion": "The container mask reproduced Q's frame 80 point coordinates and counts from I's SDF and left open edges. All Q faces are present in the unmasked conversion. Removing the mask restores additional surface visible to the camera in the lower-left comparison region."
+    },
+    "vdb_minus_polygon": {
+      "processing_seconds": -4,
+      "render_seconds": 279,
+      "total_seconds": 275,
+      "disk_mb": 37
+    },
+    "implication": "At this stage the reviewer preferred I to Q, which had the same scale and Adaptivity 0 but an open, clipped mesh. The subsequent R1/R2 test compared the workflows at equivalent extent. Q has no score in the original blind ranking."
+  },
+  "unmasked_followup": {
+    "comparison": ["Q", "I", "R1", "R2"],
+    "design": "Known-identity follow-up to the original 16-way blind review. All four routes use Voxel Scale 0.25. The three mesh routes use Adaptivity 0. I is the existing direct VDB method 1 render. R1 disables the container on the PFS polygon route. R2 meshes I's existing surface SDF without a surface mask.",
+    "frames": [71, 80],
+    "observed_by_reviewer": "With unmasked meshing, the lower-left sheet looks joined at frame 80, its outline curves more naturally and the apparent fullness is restored. The reviewer judged R1, R2 and I close in overall detail at normal viewing size. Small highlight differences may remain.",
+    "frame_71_bands": "All four routes show faint, downward-pointing teeth below the curved highlight left of center. The first liquid interface closely follows the faceted inner cup wall here. Small changes in orientation can modulate reflected and transmitted light. The reviewer found the bands unobtrusive.",
+    "frame_71_band_diagnosis": {
+      "reference_camera": "/obj/cam_5",
+      "approximate_image_region_xyxy_top_left": [450, 725, 530, 775],
+      "method": "Trace camera rays to the frame 71 unmasked R2 mesh. Compare the first-hit positions with the nearest inner collision faces and the normals of those faces with normalized gradients from the corresponding I surface SDF.",
+      "sample_x": [465, 486, 501, 519],
+      "sample_y": 755,
+      "first_hit_distance_to_inner_wall_scene_units": [0.00144, 0.00124, 0.00108, 0.00144],
+      "absolute_normal_dot_products": [0.99995, 0.99960, 0.99961, 0.99982],
+      "inner_collision_tube_radius": 0.400,
+      "inner_collision_tube_segments_around_circumference": 96,
+      "liquid_voxel_size": 0.00375,
+      "geometry_observation": "Across the teeth, the liquid's first-hit depth changes smoothly but its orientation changes in small steps aligned with successive cup-wall faces. The collider's imprint is present in the liquid itself.",
+      "appearance_limits": "Reflection, transmission and later ray intersections were not separated. This test addresses the subtle shared feature at frame 71. It does not identify the origin of every stripe in coarser VDB renders."
+    },
+    "timing_basis_seconds": {
+      "I_sdf_processing_reported": 110,
+      "R1_direct_polygon_processing_reported": 115,
+      "R2_conversion_from_cached_I_reported": 4,
+      "R2_processing_from_simulation_stage_sum": 114,
+      "R2_conversion_plus_render_if_I_exists": 146,
+      "total_from_simulation": {"I": 514, "R1": 260, "R2": 256},
+      "I_minus_R1_total": 254,
+      "I_minus_R2_total": 258
+    },
+    "disk_mb_reported": {
+      "final_output": {"I": 173, "R1": 164, "R2": 164},
+      "I_plus_R2_if_both_retained": 337
+    },
+    "cache_verification": {
+      "method": "Houdini 21.0.440 ginfo confirmed the frame 79 counts. geodiff with floating-point tolerance 0 returned success with no differences for the ten matching R1/R2 cache pairs, including primitive and vertex comparisons. Independently reading P yielded identical point coordinates in storage order for all ten pairs.",
+      "file_count_each": 10,
+      "total_bytes_each": 172349801,
+      "smallest_file_bytes_each": 15719239,
+      "largest_file_bytes_each": 19271691,
+      "f79_polygons_each": 1520858,
+      "f79_points_each": 1520822
+    },
+    "lower_left_roi_video_comparison": {
+      "source": "The four 1280 by 1280 MP4s listed in scene5_performance.csv. Each contains ten frames with successive presentation timestamps 1/24 s apart. Decoded frame indices 0-9 map to scene frames 71-80.",
+      "roi_xyxy_half_open_origin_top_left": [50, 525, 650, 1225],
+      "metric": "Equal-weight mean of the ten per-frame mean absolute decoded grayscale differences in the ROI, with gray values expanded to 0-255. Includes the background pixels in the rectangle.",
+      "mean_abs_gray_difference": {"Q_vs_I": 28.14, "Q_vs_R1": 26.49, "I_vs_R1": 6.18, "I_vs_R2": 6.19, "R1_vs_R2": 2.12}
+    },
+    "selection": "For this shot's unclipped detail target, R1 achieves a comparable appearance to I with 254 s less total time and 9 MB less final cache. R2 also achieves this look when a surface SDF is already available. The corrected reviewer choices among A-P remain in post_reveal_outcome."
+  },
+  "collider_followup": {
+    "variant_id": "S",
+    "comparator": "R1",
+    "design": "Known-identity supplementary test. Both polygon outputs use scale 0.25, adaptivity 0 and no container clipping. S uses a new simulation with 480 instead of 96 columns on both cup tubes. The original 16-way evaluation and subsequent same-input comparisons keep their own results.",
+    "input_audit": "Comparing backup/NB-FLIP_bak369.hipnc with the saved December 2 S HIP found only the two column changes and the output mesh cache path among the immediate Scene_5 SOPs' top-level parameters and connections. The shared ORIGINAL_WATER path now contains the rerun. The 96-column input particle sequence was not found separately in the case directory.",
+    "performance_row": "scene5_performance.csv:S",
+    "cache_bytes": {"total": 158510260, "smallest_frame": 13769424, "largest_frame": 16911646},
+    "closed_mesh_measurements": {
+      "frames": [71, 80],
+      "method": "Per-frame measured area and signed enclosed volume of the final polygon surfaces in scene units, averaged over ten frames. Both sequences had zero open and nonmanifold edges on all frames. Polygon counts are sums over the sequence.",
+      "R1": {"mean_enclosed_volume": 0.7497773, "mean_surface_area": 13.79799, "sequence_polygons": 13642906},
+      "S": {"mean_enclosed_volume": 0.7220783, "mean_surface_area": 12.90288, "sequence_polygons": 12680084},
+      "cavity_volume_estimate": {
+        "frames": [71, 79, 80],
+        "method": "Integrate paired vertical-ray crossings inside the ideal cup cavity of radius 0.4 between y=0.08 and 1.10. Checked at 128, 256 and 384 samples per side. The following volumes are from the 384 grid. Outside includes overflow above the rim.",
+        "R1_inside": [0.50668, 0.50674, 0.50673],
+        "S_inside": [0.50715, 0.50717, 0.50718],
+        "R1_outside": [0.2290, 0.2533, 0.2483],
+        "S_outside": [0.1932, 0.2223, 0.2248]
+      },
+      "scope": "Describes reconstructed output volume. Changes in simulation mass, domain outflow, and surfacing cannot be separately estimated from these two mesh sequences."
+    },
+    "visual_diagnosis": {
+      "body": "The earlier frame 71 comb below the highlight is no longer conspicuous in S; this supports the wall-facet explanation together with the original first-hit normal evidence. The input flow also changed through resimulation.",
+      "upper_left_rim": "A different row of short bright and dark marks persists along the left arc of the rim, visible for example at S frames 75, 77 and 80. The first liquid surface is above the cup; ideal refracted rays reach a second interface formed by PFS collision subtraction at the top lip.",
+      "controlled_reconstruction_frame": 80,
+      "test": "Reuse the S simulation. In memory, replace only the third PFS input with a surface SDF made from the same 480-column Boolean cup at 0.00375 instead of the original 0.0225 spacing. Keep collision offset at 0.001. For 1,577 paired second intersections over the flat annulus (radius 0.410-0.440), compare the height percentiles.",
+      "second_interface_height_p01_p99_original": [1.09048, 1.10040],
+      "second_interface_height_p01_p99_fine": [1.10100001, 1.10100013],
+      "frame_80_render_control": {
+        "scope": "Post-review, single-frame collider diagnostic, separate from the A-P blind review.",
+        "fixed": {"frame": 80, "simulation_cache": "S", "cup_columns_inner_outer": 480, "output": "Polygon", "liquid_voxel_scale": 0.25, "liquid_voxel_size": 0.00375, "adaptivity": 0, "container_mask": false, "subtract_collision_volumes": true, "collision_offset": 0.001},
+        "render": {"camera": "cam_5", "engine": "Karma XPU", "resolution": [1280, 1280], "samples": 64},
+        "roi_xyxy_half_open_top_left": [335, 380, 425, 505],
+        "exr_root": "E:/experiments/Scene_5/RENDER_RESULT",
+        "comparisons": [
+          {"group": "S", "collision_source": "Original FLIP collision field", "collision_voxel_size": 0.0225, "exr": "S_polygon_v0.25_adt0_unmasked_cup-refined_f80.exr", "observation": "Repeated oblique highlights follow the left arc of the rim."},
+          {"group": "T1", "collision_source": "VDB From Polygons on the same cup", "collision_voxel_size": 0.0225, "exr": "T1_polygon_v0.25_adt0_unmasked_cup-refined_coll0225_f80.exr", "observation": "The row of highlights persists at matching locations."},
+          {"group": "T2", "collision_source": "Same node and cup as T1", "collision_voxel_size": 0.00375, "exr": "T2_polygon_v0.25_adt0_unmasked_cup-refined_coll00375_f80.exr", "observation": "The repeated highlights disappear, leaving broader continuous light and dark regions."}
+        ]
+      },
+      "interpretation": "The coarse PFS collision field imprints slopes on the liquid contact face over the flat cup lip. Refining only the collision field in T1/T2 removed the visible row of highlights with the same liquid mesh settings. The transmissive material can amplify changes in surface orientation; individual optical paths were not isolated. This render control tested Polygon at frame 80 only.",
+      "advisor_implication": "Evaluate visible artifacts and their severity across candidates regardless of representation. Shared defects may originate in the collider or its discretization."
+    }
+  },
+  "coarse_grid_followup": {
+    "scope": "Known-identity U1/U2 diagnostic on the 480-column cup resimulation. Original blind candidate O used the 96-column simulation.",
+    "frames_inclusive": [71, 80],
+    "video_dimensions_px": [1280, 1280],
+    "cup_columns_inner_outer": 480,
+    "particle_separation": 0.015,
+    "voxel_scale": 2.0,
+    "measured_voxel_size": 0.03,
+    "grid": "surface",
+    "cache_root": "E:/experiments/Scene_5",
+    "U1": {
+      "output": "Direct Surface VDB",
+      "levelset_method_verified": null,
+      "cache_pattern": "U1/vdb_v2.00_unmasked_cup-refined_f$F.bgeo.sc",
+      "video": "videos/U1_VDB_v2.00_unmasked_cp-refined_f71-80.mp4",
+      "sequence_cache_bytes": 2291988,
+      "frame_79": {"active_voxels": 62963, "active_bbox_dimensions": [54, 60, 55]}
+    },
+    "U2": {
+      "output": "Convert VDB to Polygon from U1",
+      "isovalue": 0,
+      "adaptivity": 0,
+      "surface_mask_connected": false,
+      "cache_pattern": "U2/vtop_v2.00_adt0_unmasked_cup-refined_f$F.bgeo.sc",
+      "video": "videos/U2_vtop_v2.00_adt0_unmasked_cup-refined_f71-80.mp4",
+      "sequence_cache_bytes": 2275419,
+      "frame_79": {"polygons": 16958, "points": 16982}
+    },
+    "provenance_check": "In Houdini 21.0.440, independently mesh each U1 cache at isovalue 0, adaptivity 0 with only the first Convert VDB input connected. Point positions in storage order matched U2 byte-for-byte and ordered vertex-to-point indices matched face-by-face on all 10 frames. Other attributes were not compared.",
+    "frame_79_render_metadata": "Both EXRs report cam_5, Karma XPU and automatic ray bias with numeric field approximately 1e-5. Their names retain v0.25; the cached SDF spacing and the U2 mesh counts identify the coarse comparison. No U1 process log establishing the level-set method was available.",
+    "visual_check_frames": [71, 75, 80],
+    "observation": "Repeated square or diamond-shaped bright patches cover the upper U1 sheet, with longitudinal light/dark structure on the body. At corresponding positions U2 shows more continuous reflections; major hanging sheets remain recognizable. The author's SOP viewport also showed blocks on U1. Mesh wire overlays in the U2 viewport are separate from its rendered appearance.",
+    "scope_of_inference": "At scale 2.00 the widespread grid appearance depends on the rendering route applied to the shared SDF in this shot. Intersections, shading normals and light paths were not isolated. Scale 1.50 and onset thresholds were not tested. No sequence processing or rendering timings were supplied."
+  }
+}

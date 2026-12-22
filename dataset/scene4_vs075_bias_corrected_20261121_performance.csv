@@ -1,0 +1,8 @@
+﻿variant_id,representation,polygon_adaptivity,levelset_method,ray_bias,record_role,pfs_processing_seconds_reported,cache_total_gb_reported,cache_total_bytes_verified,whole_render_job_seconds_reported,processing_plus_render_seconds_reported,shared_geometry_with
+A,Polygon,0,,0.001,retained_polygon_candidate,2286,3.29,3541696413,648,2934,
+B,Polygon,0.005,,0.001,retained_polygon_candidate,1876,2.63,2833308374,599,2475,
+C,Polygon,0.02,,0.001,retained_polygon_candidate,1579,1.67,1794161168,512,2091,
+D,Surface VDB,,0,0.001,bias_diagnostic_baseline,1404,3.85,4135977223,1001,2405,
+E,Surface VDB,,1,0.001,bias_diagnostic_baseline,1404,3.85,4135977223,1226,2630,D
+F,Surface VDB,,0,1e-05,corrected_vdb_candidate,1404,3.85,4135977223,1115,2519,D
+G,Surface VDB,,1,1e-05,corrected_vdb_candidate,1404,3.85,4135977223,1362,2766,D

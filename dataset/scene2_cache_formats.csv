@@ -1,0 +1,8 @@
+﻿scene_id,storage_id,frame_start,frame_end,voxel_scale,actual_voxel_size,representation,polygon_adaptivity,file_format,geometry_processing_seconds_reported,cache_total_mb_reported,cache_frame_size_min_reported,cache_frame_size_max_reported,cache_frame_size_unit_reported,whole_render_job_seconds_reported,total_size_status,eligible_for_total_size_comparisons
+S02,polygon_adt0p005_vs0p75_bgeo_sc,91,120,0.75,0.01125,Polygon,0.005,.bgeo.sc,5,4.2,133,153,KB,,reported_not_independently_verified,True
+S02,polygon_adt0p0_vs0p75_bgeo_sc,91,120,0.75,0.01125,Polygon,0.0,.bgeo.sc,5,4.95,155,182,KB,,reported_not_independently_verified,True
+S02,vdb_vs0p75_bgeo_sc,91,120,0.75,0.01125,Surface VDB,,.bgeo.sc,5,7.95,249,294,KB,,reported_not_independently_verified,True
+S02,vdb_vs0p75_vdb,91,120,0.75,0.01125,Surface VDB,,.vdb,5,8.81,276,326,KB,,user_confirmed_not_independently_verified,True
+S02,polygon_adt0p005_vs1p0_bgeo_sc,91,120,1.0,0.015,Polygon,0.005,.bgeo.sc,4,2.54,81.5,91.9,KB,,reported_not_independently_verified,True
+S02,vdb_vs1p0_bgeo_sc,91,120,1.0,0.015,Surface VDB,,.bgeo.sc,4,4.53,142,168,KB,,reported_not_independently_verified,True
+S02,vdb_vs1p0_vdb,91,120,1.0,0.015,Surface VDB,,.vdb,4,5.18,163,192,KB,,reported_not_independently_verified,True

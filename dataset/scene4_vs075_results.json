@@ -1,0 +1,849 @@
+{
+  "scene_id": "S04",
+  "scene_name": "双液柱碰撞引起的液片翻动与破碎",
+  "scene_name_en": "Impinging-jet sheet flapping and breakup",
+  "frame_range": [
+    31,
+    60
+  ],
+  "provenance": {
+    "timings_and_counts": "User reported; no new simulation, PFS cook or rendering was performed.",
+    "time_units": "User strings such as 16:46 are interpreted as minutes:seconds, not decimal seconds.",
+    "cache_sizes": "Current files verified by read-only filesystem stat. Reported GB/MB retained verbatim; explicit GiB/MiB derived separately from bytes.",
+    "unit_corrections": "User confirmed A 46.5-94.7 and C 23.5-50.2 are MB, not GB.",
+    "geometry_counts": "User-supplied frame60 counts; not independently recounted. Do not substitute counts from older EXRs.",
+    "settings": "User confirms five videos cover 31-60 with the same camera, material, lights and render settings; one material.",
+    "parameters": "Voxel scale .75 and PFS separation .0015 from the established Scene4 setup; voxel size .001125 = their product.",
+    "devices": "Current experiment is after OptiX activation. Per-variant device contributions were not supplied; do not compare absolute times directly with historical CPU-only Scene1/2.",
+    "input_history": "User stated server continued a frame29 .sim checkpoint. Earlier cache inspection found a domain change around frame30; the formal comparison uses shared frames31-60 only. No claim that discarding earlier files erases the simulation history.",
+    "memory": "Peak RAM and VRAM not measured. Disk cache is not runtime memory."
+  },
+  "variants": [
+    {
+      "variant_id": "A",
+      "representation": "Polygon",
+      "polygon_adaptivity": 0,
+      "levelset_method": null,
+      "voxel_scale": 0.75,
+      "particle_separation": 0.0015,
+      "actual_voxel_size": 0.001125,
+      "cache_format": ".bgeo.sc",
+      "frame_start": 31,
+      "frame_end": 60,
+      "frame_count": 30,
+      "pfs_processing_time_mm_ss_reported": "16:46",
+      "pfs_processing_seconds_reported": 1006,
+      "cache_total_gb_reported": 1.96,
+      "cache_frame_mb_range_reported": [
+        46.5,
+        94.7
+      ],
+      "cache_total_bytes_verified": 2110561864,
+      "cache_total_gib_verified": 1.9656139090657234,
+      "cache_frame_bytes_range_verified": [
+        48778310,
+        99324229
+      ],
+      "cache_frame_mib_range_verified": [
+        46.51862144470215,
+        94.72296619415283
+      ],
+      "cache_sequence": "E:\\experiments\\Scene_4\\polygon_adt0\\adt0_f{f}.bgeo.sc",
+      "cache_files": [
+        {
+          "scene_frame": 31,
+          "bytes": 48778310
+        },
+        {
+          "scene_frame": 32,
+          "bytes": 51490923
+        },
+        {
+          "scene_frame": 33,
+          "bytes": 53857444
+        },
+        {
+          "scene_frame": 34,
+          "bytes": 55552399
+        },
+        {
+          "scene_frame": 35,
+          "bytes": 56864046
+        },
+        {
+          "scene_frame": 36,
+          "bytes": 57812345
+        },
+        {
+          "scene_frame": 37,
+          "bytes": 58604820
+        },
+        {
+          "scene_frame": 38,
+          "bytes": 59628783
+        },
+        {
+          "scene_frame": 39,
+          "bytes": 60450282
+        },
+        {
+          "scene_frame": 40,
+          "bytes": 61035446
+        },
+        {
+          "scene_frame": 41,
+          "bytes": 61854043
+        },
+        {
+          "scene_frame": 42,
+          "bytes": 62784097
+        },
+        {
+          "scene_frame": 43,
+          "bytes": 63687544
+        },
+        {
+          "scene_frame": 44,
+          "bytes": 64972100
+        },
+        {
+          "scene_frame": 45,
+          "bytes": 66398899
+        },
+        {
+          "scene_frame": 46,
+          "bytes": 67985899
+        },
+        {
+          "scene_frame": 47,
+          "bytes": 69442311
+        },
+        {
+          "scene_frame": 48,
+          "bytes": 71341121
+        },
+        {
+          "scene_frame": 49,
+          "bytes": 72913457
+        },
+        {
+          "scene_frame": 50,
+          "bytes": 74864197
+        },
+        {
+          "scene_frame": 51,
+          "bytes": 77344536
+        },
+        {
+          "scene_frame": 52,
+          "bytes": 79472891
+        },
+        {
+          "scene_frame": 53,
+          "bytes": 81531666
+        },
+        {
+          "scene_frame": 54,
+          "bytes": 83349595
+        },
+        {
+          "scene_frame": 55,
+          "bytes": 85487786
+        },
+        {
+          "scene_frame": 56,
+          "bytes": 87073348
+        },
+        {
+          "scene_frame": 57,
+          "bytes": 89244823
+        },
+        {
+          "scene_frame": 58,
+          "bytes": 92018136
+        },
+        {
+          "scene_frame": 59,
+          "bytes": 95396388
+        },
+        {
+          "scene_frame": 60,
+          "bytes": 99324229
+        }
+      ],
+      "whole_render_job_time_mm_ss_reported": "5:22",
+      "whole_render_job_seconds_reported": 322,
+      "geometry_count_frame": 60,
+      "polygon_primitives_reported": 7309004,
+      "polygon_points_reported": 7309274,
+      "active_voxels_reported": null,
+      "active_voxel_dimensions_reported": null,
+      "shared_geometry_with": null,
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null
+    },
+    {
+      "variant_id": "B",
+      "representation": "Polygon",
+      "polygon_adaptivity": 0.005,
+      "levelset_method": null,
+      "voxel_scale": 0.75,
+      "particle_separation": 0.0015,
+      "actual_voxel_size": 0.001125,
+      "cache_format": ".bgeo.sc",
+      "frame_start": 31,
+      "frame_end": 60,
+      "frame_count": 30,
+      "pfs_processing_time_mm_ss_reported": "16:49",
+      "pfs_processing_seconds_reported": 1009,
+      "cache_total_gb_reported": 1.67,
+      "cache_frame_mb_range_reported": [
+        39.0,
+        78.5
+      ],
+      "cache_total_bytes_verified": 1801486909,
+      "cache_total_gib_verified": 1.6777654262259603,
+      "cache_frame_bytes_range_verified": [
+        40980365,
+        82345825
+      ],
+      "cache_frame_mib_range_verified": [
+        39.08192157745361,
+        78.53109836578369
+      ],
+      "cache_sequence": "E:\\experiments\\Scene_4\\polygon_adt005\\adt005_f{f}.bgeo.sc",
+      "cache_files": [
+        {
+          "scene_frame": 31,
+          "bytes": 40980365
+        },
+        {
+          "scene_frame": 32,
+          "bytes": 43607752
+        },
+        {
+          "scene_frame": 33,
+          "bytes": 45823151
+        },
+        {
+          "scene_frame": 34,
+          "bytes": 47418533
+        },
+        {
+          "scene_frame": 35,
+          "bytes": 48628705
+        },
+        {
+          "scene_frame": 36,
+          "bytes": 49472330
+        },
+        {
+          "scene_frame": 37,
+          "bytes": 50241277
+        },
+        {
+          "scene_frame": 38,
+          "bytes": 51143137
+        },
+        {
+          "scene_frame": 39,
+          "bytes": 51953928
+        },
+        {
+          "scene_frame": 40,
+          "bytes": 52531246
+        },
+        {
+          "scene_frame": 41,
+          "bytes": 53240011
+        },
+        {
+          "scene_frame": 42,
+          "bytes": 54153965
+        },
+        {
+          "scene_frame": 43,
+          "bytes": 54801122
+        },
+        {
+          "scene_frame": 44,
+          "bytes": 55917298
+        },
+        {
+          "scene_frame": 45,
+          "bytes": 57089971
+        },
+        {
+          "scene_frame": 46,
+          "bytes": 58495754
+        },
+        {
+          "scene_frame": 47,
+          "bytes": 59679985
+        },
+        {
+          "scene_frame": 48,
+          "bytes": 61341012
+        },
+        {
+          "scene_frame": 49,
+          "bytes": 62626120
+        },
+        {
+          "scene_frame": 50,
+          "bytes": 64474843
+        },
+        {
+          "scene_frame": 51,
+          "bytes": 66591114
+        },
+        {
+          "scene_frame": 52,
+          "bytes": 68354544
+        },
+        {
+          "scene_frame": 53,
+          "bytes": 70015725
+        },
+        {
+          "scene_frame": 54,
+          "bytes": 71361225
+        },
+        {
+          "scene_frame": 55,
+          "bytes": 72915081
+        },
+        {
+          "scene_frame": 56,
+          "bytes": 74018449
+        },
+        {
+          "scene_frame": 57,
+          "bytes": 75353340
+        },
+        {
+          "scene_frame": 58,
+          "bytes": 77301927
+        },
+        {
+          "scene_frame": 59,
+          "bytes": 79609174
+        },
+        {
+          "scene_frame": 60,
+          "bytes": 82345825
+        }
+      ],
+      "whole_render_job_time_mm_ss_reported": "5:02",
+      "whole_render_job_seconds_reported": 302,
+      "geometry_count_frame": 60,
+      "polygon_primitives_reported": 6273377,
+      "polygon_points_reported": 5833463,
+      "active_voxels_reported": null,
+      "active_voxel_dimensions_reported": null,
+      "shared_geometry_with": null,
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null
+    },
+    {
+      "variant_id": "C",
+      "representation": "Polygon",
+      "polygon_adaptivity": 0.02,
+      "levelset_method": null,
+      "voxel_scale": 0.75,
+      "particle_separation": 0.0015,
+      "actual_voxel_size": 0.001125,
+      "cache_format": ".bgeo.sc",
+      "frame_start": 31,
+      "frame_end": 60,
+      "frame_count": 30,
+      "pfs_processing_time_mm_ss_reported": "14:22",
+      "pfs_processing_seconds_reported": 862,
+      "cache_total_gb_reported": 1.08,
+      "cache_frame_mb_range_reported": [
+        23.5,
+        50.2
+      ],
+      "cache_total_bytes_verified": 1167768411,
+      "cache_total_gib_verified": 1.0875690830871463,
+      "cache_frame_bytes_range_verified": [
+        24712139,
+        52735644
+      ],
+      "cache_frame_mib_range_verified": [
+        23.56733226776123,
+        50.29262924194336
+      ],
+      "cache_sequence": "E:\\experiments\\Scene_4\\polygon_adt020\\adt020_f{f}.bgeo.sc",
+      "cache_files": [
+        {
+          "scene_frame": 31,
+          "bytes": 24712139
+        },
+        {
+          "scene_frame": 32,
+          "bytes": 26857443
+        },
+        {
+          "scene_frame": 33,
+          "bytes": 28508211
+        },
+        {
+          "scene_frame": 34,
+          "bytes": 29864694
+        },
+        {
+          "scene_frame": 35,
+          "bytes": 30844323
+        },
+        {
+          "scene_frame": 36,
+          "bytes": 31535497
+        },
+        {
+          "scene_frame": 37,
+          "bytes": 32045697
+        },
+        {
+          "scene_frame": 38,
+          "bytes": 32781122
+        },
+        {
+          "scene_frame": 39,
+          "bytes": 33419637
+        },
+        {
+          "scene_frame": 40,
+          "bytes": 33838049
+        },
+        {
+          "scene_frame": 41,
+          "bytes": 34415962
+        },
+        {
+          "scene_frame": 42,
+          "bytes": 35050368
+        },
+        {
+          "scene_frame": 43,
+          "bytes": 35507368
+        },
+        {
+          "scene_frame": 44,
+          "bytes": 36344816
+        },
+        {
+          "scene_frame": 45,
+          "bytes": 37293754
+        },
+        {
+          "scene_frame": 46,
+          "bytes": 38329913
+        },
+        {
+          "scene_frame": 47,
+          "bytes": 39128012
+        },
+        {
+          "scene_frame": 48,
+          "bytes": 40338659
+        },
+        {
+          "scene_frame": 49,
+          "bytes": 41293183
+        },
+        {
+          "scene_frame": 50,
+          "bytes": 42560966
+        },
+        {
+          "scene_frame": 51,
+          "bytes": 44099401
+        },
+        {
+          "scene_frame": 52,
+          "bytes": 45296117
+        },
+        {
+          "scene_frame": 53,
+          "bytes": 46446018
+        },
+        {
+          "scene_frame": 54,
+          "bytes": 47315491
+        },
+        {
+          "scene_frame": 55,
+          "bytes": 48118321
+        },
+        {
+          "scene_frame": 56,
+          "bytes": 48598142
+        },
+        {
+          "scene_frame": 57,
+          "bytes": 49141892
+        },
+        {
+          "scene_frame": 58,
+          "bytes": 50063868
+        },
+        {
+          "scene_frame": 59,
+          "bytes": 51283704
+        },
+        {
+          "scene_frame": 60,
+          "bytes": 52735644
+        }
+      ],
+      "whole_render_job_time_mm_ss_reported": "4:12",
+      "whole_render_job_seconds_reported": 252,
+      "geometry_count_frame": 60,
+      "polygon_primitives_reported": 4135046,
+      "polygon_points_reported": 3654485,
+      "active_voxels_reported": null,
+      "active_voxel_dimensions_reported": null,
+      "shared_geometry_with": null,
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null
+    },
+    {
+      "variant_id": "D",
+      "representation": "Surface VDB",
+      "polygon_adaptivity": null,
+      "levelset_method": 0,
+      "voxel_scale": 0.75,
+      "particle_separation": 0.0015,
+      "actual_voxel_size": 0.001125,
+      "cache_format": ".bgeo.sc",
+      "frame_start": 31,
+      "frame_end": 60,
+      "frame_count": 30,
+      "pfs_processing_time_mm_ss_reported": "14:02",
+      "pfs_processing_seconds_reported": 842,
+      "cache_total_gb_reported": 2.41,
+      "cache_frame_mb_range_reported": [
+        58.8,
+        113
+      ],
+      "cache_total_bytes_verified": 2595668462,
+      "cache_total_gib_verified": 2.4174046348780394,
+      "cache_frame_bytes_range_verified": [
+        61688192,
+        118936325
+      ],
+      "cache_frame_mib_range_verified": [
+        58.8304443359375,
+        113.42651844024658
+      ],
+      "cache_sequence": "E:\\experiments\\Scene_4\\VDB\\vdb_f{f}.bgeo.sc",
+      "cache_files": [
+        {
+          "scene_frame": 31,
+          "bytes": 61688192
+        },
+        {
+          "scene_frame": 32,
+          "bytes": 64787744
+        },
+        {
+          "scene_frame": 33,
+          "bytes": 67637015
+        },
+        {
+          "scene_frame": 34,
+          "bytes": 69633041
+        },
+        {
+          "scene_frame": 35,
+          "bytes": 71303746
+        },
+        {
+          "scene_frame": 36,
+          "bytes": 72567959
+        },
+        {
+          "scene_frame": 37,
+          "bytes": 73670508
+        },
+        {
+          "scene_frame": 38,
+          "bytes": 74931790
+        },
+        {
+          "scene_frame": 39,
+          "bytes": 75896722
+        },
+        {
+          "scene_frame": 40,
+          "bytes": 76567569
+        },
+        {
+          "scene_frame": 41,
+          "bytes": 77417823
+        },
+        {
+          "scene_frame": 42,
+          "bytes": 78454402
+        },
+        {
+          "scene_frame": 43,
+          "bytes": 79461126
+        },
+        {
+          "scene_frame": 44,
+          "bytes": 80898758
+        },
+        {
+          "scene_frame": 45,
+          "bytes": 82565379
+        },
+        {
+          "scene_frame": 46,
+          "bytes": 84315281
+        },
+        {
+          "scene_frame": 47,
+          "bytes": 85806163
+        },
+        {
+          "scene_frame": 48,
+          "bytes": 87784886
+        },
+        {
+          "scene_frame": 49,
+          "bytes": 89376104
+        },
+        {
+          "scene_frame": 50,
+          "bytes": 91460038
+        },
+        {
+          "scene_frame": 51,
+          "bytes": 94014670
+        },
+        {
+          "scene_frame": 52,
+          "bytes": 96323405
+        },
+        {
+          "scene_frame": 53,
+          "bytes": 98615081
+        },
+        {
+          "scene_frame": 54,
+          "bytes": 100572562
+        },
+        {
+          "scene_frame": 55,
+          "bytes": 102975689
+        },
+        {
+          "scene_frame": 56,
+          "bytes": 105004229
+        },
+        {
+          "scene_frame": 57,
+          "bytes": 107486350
+        },
+        {
+          "scene_frame": 58,
+          "bytes": 110803053
+        },
+        {
+          "scene_frame": 59,
+          "bytes": 114712852
+        },
+        {
+          "scene_frame": 60,
+          "bytes": 118936325
+        }
+      ],
+      "whole_render_job_time_mm_ss_reported": "5:52",
+      "whole_render_job_seconds_reported": 352,
+      "geometry_count_frame": 60,
+      "polygon_primitives_reported": null,
+      "polygon_points_reported": null,
+      "active_voxels_reported": 28705490,
+      "active_voxel_dimensions_reported": [
+        354,
+        1623,
+        1100
+      ],
+      "shared_geometry_with": null,
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null
+    },
+    {
+      "variant_id": "E",
+      "representation": "Surface VDB",
+      "polygon_adaptivity": null,
+      "levelset_method": 1,
+      "voxel_scale": 0.75,
+      "particle_separation": 0.0015,
+      "actual_voxel_size": 0.001125,
+      "cache_format": ".bgeo.sc",
+      "frame_start": 31,
+      "frame_end": 60,
+      "frame_count": 30,
+      "pfs_processing_time_mm_ss_reported": "14:02",
+      "pfs_processing_seconds_reported": 842,
+      "cache_total_gb_reported": 2.41,
+      "cache_frame_mb_range_reported": [
+        58.8,
+        113
+      ],
+      "cache_total_bytes_verified": 2595668462,
+      "cache_total_gib_verified": 2.4174046348780394,
+      "cache_frame_bytes_range_verified": [
+        61688192,
+        118936325
+      ],
+      "cache_frame_mib_range_verified": [
+        58.8304443359375,
+        113.42651844024658
+      ],
+      "cache_sequence": "E:\\experiments\\Scene_4\\VDB\\vdb_f{f}.bgeo.sc",
+      "cache_files": [
+        {
+          "scene_frame": 31,
+          "bytes": 61688192
+        },
+        {
+          "scene_frame": 32,
+          "bytes": 64787744
+        },
+        {
+          "scene_frame": 33,
+          "bytes": 67637015
+        },
+        {
+          "scene_frame": 34,
+          "bytes": 69633041
+        },
+        {
+          "scene_frame": 35,
+          "bytes": 71303746
+        },
+        {
+          "scene_frame": 36,
+          "bytes": 72567959
+        },
+        {
+          "scene_frame": 37,
+          "bytes": 73670508
+        },
+        {
+          "scene_frame": 38,
+          "bytes": 74931790
+        },
+        {
+          "scene_frame": 39,
+          "bytes": 75896722
+        },
+        {
+          "scene_frame": 40,
+          "bytes": 76567569
+        },
+        {
+          "scene_frame": 41,
+          "bytes": 77417823
+        },
+        {
+          "scene_frame": 42,
+          "bytes": 78454402
+        },
+        {
+          "scene_frame": 43,
+          "bytes": 79461126
+        },
+        {
+          "scene_frame": 44,
+          "bytes": 80898758
+        },
+        {
+          "scene_frame": 45,
+          "bytes": 82565379
+        },
+        {
+          "scene_frame": 46,
+          "bytes": 84315281
+        },
+        {
+          "scene_frame": 47,
+          "bytes": 85806163
+        },
+        {
+          "scene_frame": 48,
+          "bytes": 87784886
+        },
+        {
+          "scene_frame": 49,
+          "bytes": 89376104
+        },
+        {
+          "scene_frame": 50,
+          "bytes": 91460038
+        },
+        {
+          "scene_frame": 51,
+          "bytes": 94014670
+        },
+        {
+          "scene_frame": 52,
+          "bytes": 96323405
+        },
+        {
+          "scene_frame": 53,
+          "bytes": 98615081
+        },
+        {
+          "scene_frame": 54,
+          "bytes": 100572562
+        },
+        {
+          "scene_frame": 55,
+          "bytes": 102975689
+        },
+        {
+          "scene_frame": 56,
+          "bytes": 105004229
+        },
+        {
+          "scene_frame": 57,
+          "bytes": 107486350
+        },
+        {
+          "scene_frame": 58,
+          "bytes": 110803053
+        },
+        {
+          "scene_frame": 59,
+          "bytes": 114712852
+        },
+        {
+          "scene_frame": 60,
+          "bytes": 118936325
+        }
+      ],
+      "whole_render_job_time_mm_ss_reported": "6:31",
+      "whole_render_job_seconds_reported": 391,
+      "geometry_count_frame": 60,
+      "polygon_primitives_reported": null,
+      "polygon_points_reported": null,
+      "active_voxels_reported": 28705490,
+      "active_voxel_dimensions_reported": [
+        354,
+        1623,
+        1100
+      ],
+      "shared_geometry_with": "D",
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null
+    }
+  ],
+  "visual_comparisons": "dataset/scene4_vs075_visual_comparisons.json",
+  "analysis_report": "analysis/scene4_v075_methods_20261116/REPORT.md",
+  "interactive_viewer": "analysis/scene4_v075_methods_20261116/viewer.html"
+}

@@ -1,0 +1,226 @@
+{
+  "measurement_id": "S01_vs100_polygon_to_sdf_f0030_0040",
+  "related_visual_comparison_id": "S01_vs100_polygon_vs_vdb_f0030_0040",
+  "scene_id": "S01",
+  "scene_name": "角色拍击水面引起的飞溅",
+  "configuration": {
+    "voxel_scale": 1.0,
+    "reference_voxel_size": 0.04,
+    "particle_separation": 0.04,
+    "polygon_adaptivity": 0.005,
+    "frame_range": {
+      "start": 30,
+      "end": 40,
+      "step": 1
+    },
+    "source": "user supplied Voxel Scale 1.00, voxel size 0.04 and frame measurements; Particle Separation 0.04 and Polygon Adaptivity 0.005 confirmed in preceding video comparison; no new Houdini measurement performed"
+  },
+  "measurement": {
+    "direction": "Polygon surface samples -> reference SDF",
+    "distance_statistic": "absolute sampled SDF value",
+    "distance_units": "Houdini scene length units; no meters assumption",
+    "reference": "PFS Surface VDB, reported Voxel Scale 1.00 and voxel size 0.04; actual reference grid not independently inspected; not physical ground truth",
+    "sample_count_source": "user confirmed 10000 samples per frame for this measurement",
+    "sampling_seed": null,
+    "sampling_method_details": null,
+    "surface_region": "free-surface measurement based on preceding experiment context; artificial-boundary exclusion was not independently rechecked for this submitted dataset",
+    "per_frame_voxel_statistics": "frames[].mean_voxels and p95_voxels recalculated from submitted absolute distances divided by reported reference_voxel_size=0.04; user-reported 0.03-normalized statistics retained separately in reported_voxel_statistics"
+  },
+  "frames": [
+    {
+      "frame": 30,
+      "sample_count": 10000,
+      "mean_error": 0.000848345,
+      "mean_voxels": 0.021208625,
+      "p95_error": 0.00262838,
+      "p95_voxels": 0.0657095
+    },
+    {
+      "frame": 31,
+      "sample_count": 10000,
+      "mean_error": 0.000835847,
+      "mean_voxels": 0.020896175,
+      "p95_error": 0.00255711,
+      "p95_voxels": 0.06392775
+    },
+    {
+      "frame": 32,
+      "sample_count": 10000,
+      "mean_error": 0.00085085,
+      "mean_voxels": 0.02127125,
+      "p95_error": 0.00258104,
+      "p95_voxels": 0.064526
+    },
+    {
+      "frame": 33,
+      "sample_count": 10000,
+      "mean_error": 0.000830363,
+      "mean_voxels": 0.020759075,
+      "p95_error": 0.00258024,
+      "p95_voxels": 0.064506
+    },
+    {
+      "frame": 34,
+      "sample_count": 10000,
+      "mean_error": 0.000842982,
+      "mean_voxels": 0.02107455,
+      "p95_error": 0.00265525,
+      "p95_voxels": 0.06638125
+    },
+    {
+      "frame": 35,
+      "sample_count": 10000,
+      "mean_error": 0.000838464,
+      "mean_voxels": 0.0209616,
+      "p95_error": 0.00258668,
+      "p95_voxels": 0.064667
+    },
+    {
+      "frame": 36,
+      "sample_count": 10000,
+      "mean_error": 0.000835132,
+      "mean_voxels": 0.0208783,
+      "p95_error": 0.00256559,
+      "p95_voxels": 0.06413975
+    },
+    {
+      "frame": 37,
+      "sample_count": 10000,
+      "mean_error": 0.00083215,
+      "mean_voxels": 0.02080375,
+      "p95_error": 0.00253582,
+      "p95_voxels": 0.0633955
+    },
+    {
+      "frame": 38,
+      "sample_count": 10000,
+      "mean_error": 0.000834787,
+      "mean_voxels": 0.020869675,
+      "p95_error": 0.00256854,
+      "p95_voxels": 0.0642135
+    },
+    {
+      "frame": 39,
+      "sample_count": 10000,
+      "mean_error": 0.000842356,
+      "mean_voxels": 0.0210589,
+      "p95_error": 0.00257539,
+      "p95_voxels": 0.06438475
+    },
+    {
+      "frame": 40,
+      "sample_count": 10000,
+      "mean_error": 0.000815886,
+      "mean_voxels": 0.02039715,
+      "p95_error": 0.00250151,
+      "p95_voxels": 0.06253775
+    }
+  ],
+  "summary": {
+    "frame_count": 11,
+    "total_sample_count": 110000,
+    "sample_weighted_mean_error": 0.0008370147272727272,
+    "average_frame_p95": 0.002575959090909091,
+    "max_frame_mean_error": 0.00085085,
+    "max_frame_mean_error_frame": 32,
+    "max_frame_p95_error": 0.00265525,
+    "max_frame_p95_error_frame": 34
+  },
+  "summary_in_reference_voxels": {
+    "sample_weighted_mean_voxels": 0.020925368181818182,
+    "average_frame_p95_voxels": 0.06439897727272727,
+    "max_frame_mean_voxels": 0.02127125,
+    "max_frame_p95_voxels": 0.06638125
+  },
+  "summary_definitions": {
+    "sample_weighted_mean_error": "sum(sample_count * frame_mean_error) / sum(sample_count); equal to the arithmetic mean of frame means here because all sample counts are 10000",
+    "average_frame_p95": "arithmetic mean of the 11 frame-level P95 values; NOT the P95 of pooled point errors",
+    "max_frame_mean_error": "largest supplied frame mean and its frame number",
+    "max_frame_p95_error": "largest supplied frame P95 and its frame number; not the maximum point error",
+    "summary_in_reference_voxels": "distance summaries divided by user-reported reference_voxel_size=0.04, consistent with recalculated frames[].mean_voxels and p95_voxels; no reference grid verification",
+    "pooled_p95": "not available; cannot be reconstructed from per-frame means, P95 values and sample counts alone",
+    "interpretation": "relative geometric approximation error; time variation alone does not establish animation flicker or instability"
+  },
+  "validation_notes": [
+    {
+      "issue": "original normalization denominator corrected",
+      "status": "resolved for derived voxel statistics",
+      "details": "User confirmed original voxel statistics used denominator 0.03. Normalized frame values recalculated using reported actual voxel size 0.04. User-reported values retained separately; absolute errors and summaries unchanged."
+    },
+    {
+      "issue": "frame 30 user-corrected normalized value inconsistent with supplied absolute error",
+      "frame": 30,
+      "user_corrected_mean_voxels": 0.028782,
+      "mean_error_divided_by_original_0_03": 0.028278166666666667,
+      "recalculated_mean_voxels_at_0_04": 0.021208625,
+      "details": "The corrected reported value still differs from mean_error/0.03. Retained as provenance; derived voxel values use submitted absolute distances without altering them."
+    }
+  ],
+  "reported_voxel_statistics": {
+    "normalization_voxel_size": 0.03,
+    "source": "user confirmed original normalization denominator 0.03 and corrected frame 30 mean_voxels to 0.028782",
+    "frames": [
+      {
+        "frame": 30,
+        "mean_voxels": 0.028782,
+        "p95_voxels": 0.0876126
+      },
+      {
+        "frame": 31,
+        "mean_voxels": 0.0278616,
+        "p95_voxels": 0.0852368
+      },
+      {
+        "frame": 32,
+        "mean_voxels": 0.0283617,
+        "p95_voxels": 0.0860346
+      },
+      {
+        "frame": 33,
+        "mean_voxels": 0.0276788,
+        "p95_voxels": 0.086008
+      },
+      {
+        "frame": 34,
+        "mean_voxels": 0.0280994,
+        "p95_voxels": 0.0885084
+      },
+      {
+        "frame": 35,
+        "mean_voxels": 0.0279488,
+        "p95_voxels": 0.0862227
+      },
+      {
+        "frame": 36,
+        "mean_voxels": 0.0278377,
+        "p95_voxels": 0.0855198
+      },
+      {
+        "frame": 37,
+        "mean_voxels": 0.0277383,
+        "p95_voxels": 0.0845272
+      },
+      {
+        "frame": 38,
+        "mean_voxels": 0.0278262,
+        "p95_voxels": 0.0856182
+      },
+      {
+        "frame": 39,
+        "mean_voxels": 0.0280785,
+        "p95_voxels": 0.0858463
+      },
+      {
+        "frame": 40,
+        "mean_voxels": 0.0271962,
+        "p95_voxels": 0.0833837
+      }
+    ],
+    "frame_30_correction": {
+      "initially_submitted_mean_voxels": 0.282782,
+      "user_corrected_mean_voxels": 0.028782
+    }
+  },
+  "scene_name_en": "Character-induced splashing",
+  "scene_description_record": "docs/SCENE1_DESCRIPTION.md"
+}

@@ -1,0 +1,636 @@
+{
+  "scene_id": "S04",
+  "frame_range": [
+    31,
+    60
+  ],
+  "frame_count": 30,
+  "voxel_scale": 0.75,
+  "variant_labels": {
+    "A": "A | Polygon adt 0",
+    "B": "B | Polygon adt 0.005",
+    "C": "C | Polygon adt 0.020",
+    "D": "D | VDB method 0",
+    "E": "E | VDB method 1"
+  },
+  "single_material": true,
+  "matching_render_settings": "User-confirmed",
+  "observations": {
+    "BA": {
+      "left": "B",
+      "reference": "A",
+      "items": [
+        {
+          "item": "Sheet bends, openings and narrow links",
+          "item_zh": "液片弯折、孔洞与窄连接",
+          "observation": "Main bends, holes and link locations remain close; no clear large structural loss identified.",
+          "observation_zh": "主要弯折、孔洞及连接位置接近，未见明确的大结构损失。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "液丝、分叉与分离液滴",
+          "observation": "Main strands and branches can be matched. Complete retention of the finest strands and droplets is undetermined.",
+          "observation_zh": "主要液丝与分叉可对应；极细液丝和小液滴是否完全保留，无法判断。"
+        },
+        {
+          "item": "Highlights, local shading and faceting",
+          "item_zh": "高光、局部明暗与面片感",
+          "observation": "Small bright points and fine shading differ slightly; no clear added faceting identified.",
+          "observation_zh": "局部亮点、细碎明暗略有变化；未见明确新增面片感。"
+        },
+        {
+          "item": "Abrupt temporal changes or structural disappearance",
+          "item_zh": "连续帧中的突兀跳变或结构消失",
+          "observation": "No B-only abnormal disappearance localized in 31-60. Link changes in 45-46 and 59-60 also occur in A.",
+          "observation_zh": "31–60帧未定位到B独有的异常消失；45–46、59–60帧的连接变化在A中也存在。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Viable candidate: small visible changes from A with lower cache and render cost.",
+          "observation_zh": "可接受候选；相对A的可见变化小，缓存和渲染成本更低。"
+        }
+      ]
+    },
+    "CA": {
+      "left": "C",
+      "reference": "A",
+      "items": [
+        {
+          "item": "Sheet bends, openings and narrow links",
+          "item_zh": "液片弯折、孔洞与窄连接",
+          "observation": "Main folds and holes remain. Small rim changes do not establish definite hole closure or lost liquid bridges.",
+          "observation_zh": "主要弯折和孔洞仍保留；细边缘略有变化，未确认明显孔洞闭合或液桥丢失。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "液丝、分叉与分离液滴",
+          "observation": "Main web strands and branches remain matchable; subpixel structure loss cannot be ruled out.",
+          "observation_zh": "主要网状液丝与分叉仍可对应；不能排除亚像素细结构损失。"
+        },
+        {
+          "item": "Highlights, local shading and faceting",
+          "item_zh": "高光、局部明暗与面片感",
+          "observation": "Some fine shading looks flatter or simplified, especially in native crops at 31 and 59-60; no clear large facets.",
+          "observation_zh": "部分细碎表面明暗看起来更平、略简化，31、59–60帧放大时较易比较；未见明显大面片。"
+        },
+        {
+          "item": "Abrupt temporal changes or structural disappearance",
+          "item_zh": "连续帧中的突兀跳变或结构消失",
+          "observation": "No C-only abrupt structural disappearance localized in 31-60; identical framewise topology is not established.",
+          "observation_zh": "31–60帧未定位到C独有的突兀结构消失；不能据此证明逐帧拓扑完全相同。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Viable lower-cost candidate. Prefer B when magnified fine surface variation is a priority.",
+          "observation_zh": "可接受的低成本候选；若重点保留放大后的细碎起伏，可优先B。"
+        }
+      ]
+    },
+    "AD": {
+      "left": "A",
+      "reference": "D",
+      "items": [
+        {
+          "item": "Sheet bends, openings and narrow links",
+          "item_zh": "液片弯折、孔洞与窄连接",
+          "observation": "Similar broad contours and main sheet bends; no overall shape advantage established.",
+          "observation_zh": "整体轮廓及主要液片弯折接近，未见明确的整体形态优劣。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "液丝、分叉与分离液滴",
+          "observation": "Main openings, links and strands can be matched. Fine rim brightness differs without proving superior microstructure retention.",
+          "observation_zh": "主要开口、连接和液丝均可对应；细边缘亮暗有差别，无法可靠判断谁保留更多微小结构。"
+        },
+        {
+          "item": "Highlights, local shading and faceting",
+          "item_zh": "高光、局部明暗与面片感",
+          "observation": "Local bright points and relief shading differ; some m0 edge highlights are more fragmented, but the difference is mild in this scene.",
+          "observation_zh": "局部亮点和凹凸明暗存在差别；m0部分细边缘亮点更碎，但本场景差异较轻。"
+        },
+        {
+          "item": "Abrupt temporal changes or structural disappearance",
+          "item_zh": "连续帧中的突兀跳变或结构消失",
+          "observation": "Both show shape changes in 45-46 and 59-60. No A-only or D-only abnormal face flip or disappearance localized.",
+          "observation_zh": "45–46、59–60帧的形态变化两组均有；未定位到A或D独有的异常翻面或结构消失。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Both are viable at this view. No clear VDB visual benefit found that offsets its extra cache and render cost.",
+          "observation_zh": "两者均可作为当前镜头的视觉候选；未发现VDB足以抵偿额外缓存及渲染成本的明确视觉收益。"
+        }
+      ]
+    },
+    "BD": {
+      "left": "B",
+      "reference": "D",
+      "items": [
+        {
+          "item": "Sheet bends, openings and narrow links",
+          "item_zh": "液片弯折、孔洞与窄连接",
+          "observation": "Similar broad contours and main sheet bends; no overall shape advantage established.",
+          "observation_zh": "整体轮廓及主要液片弯折接近，未见明确的整体形态优劣。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "液丝、分叉与分离液滴",
+          "observation": "Main openings, links and strands can be matched. Fine rim brightness differs without proving superior microstructure retention.",
+          "observation_zh": "主要开口、连接和液丝均可对应；细边缘亮暗有差别，无法可靠判断谁保留更多微小结构。"
+        },
+        {
+          "item": "Highlights, local shading and faceting",
+          "item_zh": "高光、局部明暗与面片感",
+          "observation": "Local bright points and relief shading differ; some m0 edge highlights are more fragmented, but the difference is mild in this scene.",
+          "observation_zh": "局部亮点和凹凸明暗存在差别；m0部分细边缘亮点更碎，但本场景差异较轻。"
+        },
+        {
+          "item": "Abrupt temporal changes or structural disappearance",
+          "item_zh": "连续帧中的突兀跳变或结构消失",
+          "observation": "Both show shape changes in 45-46 and 59-60. No B-only or D-only abnormal face flip or disappearance localized.",
+          "observation_zh": "45–46、59–60帧的形态变化两组均有；未定位到B或D独有的异常翻面或结构消失。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Both are viable at this view. No clear VDB visual benefit found that offsets its extra cache and render cost.",
+          "observation_zh": "两者均可作为当前镜头的视觉候选；未发现VDB足以抵偿额外缓存及渲染成本的明确视觉收益。"
+        }
+      ]
+    },
+    "CD": {
+      "left": "C",
+      "reference": "D",
+      "items": [
+        {
+          "item": "Sheet bends, openings and narrow links",
+          "item_zh": "液片弯折、孔洞与窄连接",
+          "observation": "Similar broad contours and main sheet bends; no overall shape advantage established.",
+          "observation_zh": "整体轮廓及主要液片弯折接近，未见明确的整体形态优劣。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "液丝、分叉与分离液滴",
+          "observation": "Main openings, links and strands can be matched. Fine rim brightness differs without proving superior microstructure retention.",
+          "observation_zh": "主要开口、连接和液丝均可对应；细边缘亮暗有差别，无法可靠判断谁保留更多微小结构。"
+        },
+        {
+          "item": "Highlights, local shading and faceting",
+          "item_zh": "高光、局部明暗与面片感",
+          "observation": "C has slightly simplified fine shading; some m0 edge highlights are more fragmented, but the difference is mild in this scene.",
+          "observation_zh": "C的细碎明暗略简化；m0部分细边缘亮点更碎，但本场景差异较轻。"
+        },
+        {
+          "item": "Abrupt temporal changes or structural disappearance",
+          "item_zh": "连续帧中的突兀跳变或结构消失",
+          "observation": "Both show shape changes in 45-46 and 59-60. No C-only or D-only abnormal face flip or disappearance localized.",
+          "observation_zh": "45–46、59–60帧的形态变化两组均有；未定位到C或D独有的异常翻面或结构消失。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Both are viable at this view. C costs less, with some fine shading simplification.",
+          "observation_zh": "两者均可作为当前镜头的视觉候选；C成本更低，需接受少量细碎明暗简化。"
+        }
+      ]
+    },
+    "AE": {
+      "left": "A",
+      "reference": "E",
+      "items": [
+        {
+          "item": "Sheet bends, openings and narrow links",
+          "item_zh": "液片弯折、孔洞与窄连接",
+          "observation": "Similar broad contours and main sheet bends; no overall shape advantage established.",
+          "observation_zh": "整体轮廓及主要液片弯折接近，未见明确的整体形态优劣。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "液丝、分叉与分离液滴",
+          "observation": "Main openings, links and strands can be matched. Fine rim brightness differs without proving superior microstructure retention.",
+          "observation_zh": "主要开口、连接和液丝均可对应；细边缘亮暗有差别，无法可靠判断谁保留更多微小结构。"
+        },
+        {
+          "item": "Highlights, local shading and faceting",
+          "item_zh": "高光、局部明暗与面片感",
+          "observation": "Local bright points and relief shading differ; m1 still differs from Polygon in local bright points and shaded surface texture.",
+          "observation_zh": "局部亮点和凹凸明暗存在差别；m1仍与Polygon存在局部亮点和阴影纹理差异。"
+        },
+        {
+          "item": "Abrupt temporal changes or structural disappearance",
+          "item_zh": "连续帧中的突兀跳变或结构消失",
+          "observation": "Both show shape changes in 45-46 and 59-60. No A-only or E-only abnormal face flip or disappearance localized.",
+          "observation_zh": "45–46、59–60帧的形态变化两组均有；未定位到A或E独有的异常翻面或结构消失。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Both are viable at this view. No clear VDB visual benefit found that offsets its extra cache and render cost.",
+          "observation_zh": "两者均可作为当前镜头的视觉候选；未发现VDB足以抵偿额外缓存及渲染成本的明确视觉收益。"
+        }
+      ]
+    },
+    "BE": {
+      "left": "B",
+      "reference": "E",
+      "items": [
+        {
+          "item": "Sheet bends, openings and narrow links",
+          "item_zh": "液片弯折、孔洞与窄连接",
+          "observation": "Similar broad contours and main sheet bends; no overall shape advantage established.",
+          "observation_zh": "整体轮廓及主要液片弯折接近，未见明确的整体形态优劣。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "液丝、分叉与分离液滴",
+          "observation": "Main openings, links and strands can be matched. Fine rim brightness differs without proving superior microstructure retention.",
+          "observation_zh": "主要开口、连接和液丝均可对应；细边缘亮暗有差别，无法可靠判断谁保留更多微小结构。"
+        },
+        {
+          "item": "Highlights, local shading and faceting",
+          "item_zh": "高光、局部明暗与面片感",
+          "observation": "Local bright points and relief shading differ; m1 still differs from Polygon in local bright points and shaded surface texture.",
+          "observation_zh": "局部亮点和凹凸明暗存在差别；m1仍与Polygon存在局部亮点和阴影纹理差异。"
+        },
+        {
+          "item": "Abrupt temporal changes or structural disappearance",
+          "item_zh": "连续帧中的突兀跳变或结构消失",
+          "observation": "Both show shape changes in 45-46 and 59-60. No B-only or E-only abnormal face flip or disappearance localized.",
+          "observation_zh": "45–46、59–60帧的形态变化两组均有；未定位到B或E独有的异常翻面或结构消失。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Both are viable at this view. No clear VDB visual benefit found that offsets its extra cache and render cost.",
+          "observation_zh": "两者均可作为当前镜头的视觉候选；未发现VDB足以抵偿额外缓存及渲染成本的明确视觉收益。"
+        }
+      ]
+    },
+    "CE": {
+      "left": "C",
+      "reference": "E",
+      "items": [
+        {
+          "item": "Sheet bends, openings and narrow links",
+          "item_zh": "液片弯折、孔洞与窄连接",
+          "observation": "Similar broad contours and main sheet bends; no overall shape advantage established.",
+          "observation_zh": "整体轮廓及主要液片弯折接近，未见明确的整体形态优劣。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "液丝、分叉与分离液滴",
+          "observation": "Main openings, links and strands can be matched. Fine rim brightness differs without proving superior microstructure retention.",
+          "observation_zh": "主要开口、连接和液丝均可对应；细边缘亮暗有差别，无法可靠判断谁保留更多微小结构。"
+        },
+        {
+          "item": "Highlights, local shading and faceting",
+          "item_zh": "高光、局部明暗与面片感",
+          "observation": "C has slightly simplified fine shading; m1 still differs from Polygon in local bright points and shaded surface texture.",
+          "observation_zh": "C的细碎明暗略简化；m1仍与Polygon存在局部亮点和阴影纹理差异。"
+        },
+        {
+          "item": "Abrupt temporal changes or structural disappearance",
+          "item_zh": "连续帧中的突兀跳变或结构消失",
+          "observation": "Both show shape changes in 45-46 and 59-60. No C-only or E-only abnormal face flip or disappearance localized.",
+          "observation_zh": "45–46、59–60帧的形态变化两组均有；未定位到C或E独有的异常翻面或结构消失。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Both are viable at this view. C costs less, with some fine shading simplification.",
+          "observation_zh": "两者均可作为当前镜头的视觉候选；C成本更低，需接受少量细碎明暗简化。"
+        }
+      ]
+    }
+  },
+  "vdb_method_comparison": {
+    "observation": "D and E retain similar principal holes, strands and bends. At 45 and 59-60, some m1 rim highlights look more continuous and relief shading changes. The strong fragmented-highlight improvement seen in earlier transparent-material tests is not evident here; no additional visible structure or temporal-stability advantage is established.",
+    "observation_zh": "D与E的主要孔洞、液丝和弯折位置接近。45、59–60帧放大时，m1的部分细边缘亮点较连贯，凹凸明暗也有变化；本场景未见前面透明材质测试那样强烈的碎斑改善，也未确认新增可见结构或时间稳定性优势。"
+  },
+  "review_windows": [
+    {
+      "frames": [
+        31,
+        33
+      ],
+      "rect": [
+        280,
+        140,
+        1000,
+        550
+      ],
+      "note": "Upper web, branch nodes and holes remain matchable across all five. Broad lower-sheet shading contributes strongly to whole-region metrics."
+    },
+    {
+      "frames": [
+        45,
+        46
+      ],
+      "rect": [
+        400,
+        280,
+        1010,
+        920
+      ],
+      "note": "Inspect central fold rims and right-side links. Local bright points differ; shared evolving openings are not evidence of candidate-only flicker."
+    },
+    {
+      "frames": [
+        59,
+        60
+      ],
+      "rect": [
+        280,
+        140,
+        1010,
+        1190
+      ],
+      "note": "Central fine relief differs and C is slightly simplified. The principal right-side holes and lower web remain visible in all five."
+    }
+  ],
+  "metric_comparisons": {
+    "BA": {
+      "left": "B",
+      "right": "A",
+      "role": "requested",
+      "regions": {
+        "fluid_context": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.9627096851100806,
+          "mean_mae_rgb_8bit": 1.7660467919652867,
+          "minimum_frame_ssim": 0.9541528352882135,
+          "minimum_ssim_frame": 31,
+          "maximum_frame_mae": 2.038686924089513,
+          "maximum_mae_frame": 60
+        },
+        "folded_core": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.9388555493754317,
+          "mean_mae_rgb_8bit": 2.802228190104167,
+          "minimum_frame_ssim": 0.9170186408530598,
+          "minimum_ssim_frame": 31,
+          "maximum_frame_mae": 3.3619259982638887,
+          "maximum_mae_frame": 60
+        },
+        "edge_breakup": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.9649835961546372,
+          "mean_mae_rgb_8bit": 1.8399526334393779,
+          "minimum_frame_ssim": 0.9529379371687707,
+          "minimum_ssim_frame": 60,
+          "maximum_frame_mae": 2.2361311417462,
+          "maximum_mae_frame": 60
+        }
+      }
+    },
+    "CA": {
+      "left": "C",
+      "right": "A",
+      "role": "requested",
+      "regions": {
+        "fluid_context": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.9565124721360954,
+          "mean_mae_rgb_8bit": 1.9281880454390328,
+          "minimum_frame_ssim": 0.9429085311251757,
+          "minimum_ssim_frame": 31,
+          "maximum_frame_mae": 2.252498903027644,
+          "maximum_mae_frame": 60
+        },
+        "folded_core": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.9263759143992053,
+          "mean_mae_rgb_8bit": 3.1049792390046296,
+          "minimum_frame_ssim": 0.8956859294268836,
+          "minimum_ssim_frame": 31,
+          "maximum_frame_mae": 3.7048383246527776,
+          "maximum_mae_frame": 60
+        },
+        "edge_breakup": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.9593659769959989,
+          "mean_mae_rgb_8bit": 2.0068907152114996,
+          "minimum_frame_ssim": 0.9432593454251232,
+          "minimum_ssim_frame": 60,
+          "maximum_frame_mae": 2.5320466595970306,
+          "maximum_mae_frame": 60
+        }
+      }
+    },
+    "AD": {
+      "left": "A",
+      "right": "D",
+      "role": "requested",
+      "regions": {
+        "fluid_context": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.9365340894008777,
+          "mean_mae_rgb_8bit": 2.668087038662181,
+          "minimum_frame_ssim": 0.9206653693265449,
+          "minimum_ssim_frame": 31,
+          "maximum_frame_mae": 3.1696862659060994,
+          "maximum_mae_frame": 60
+        },
+        "folded_core": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.8898040835243551,
+          "mean_mae_rgb_8bit": 4.496933883101852,
+          "minimum_frame_ssim": 0.8576413203695374,
+          "minimum_ssim_frame": 59,
+          "maximum_frame_mae": 5.560888671875,
+          "maximum_mae_frame": 60
+        },
+        "edge_breakup": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.9408481151591535,
+          "mean_mae_rgb_8bit": 2.711010899022033,
+          "minimum_frame_ssim": 0.9192304144804867,
+          "minimum_ssim_frame": 60,
+          "maximum_frame_mae": 3.390767055496642,
+          "maximum_mae_frame": 60
+        }
+      }
+    },
+    "BD": {
+      "left": "B",
+      "right": "D",
+      "role": "requested",
+      "regions": {
+        "fluid_context": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.93569678394951,
+          "mean_mae_rgb_8bit": 2.6839533664862762,
+          "minimum_frame_ssim": 0.9179570503014882,
+          "minimum_ssim_frame": 31,
+          "maximum_frame_mae": 3.1876718590024864,
+          "maximum_mae_frame": 60
+        },
+        "folded_core": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.8882511838636458,
+          "mean_mae_rgb_8bit": 4.522829246238427,
+          "minimum_frame_ssim": 0.858376475489319,
+          "minimum_ssim_frame": 59,
+          "maximum_frame_mae": 5.58265625,
+          "maximum_mae_frame": 60
+        },
+        "edge_breakup": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.9406387641897825,
+          "mean_mae_rgb_8bit": 2.717721986567692,
+          "minimum_frame_ssim": 0.916833439625728,
+          "minimum_ssim_frame": 31,
+          "maximum_frame_mae": 3.3794927536231882,
+          "maximum_mae_frame": 60
+        }
+      }
+    },
+    "CD": {
+      "left": "C",
+      "right": "D",
+      "role": "requested",
+      "regions": {
+        "fluid_context": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.9332753794784635,
+          "mean_mae_rgb_8bit": 2.725357747062552,
+          "minimum_frame_ssim": 0.9102220755000182,
+          "minimum_ssim_frame": 31,
+          "maximum_frame_mae": 3.1989286236653505,
+          "maximum_mae_frame": 60
+        },
+        "folded_core": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.8835039718652273,
+          "mean_mae_rgb_8bit": 4.589795355902778,
+          "minimum_frame_ssim": 0.8483329208134918,
+          "minimum_ssim_frame": 31,
+          "maximum_frame_mae": 5.5844140625,
+          "maximum_mae_frame": 60
+        },
+        "edge_breakup": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.938619926473695,
+          "mean_mae_rgb_8bit": 2.751366442794863,
+          "minimum_frame_ssim": 0.9101011695005039,
+          "minimum_ssim_frame": 31,
+          "maximum_frame_mae": 3.4196747967479673,
+          "maximum_mae_frame": 60
+        }
+      }
+    },
+    "AE": {
+      "left": "A",
+      "right": "E",
+      "role": "requested",
+      "regions": {
+        "fluid_context": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.9387969643998889,
+          "mean_mae_rgb_8bit": 2.6606880088732874,
+          "minimum_frame_ssim": 0.9247087781163555,
+          "minimum_ssim_frame": 60,
+          "maximum_frame_mae": 3.254005411730291,
+          "maximum_mae_frame": 60
+        },
+        "folded_core": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.8931023463911782,
+          "mean_mae_rgb_8bit": 4.538089445891204,
+          "minimum_frame_ssim": 0.8608446801246571,
+          "minimum_ssim_frame": 59,
+          "maximum_frame_mae": 5.6954926215277775,
+          "maximum_mae_frame": 60
+        },
+        "edge_breakup": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.943492889625943,
+          "mean_mae_rgb_8bit": 2.6788772239896312,
+          "minimum_frame_ssim": 0.9183168700805745,
+          "minimum_ssim_frame": 60,
+          "maximum_frame_mae": 3.4623806998939552,
+          "maximum_mae_frame": 60
+        }
+      }
+    },
+    "BE": {
+      "left": "B",
+      "right": "E",
+      "role": "requested",
+      "regions": {
+        "fluid_context": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.9383999759911406,
+          "mean_mae_rgb_8bit": 2.6631465067524744,
+          "minimum_frame_ssim": 0.9233396849185377,
+          "minimum_ssim_frame": 60,
+          "maximum_frame_mae": 3.2622930378821122,
+          "maximum_mae_frame": 60
+        },
+        "folded_core": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.892343845827103,
+          "mean_mae_rgb_8bit": 4.542960358796296,
+          "minimum_frame_ssim": 0.8622785965240722,
+          "minimum_ssim_frame": 60,
+          "maximum_frame_mae": 5.7130740017361115,
+          "maximum_mae_frame": 60
+        },
+        "edge_breakup": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.9431448079481483,
+          "mean_mae_rgb_8bit": 2.6853402851419816,
+          "minimum_frame_ssim": 0.916517361305476,
+          "minimum_ssim_frame": 60,
+          "maximum_frame_mae": 3.484556380346412,
+          "maximum_mae_frame": 60
+        }
+      }
+    },
+    "CE": {
+      "left": "C",
+      "right": "E",
+      "role": "requested",
+      "regions": {
+        "fluid_context": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.9368792644403575,
+          "mean_mae_rgb_8bit": 2.6901574642874553,
+          "minimum_frame_ssim": 0.9229152752105491,
+          "minimum_ssim_frame": 31,
+          "maximum_frame_mae": 3.238146848032763,
+          "maximum_mae_frame": 60
+        },
+        "folded_core": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.8891536991697502,
+          "mean_mae_rgb_8bit": 4.58367162181713,
+          "minimum_frame_ssim": 0.8597887396391014,
+          "minimum_ssim_frame": 59,
+          "maximum_frame_mae": 5.6708387586805555,
+          "maximum_mae_frame": 60
+        },
+        "edge_breakup": {
+          "frame_count": 30,
+          "mean_ssim_y_native": 0.9424012754228351,
+          "mean_mae_rgb_8bit": 2.6901061034523392,
+          "minimum_frame_ssim": 0.9183725281481313,
+          "minimum_ssim_frame": 60,
+          "maximum_frame_mae": 3.4662937433722165,
+          "maximum_mae_frame": 60
+        }
+      }
+    }
+  },
+  "acceptability_scope": "Qualitative judgment limited to this camera, one material, 1280x1280 MP4 and frames31-60; no universal threshold or physical truth.",
+  "evidence": {
+    "metric_protocol": "analysis/scene4_v075_methods_20261116/metrics_summary.json",
+    "frame_metrics": "analysis/scene4_v075_methods_20261116/frame_metrics.csv",
+    "viewer": "analysis/scene4_v075_methods_20261116/viewer.html",
+    "analysis_report": "analysis/scene4_v075_methods_20261116/REPORT.md",
+    "performance": "dataset/scene4_vs075_results.json",
+    "experiment_record": "docs/SCENE4_EXPERIMENT_RECORD.md"
+  }
+}

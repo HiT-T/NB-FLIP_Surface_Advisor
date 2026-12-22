@@ -1,0 +1,267 @@
+{
+  "scene_id": "S01",
+  "recorded_date": "2026-11-06",
+  "measurement_date": null,
+  "frame_range": [
+    30,
+    40
+  ],
+  "frame_count": 11,
+  "particle_separation": 0.04,
+  "provenance": {
+    "source": "User-reported compressed-cache follow-up in this conversation.",
+    "files_independently_inspected": false,
+    "size_units": "Retain the reported MB and KB labels; exact bytes and decimal/binary conventions were not supplied.",
+    "timing_scope": "User-reported geometry/PFS processing time. Reconstruction, compression and disk writing were not independently separated.",
+    "geometry_equivalence": "File precision, attributes, grid values, topology and transforms have not been independently compared across newly saved formats.",
+    "rendering": "New-format rendering times are not measured here. Historical render timings retain their original cache and device conditions."
+  },
+  "primary_comparison_format": ".bgeo.sc",
+  "native_vdb_role": "Supplementary file-format comparison; not a separate level-set rendering method.",
+  "formats": [
+    {
+      "storage_id": "polygon_adt0p0_vs0p75_bgeo_sc",
+      "voxel_scale": 0.75,
+      "actual_voxel_size": 0.03,
+      "representation": "Polygon",
+      "polygon_adaptivity": 0.0,
+      "file_format": ".bgeo.sc",
+      "geometry_processing_seconds_reported": 76,
+      "cache_total_mb_reported": 119,
+      "cache_frame_size_range_reported": [
+        10.3,
+        10.9
+      ],
+      "cache_frame_size_unit_reported": "MB",
+      "cache_total_bytes_verified": null,
+      "whole_render_job_seconds_reported": null,
+      "peak_ram": null,
+      "peak_vram": null,
+      "total_size_status": "reported_not_independently_verified",
+      "eligible_for_total_size_comparisons": true,
+      "generation_route": "Direct PFS Polygon output, not VDB-to-Polygon"
+    },
+    {
+      "storage_id": "polygon_adt0p005_vs0p75_bgeo_sc",
+      "voxel_scale": 0.75,
+      "actual_voxel_size": 0.03,
+      "representation": "Polygon",
+      "polygon_adaptivity": 0.005,
+      "file_format": ".bgeo.sc",
+      "geometry_processing_seconds_reported": 73,
+      "cache_total_mb_reported": 73.1,
+      "cache_frame_size_range_reported": [
+        6.36,
+        6.44
+      ],
+      "cache_frame_size_unit_reported": "MB",
+      "cache_total_bytes_verified": null,
+      "whole_render_job_seconds_reported": null,
+      "peak_ram": null,
+      "peak_vram": null,
+      "total_size_status": "reported_not_independently_verified",
+      "eligible_for_total_size_comparisons": true,
+      "generation_route": "Direct PFS Polygon output, not VDB-to-Polygon"
+    },
+    {
+      "storage_id": "polygon_adt0p01_vs0p75_bgeo_sc",
+      "voxel_scale": 0.75,
+      "actual_voxel_size": 0.03,
+      "representation": "Polygon",
+      "polygon_adaptivity": 0.01,
+      "file_format": ".bgeo.sc",
+      "geometry_processing_seconds_reported": 75,
+      "cache_total_mb_reported": 65.9,
+      "cache_frame_size_range_reported": [
+        5.7,
+        6.17
+      ],
+      "cache_frame_size_unit_reported": "MB",
+      "cache_total_bytes_verified": null,
+      "whole_render_job_seconds_reported": null,
+      "peak_ram": null,
+      "peak_vram": null,
+      "total_size_status": "reported_not_independently_verified",
+      "eligible_for_total_size_comparisons": true,
+      "generation_route": "Direct PFS Polygon output, not VDB-to-Polygon"
+    },
+    {
+      "storage_id": "vdb_vs0p75_bgeo_sc",
+      "voxel_scale": 0.75,
+      "actual_voxel_size": 0.03,
+      "representation": "Surface VDB",
+      "polygon_adaptivity": null,
+      "file_format": ".bgeo.sc",
+      "geometry_processing_seconds_reported": 73,
+      "cache_total_mb_reported": 122,
+      "cache_frame_size_range_reported": [
+        10.5,
+        11.3
+      ],
+      "cache_frame_size_unit_reported": "MB",
+      "cache_total_bytes_verified": null,
+      "whole_render_job_seconds_reported": null,
+      "peak_ram": null,
+      "peak_vram": null,
+      "total_size_status": "reported_not_independently_verified",
+      "eligible_for_total_size_comparisons": true,
+      "generation_route": "Direct PFS Surface VDB output"
+    },
+    {
+      "storage_id": "vdb_vs0p75_vdb",
+      "voxel_scale": 0.75,
+      "actual_voxel_size": 0.03,
+      "representation": "Surface VDB",
+      "polygon_adaptivity": null,
+      "file_format": ".vdb",
+      "geometry_processing_seconds_reported": 80,
+      "cache_total_mb_reported": 163,
+      "cache_frame_size_range_reported": [
+        14.2,
+        15.0
+      ],
+      "cache_frame_size_unit_reported": "MB",
+      "cache_total_bytes_verified": null,
+      "whole_render_job_seconds_reported": null,
+      "peak_ram": null,
+      "peak_vram": null,
+      "total_size_status": "reported_not_independently_verified",
+      "eligible_for_total_size_comparisons": true,
+      "generation_route": "Direct PFS Surface VDB output"
+    },
+    {
+      "storage_id": "polygon_adt0p005_vs1p0_bgeo_sc",
+      "voxel_scale": 1.0,
+      "actual_voxel_size": 0.04,
+      "representation": "Polygon",
+      "polygon_adaptivity": 0.005,
+      "file_format": ".bgeo.sc",
+      "geometry_processing_seconds_reported": 48,
+      "cache_total_mb_reported": 37.1,
+      "cache_frame_size_range_reported": [
+        3.22,
+        3.48
+      ],
+      "cache_frame_size_unit_reported": "MB",
+      "cache_total_bytes_verified": null,
+      "whole_render_job_seconds_reported": null,
+      "peak_ram": null,
+      "peak_vram": null,
+      "total_size_status": "reported_not_independently_verified",
+      "eligible_for_total_size_comparisons": true,
+      "generation_route": "Direct PFS Polygon output, not VDB-to-Polygon"
+    },
+    {
+      "storage_id": "vdb_vs1p0_bgeo_sc",
+      "voxel_scale": 1.0,
+      "actual_voxel_size": 0.04,
+      "representation": "Surface VDB",
+      "polygon_adaptivity": null,
+      "file_format": ".bgeo.sc",
+      "geometry_processing_seconds_reported": 49,
+      "cache_total_mb_reported": 66.5,
+      "cache_frame_size_range_reported": [
+        5.74,
+        6.15
+      ],
+      "cache_frame_size_unit_reported": "MB",
+      "cache_total_bytes_verified": null,
+      "whole_render_job_seconds_reported": null,
+      "peak_ram": null,
+      "peak_vram": null,
+      "total_size_status": "reported_not_independently_verified",
+      "eligible_for_total_size_comparisons": true,
+      "generation_route": "Direct PFS Surface VDB output"
+    },
+    {
+      "storage_id": "vdb_vs1p0_vdb",
+      "voxel_scale": 1.0,
+      "actual_voxel_size": 0.04,
+      "representation": "Surface VDB",
+      "polygon_adaptivity": null,
+      "file_format": ".vdb",
+      "geometry_processing_seconds_reported": 52,
+      "cache_total_mb_reported": 90.2,
+      "cache_frame_size_range_reported": [
+        7.91,
+        8.32
+      ],
+      "cache_frame_size_unit_reported": "MB",
+      "cache_total_bytes_verified": null,
+      "whole_render_job_seconds_reported": null,
+      "peak_ram": null,
+      "peak_vram": null,
+      "total_size_status": "reported_not_independently_verified",
+      "eligible_for_total_size_comparisons": true,
+      "generation_route": "Direct PFS Surface VDB output"
+    },
+    {
+      "storage_id": "polygon_adt0p005_vs1p25_bgeo_sc",
+      "voxel_scale": 1.25,
+      "actual_voxel_size": 0.05,
+      "representation": "Polygon",
+      "polygon_adaptivity": 0.005,
+      "file_format": ".bgeo.sc",
+      "geometry_processing_seconds_reported": 35,
+      "cache_total_mb_reported": 18.2,
+      "cache_frame_size_range_reported": [
+        1.6,
+        1.69
+      ],
+      "cache_frame_size_unit_reported": "MB",
+      "cache_total_bytes_verified": null,
+      "whole_render_job_seconds_reported": null,
+      "peak_ram": null,
+      "peak_vram": null,
+      "total_size_status": "reported_not_independently_verified",
+      "eligible_for_total_size_comparisons": true,
+      "generation_route": "Direct PFS Polygon output, not VDB-to-Polygon"
+    },
+    {
+      "storage_id": "vdb_vs1p25_bgeo_sc",
+      "voxel_scale": 1.25,
+      "actual_voxel_size": 0.05,
+      "representation": "Surface VDB",
+      "polygon_adaptivity": null,
+      "file_format": ".bgeo.sc",
+      "geometry_processing_seconds_reported": 38,
+      "cache_total_mb_reported": 41.4,
+      "cache_frame_size_range_reported": [
+        3.6,
+        3.83
+      ],
+      "cache_frame_size_unit_reported": "MB",
+      "cache_total_bytes_verified": null,
+      "whole_render_job_seconds_reported": null,
+      "peak_ram": null,
+      "peak_vram": null,
+      "total_size_status": "reported_not_independently_verified",
+      "eligible_for_total_size_comparisons": true,
+      "generation_route": "Direct PFS Surface VDB output"
+    },
+    {
+      "storage_id": "vdb_vs1p25_vdb",
+      "voxel_scale": 1.25,
+      "actual_voxel_size": 0.05,
+      "representation": "Surface VDB",
+      "polygon_adaptivity": null,
+      "file_format": ".vdb",
+      "geometry_processing_seconds_reported": 38,
+      "cache_total_mb_reported": 56.4,
+      "cache_frame_size_range_reported": [
+        4.97,
+        5.2
+      ],
+      "cache_frame_size_unit_reported": "MB",
+      "cache_total_bytes_verified": null,
+      "whole_render_job_seconds_reported": null,
+      "peak_ram": null,
+      "peak_vram": null,
+      "total_size_status": "reported_not_independently_verified",
+      "eligible_for_total_size_comparisons": true,
+      "generation_route": "Direct PFS Surface VDB output"
+    }
+  ],
+  "summary_csv": "dataset/scene1_cache_formats.csv",
+  "deduplication_note": "Scale 0.75 Polygon adt0.005 and the two VDB storage rows were repeated across the two supplied tables; each is stored once. Direct PFS results are not replacements for historical VDB-to-Polygon conversion experiments."
+}

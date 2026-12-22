@@ -1,0 +1,58 @@
+{
+  "description": "Supplement to surface_reference_grids.json. Horizontal pixels per effective Particle Separation at a representative surface center, evaluated before multiplying by the candidate Voxel Scale. Approximate framing evidence for perspective shots, not a visibility cutoff.",
+  "projection": "horizontal_focal_pixels * particle_separation / camera_depth at one representative frame. For S01-S03, the actual EXR husk render_stats.world_to_screen matrix gives the homogeneous depth at the cache bounds center, and 640 times the length of its first three horizontal projection coefficients gives focal length in pixels. For S04/S05, use the saved camera transform and 1280 * focal_mm / horizontal_aperture_mm. Render objects have identity world transforms.",
+  "camera_snapshot": "NB-FLIP_advisor_runs/advisor_20261129T231618Z_1cba86a1/snapshot.hipnc",
+  "S01": {
+    "pixels_per_voxel": 1.63643,
+    "camera": "/cameras/cam1",
+    "frame": 35,
+    "camera_depth": 37.767597,
+    "horizontal_focal_pixels": 1545.09659,
+    "particle_separation": 0.04,
+    "bounds_source": "Scene_1/polygon/frame_35.bgeo.sc",
+    "projection_source": "Scene_1/RENDER_RESULT/35.exr"
+  },
+  "S02": {
+    "pixels_per_voxel": 6.54762,
+    "camera": "/cameras/cam1",
+    "frame": 106,
+    "camera_depth": 3.539674,
+    "horizontal_focal_pixels": 1545.09659,
+    "particle_separation": 0.015,
+    "bounds_source": "Scene_2/polygon/frame_106.bgeo.sc",
+    "projection_source": "Scene_2/RENDER_RESULT/106.exr"
+  },
+  "S03": {
+    "pixels_per_voxel": 4.77988,
+    "camera": "/cameras/cam_3",
+    "frame": 65,
+    "camera_depth": 6.464998,
+    "horizontal_focal_pixels": 1545.09515,
+    "particle_separation": 0.02,
+    "bounds_source": "Scene_3/ORIGINAL_WATER/original_65, named surface VDB",
+    "projection_source": "Scene_3/RENDER_RESULT/65.exr"
+  },
+  "S04": {
+    "pixels_per_voxel": 0.86073,
+    "camera": "/obj/cam_4_overview",
+    "frame": 55,
+    "camera_depth": 2.692648,
+    "focal_mm": 50,
+    "aperture_mm": 41.4214,
+    "particle_separation": 0.0015,
+    "bounds_source": "Scene_4/polygon_adt020/polygon_v1.00_adt020_f55.bgeo.sc",
+    "camera_crosscheck": "analysis/scene4_v075_whitewater_continuous_20261121/geometry_check/context.json"
+  },
+  "S05": {
+    "pixels_per_voxel": 8.55921,
+    "camera": "/obj/cam_5",
+    "frame": 79,
+    "camera_depth": 3.520110,
+    "focal_mm": 65,
+    "aperture_mm": 41.4214,
+    "particle_separation": 0.015,
+    "bounds_source": "Scene_5/A/polygon_v0.75_adt005_f79.bgeo.sc",
+    "samples": [[68, [80, 92, 79], 177548]],
+    "sample_source": "NB-FLIP_advisor_runs/advisor_20261129T231618Z_1cba86a1/advisor.json, advice.simulation_grid"
+  }
+}

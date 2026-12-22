@@ -1,0 +1,487 @@
+{
+  "run_id": "S04_voxel_scale_20261124",
+  "scene_id": "S04",
+  "stage": "voxel_scale_comparison",
+  "conclusion_status": "interim",
+  "frame_range": [
+    51,
+    60
+  ],
+  "frame_count": 10,
+  "particle_separation": 0.0015,
+  "material": "/mat/whitewater",
+  "variants": [
+    {
+      "variant_id": "H",
+      "original_planned_variant_id": "I",
+      "label": "H · Polygon adt 0.020",
+      "representation": "Polygon",
+      "voxel_scale": 0.5,
+      "actual_voxel_size": 0.00075,
+      "particle_separation": 0.0015,
+      "polygon_adaptivity": 0.02,
+      "levelset_method": null,
+      "ray_bias": 1e-05,
+      "automatic_ray_bias": true,
+      "frame_start": 51,
+      "frame_end": 60,
+      "frame_count": 10,
+      "cache_format": ".bgeo.sc",
+      "measurement_status": "measured",
+      "pfs_processing_seconds_reported": 1522,
+      "render_seconds_reported": 231,
+      "processing_plus_render_seconds": 1753,
+      "cache_total_value_reported": 0.99,
+      "cache_total_unit_reported": "GB",
+      "cache_total_mb_equivalent_approx": 1013.76,
+      "cache_frame_mb_range_reported": [
+        94.7,
+        108
+      ],
+      "geometry_frame": 60,
+      "primitives_reported": 9171232,
+      "points_reported": 8016592,
+      "active_voxels_reported": null,
+      "vdb_active_bbox_voxel_dimensions_reported": null,
+      "video_path": "E:\\experiments\\Scene_4\\videos\\polygon_v0.50_adt020_f51-60.mp4",
+      "source_archive": "analysis/scene4_voxel_scale_20261124/source_videos/polygon_v0.50_adt020_f51-60.mp4",
+      "settings_source": "Supplied experimental record; not independently encoded in the MP4.",
+      "timing_source": "User-reported whole 10-frame job, one measurement per candidate.",
+      "geometry_counts_source": "User-reported frame 60 counts; geometry was not recooked for this image comparison.",
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null
+    },
+    {
+      "variant_id": "I",
+      "original_planned_variant_id": "J",
+      "label": "I · VDB method 1",
+      "representation": "Surface VDB",
+      "voxel_scale": 0.5,
+      "actual_voxel_size": 0.00075,
+      "particle_separation": 0.0015,
+      "polygon_adaptivity": null,
+      "levelset_method": 1,
+      "ray_bias": 1e-05,
+      "automatic_ray_bias": true,
+      "frame_start": 51,
+      "frame_end": 60,
+      "frame_count": 10,
+      "cache_format": ".bgeo.sc",
+      "measurement_status": "measured",
+      "pfs_processing_seconds_reported": 1450,
+      "render_seconds_reported": 614,
+      "processing_plus_render_seconds": 2064,
+      "cache_total_value_reported": 3.49,
+      "cache_total_unit_reported": "GB",
+      "cache_total_mb_equivalent_approx": 3573.76,
+      "cache_frame_mb_range_reported": [
+        333,
+        377
+      ],
+      "geometry_frame": 60,
+      "primitives_reported": null,
+      "points_reported": null,
+      "active_voxels_reported": 95598125,
+      "vdb_active_bbox_voxel_dimensions_reported": [
+        533,
+        2447,
+        1655
+      ],
+      "video_path": "E:\\experiments\\Scene_4\\videos\\VDB_v0.50_m1_f51-60.mp4",
+      "source_archive": "analysis/scene4_voxel_scale_20261124/source_videos/VDB_v0.50_m1_f51-60.mp4",
+      "settings_source": "Supplied experimental record; not independently encoded in the MP4.",
+      "timing_source": "User-reported whole 10-frame job, one measurement per candidate.",
+      "geometry_counts_source": "User-reported frame 60 counts; geometry was not recooked for this image comparison.",
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null
+    },
+    {
+      "variant_id": "J",
+      "original_planned_variant_id": "K",
+      "label": "J · Polygon adt 0.020",
+      "representation": "Polygon",
+      "voxel_scale": 0.75,
+      "actual_voxel_size": 0.0011250000000000001,
+      "particle_separation": 0.0015,
+      "polygon_adaptivity": 0.02,
+      "levelset_method": null,
+      "ray_bias": 1e-05,
+      "automatic_ray_bias": true,
+      "frame_start": 51,
+      "frame_end": 60,
+      "frame_count": 10,
+      "cache_format": ".bgeo.sc",
+      "measurement_status": "measured",
+      "pfs_processing_seconds_reported": 637,
+      "render_seconds_reported": 205,
+      "processing_plus_render_seconds": 842,
+      "cache_total_value_reported": 667,
+      "cache_total_unit_reported": "MB",
+      "cache_total_mb_equivalent_approx": 667,
+      "cache_frame_mb_range_reported": [
+        61.7,
+        70.5
+      ],
+      "geometry_frame": 60,
+      "primitives_reported": 5834574,
+      "points_reported": 5148091,
+      "active_voxels_reported": null,
+      "vdb_active_bbox_voxel_dimensions_reported": null,
+      "video_path": "E:\\experiments\\Scene_4\\videos\\polygon_v0.75_adt020_f51-60.mp4",
+      "source_archive": "analysis/scene4_voxel_scale_20261124/source_videos/polygon_v0.75_adt020_f51-60.mp4",
+      "settings_source": "Supplied experimental record; not independently encoded in the MP4.",
+      "timing_source": "User-reported whole 10-frame job, one measurement per candidate.",
+      "geometry_counts_source": "User-reported frame 60 counts; geometry was not recooked for this image comparison.",
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null
+    },
+    {
+      "variant_id": "K",
+      "original_planned_variant_id": "L",
+      "label": "K · Polygon adt 0.005",
+      "representation": "Polygon",
+      "voxel_scale": 1.0,
+      "actual_voxel_size": 0.0015,
+      "particle_separation": 0.0015,
+      "polygon_adaptivity": 0.005,
+      "levelset_method": null,
+      "ray_bias": 1e-05,
+      "automatic_ray_bias": true,
+      "frame_start": 51,
+      "frame_end": 60,
+      "frame_count": 10,
+      "cache_format": ".bgeo.sc",
+      "measurement_status": "measured",
+      "pfs_processing_seconds_reported": 312,
+      "render_seconds_reported": 198,
+      "processing_plus_render_seconds": 510,
+      "cache_total_value_reported": 642,
+      "cache_total_unit_reported": "MB",
+      "cache_total_mb_equivalent_approx": 642,
+      "cache_frame_mb_range_reported": [
+        59.5,
+        67.7
+      ],
+      "geometry_frame": 60,
+      "primitives_reported": 5325946,
+      "points_reported": 5005858,
+      "active_voxels_reported": null,
+      "vdb_active_bbox_voxel_dimensions_reported": null,
+      "video_path": "E:\\experiments\\Scene_4\\videos\\polygon_v1.00_adt005_f51-60.mp4",
+      "source_archive": "analysis/scene4_voxel_scale_20261124/source_videos/polygon_v1.00_adt005_f51-60.mp4",
+      "settings_source": "Supplied experimental record; not independently encoded in the MP4.",
+      "timing_source": "User-reported whole 10-frame job, one measurement per candidate.",
+      "geometry_counts_source": "User-reported frame 60 counts; geometry was not recooked for this image comparison.",
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null,
+      "cache_sequence_verified": "E:\\experiments\\Scene_4\\polygon_adt005\\polygon_v1.00_adt005_f{frame}.bgeo.sc",
+      "cache_total_bytes_verified": 673496689,
+      "cache_total_mib_verified": 642.2964944839478,
+      "cache_frame_mib_range_verified": [
+        59.59009552001953,
+        67.78877353668213
+      ],
+      "cache_files_verified": [
+        {
+          "scene_frame": 51,
+          "bytes": 62484744
+        },
+        {
+          "scene_frame": 52,
+          "bytes": 63941620
+        },
+        {
+          "scene_frame": 53,
+          "bytes": 65366516
+        },
+        {
+          "scene_frame": 54,
+          "bytes": 66449862
+        },
+        {
+          "scene_frame": 55,
+          "bytes": 67368398
+        },
+        {
+          "scene_frame": 56,
+          "bytes": 68039013
+        },
+        {
+          "scene_frame": 57,
+          "bytes": 68629819
+        },
+        {
+          "scene_frame": 58,
+          "bytes": 69667253
+        },
+        {
+          "scene_frame": 59,
+          "bytes": 70467783
+        },
+        {
+          "scene_frame": 60,
+          "bytes": 71081681
+        }
+      ]
+    },
+    {
+      "variant_id": "L",
+      "original_planned_variant_id": "M",
+      "label": "L · Polygon adt 0.020",
+      "representation": "Polygon",
+      "voxel_scale": 1.0,
+      "actual_voxel_size": 0.0015,
+      "particle_separation": 0.0015,
+      "polygon_adaptivity": 0.02,
+      "levelset_method": null,
+      "ray_bias": 1e-05,
+      "automatic_ray_bias": true,
+      "frame_start": 51,
+      "frame_end": 60,
+      "frame_count": 10,
+      "cache_format": ".bgeo.sc",
+      "measurement_status": "measured",
+      "pfs_processing_seconds_reported": 392,
+      "render_seconds_reported": 186,
+      "processing_plus_render_seconds": 578,
+      "cache_total_value_reported": 459,
+      "cache_total_unit_reported": "MB",
+      "cache_total_mb_equivalent_approx": 459,
+      "cache_frame_mb_range_reported": [
+        42.4,
+        48.5
+      ],
+      "geometry_frame": 60,
+      "primitives_reported": 3931901,
+      "points_reported": 3507763,
+      "active_voxels_reported": null,
+      "vdb_active_bbox_voxel_dimensions_reported": null,
+      "video_path": "E:\\experiments\\Scene_4\\videos\\polygon_v1.00_adt020_f51-60.mp4",
+      "source_archive": "analysis/scene4_voxel_scale_20261124/source_videos/polygon_v1.00_adt020_f51-60.mp4",
+      "settings_source": "Supplied experimental record; not independently encoded in the MP4.",
+      "timing_source": "User-reported whole 10-frame job, one measurement per candidate.",
+      "geometry_counts_source": "User-reported frame 60 counts; geometry was not recooked for this image comparison.",
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null,
+      "cache_frame_mb_range_original_order_reported": [
+        48.5,
+        42.4
+      ],
+      "range_normalization": "Reported endpoints reordered from 48.5-42.4 to 42.4-48.5 MB; no measurement inferred.",
+      "cache_sequence_verified": "E:\\experiments\\Scene_4\\polygon_adt020\\polygon_v1.00_adt020_f{frame}.bgeo.sc",
+      "cache_total_bytes_verified": 481450342,
+      "cache_total_mib_verified": 459.1468257904053,
+      "cache_frame_mib_range_verified": [
+        42.46714496612549,
+        48.514193534851074
+      ],
+      "cache_files_verified": [
+        {
+          "scene_frame": 51,
+          "bytes": 44530029
+        },
+        {
+          "scene_frame": 52,
+          "bytes": 45594424
+        },
+        {
+          "scene_frame": 53,
+          "bytes": 46648543
+        },
+        {
+          "scene_frame": 54,
+          "bytes": 47414746
+        },
+        {
+          "scene_frame": 55,
+          "bytes": 48323268
+        },
+        {
+          "scene_frame": 56,
+          "bytes": 48745889
+        },
+        {
+          "scene_frame": 57,
+          "bytes": 49038011
+        },
+        {
+          "scene_frame": 58,
+          "bytes": 49823772
+        },
+        {
+          "scene_frame": 59,
+          "bytes": 50460841
+        },
+        {
+          "scene_frame": 60,
+          "bytes": 50870819
+        }
+      ]
+    },
+    {
+      "variant_id": "M",
+      "original_planned_variant_id": "N",
+      "label": "M · VDB method 1",
+      "representation": "Surface VDB",
+      "voxel_scale": 1.0,
+      "actual_voxel_size": 0.0015,
+      "particle_separation": 0.0015,
+      "polygon_adaptivity": null,
+      "levelset_method": 1,
+      "ray_bias": 1e-05,
+      "automatic_ray_bias": true,
+      "frame_start": 51,
+      "frame_end": 60,
+      "frame_count": 10,
+      "cache_format": ".bgeo.sc",
+      "measurement_status": "measured",
+      "pfs_processing_seconds_reported": 325,
+      "render_seconds_reported": 514,
+      "processing_plus_render_seconds": 839,
+      "cache_total_value_reported": 837,
+      "cache_total_unit_reported": "MB",
+      "cache_total_mb_equivalent_approx": 837,
+      "cache_frame_mb_range_reported": [
+        77.7,
+        88.6
+      ],
+      "geometry_frame": 60,
+      "primitives_reported": null,
+      "points_reported": null,
+      "active_voxels_reported": 22954373,
+      "vdb_active_bbox_voxel_dimensions_reported": [
+        269,
+        1226,
+        831
+      ],
+      "video_path": "E:\\experiments\\Scene_4\\videos\\VDB_v1.00_m1_f51-60.mp4",
+      "source_archive": "analysis/scene4_voxel_scale_20261124/source_videos/VDB_v1.00_m1_f51-60.mp4",
+      "settings_source": "Supplied experimental record; not independently encoded in the MP4.",
+      "timing_source": "User-reported whole 10-frame job, one measurement per candidate.",
+      "geometry_counts_source": "User-reported frame 60 counts; geometry was not recooked for this image comparison.",
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null,
+      "cache_sequence_verified": "E:\\experiments\\Scene_4\\VDB\\vdb_v1.00_f{frame}.bgeo.sc",
+      "cache_total_bytes_verified": 878065612,
+      "cache_total_mib_verified": 837.3886222839355,
+      "cache_frame_mib_range_verified": [
+        77.71631050109863,
+        88.65201377868652
+      ],
+      "cache_files_verified": [
+        {
+          "scene_frame": 51,
+          "bytes": 81491458
+        },
+        {
+          "scene_frame": 52,
+          "bytes": 83308568
+        },
+        {
+          "scene_frame": 53,
+          "bytes": 84878533
+        },
+        {
+          "scene_frame": 54,
+          "bytes": 86185481
+        },
+        {
+          "scene_frame": 55,
+          "bytes": 87598511
+        },
+        {
+          "scene_frame": 56,
+          "bytes": 88720824
+        },
+        {
+          "scene_frame": 57,
+          "bytes": 89691055
+        },
+        {
+          "scene_frame": 58,
+          "bytes": 91085794
+        },
+        {
+          "scene_frame": 59,
+          "bytes": 92147014
+        },
+        {
+          "scene_frame": 60,
+          "bytes": 92958374
+        }
+      ]
+    }
+  ],
+  "variant_id_mapping": {
+    "H": "I",
+    "I": "J",
+    "J": "K",
+    "K": "L",
+    "L": "M",
+    "M": "N"
+  },
+  "reported_cost_changes_percent": {
+    "HJ": {
+      "processing_percent": 138.9324960753532,
+      "rendering_percent": 12.682926829268283,
+      "cache_percent_approx": 51.98800599700151,
+      "stage_sum_percent": 108.19477434679334,
+      "frame60_primitives_percent": 57.18768842421058
+    },
+    "LJ": {
+      "processing_percent": -38.46153846153846,
+      "rendering_percent": -9.268292682926827,
+      "cache_percent_approx": -31.184407796101954,
+      "stage_sum_percent": -31.353919239904993,
+      "frame60_primitives_percent": -32.61031568028788
+    },
+    "KJ": {
+      "processing_percent": -51.02040816326531,
+      "rendering_percent": -3.4146341463414664,
+      "cache_percent_approx": -3.748125937031488,
+      "stage_sum_percent": -39.42992874109264,
+      "frame60_primitives_percent": -8.717483058746023
+    },
+    "LK": {
+      "processing_percent": 25.64102564102564,
+      "rendering_percent": -6.060606060606055,
+      "cache_percent_approx": -28.504672897196258,
+      "stage_sum_percent": 13.33333333333333,
+      "frame60_primitives_percent": -26.174598841219943
+    },
+    "HI": {
+      "processing_percent": 4.9655172413793025,
+      "rendering_percent": -62.37785016286645,
+      "cache_percent_approx": -71.63323782234957,
+      "stage_sum_percent": -15.067829457364345
+    },
+    "KM": {
+      "processing_percent": -4.0000000000000036,
+      "rendering_percent": -61.478599221789885,
+      "cache_percent_approx": -23.29749103942652,
+      "stage_sum_percent": -39.21334922526818
+    },
+    "LM": {
+      "processing_percent": 20.615384615384613,
+      "rendering_percent": -63.81322957198443,
+      "cache_percent_approx": -45.16129032258065,
+      "stage_sum_percent": -31.108462455303933
+    },
+    "MI": {
+      "processing_percent": -77.58620689655173,
+      "rendering_percent": -16.28664495114006,
+      "cache_percent_approx": -76.57928904011462,
+      "stage_sum_percent": -59.350775193798455
+    }
+  },
+  "reported_size_conversion": "For approximate comparisons only: GB reported in Windows style converted as 1024 MB. Verified exact bytes and MiB are stored separately where files remain. No precise bytes are inferred from rounded reported sizes.",
+  "condition_source": "Supplied user record and session instructions; settings are not independently proven by MP4 metadata.",
+  "measured_device": "Karma XPU with OptiX per experimental record; no new EXR device verification in this stage.",
+  "same_input_simulation": "User reports the same continuous NB-FLIP input; only reconstruction candidates differ.",
+  "evidence": {
+    "viewer": "analysis/scene4_voxel_scale_20261124/viewer.html",
+    "frame_metrics": "analysis/scene4_voxel_scale_20261124/frame_metrics.csv",
+    "protocol": "analysis/scene4_voxel_scale_20261124/metrics_summary.json",
+    "filled_record": "deliverables/SCENE4_VOXEL_SCALE_INTERIM_20261124.txt"
+  }
+}

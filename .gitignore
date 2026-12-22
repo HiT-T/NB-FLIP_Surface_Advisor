@@ -1,0 +1,16 @@
+# Houdini experiment caches and generated run directories can be very large.
+NB-FLIP_experiments/
+experiments/
+**/cache/
+*.bgeo
+*.bgeo.sc
+*.vdb
+NB-FLIP_advisor_runs/
+
+# Local research workspaces and generated files
+/analysis/
+/deliverables/
+/Independence-Study/
+__pycache__/
+*.py[cod]
+.pytest_cache/

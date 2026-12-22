@@ -1,0 +1,313 @@
+{
+  "run_id": "S04_voxel_scale_20261124",
+  "scene_id": "S04",
+  "stage": "voxel_scale_comparison",
+  "conclusion_status": "interim",
+  "frame_range": [
+    51,
+    60
+  ],
+  "observations": {
+    "LK": {
+      "left": "L",
+      "reference": "K",
+      "scope": "Same scale 1.00; Polygon adaptivity 0.020 versus 0.005.",
+      "items": [
+        {
+          "item": "Folds, openings and narrow links",
+          "item_zh": "液片弯折、孔洞与窄连接",
+          "observation": "Main bends, openings and narrow links remain matchable; no clear L-only omission was identified.",
+          "observation_zh": "主要弯折、孔洞和窄连接位置接近，未观察到L独有的明确结构缺失。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "液丝、分叉与分离液滴",
+          "observation": "Visible strands, branches and detached drops correspond; no broad loss was identified.",
+          "observation_zh": "当前画面可辨的主要液丝、分叉和分离液滴仍可对应，未见明显成片丢失。"
+        },
+        {
+          "item": "Highlights, shading and faceting",
+          "item_zh": "高光、局部明暗与面片感",
+          "observation": "Enlarged central crops at 57 and 60 show small highlight merging, shifts and shading changes. No clear degradation or new faceting at normal viewing.",
+          "observation_zh": "57、60帧中央弯折处放大可见少量高光合并、位置及明暗纹理变化；正常观看未见明确退化或新增面片感。"
+        },
+        {
+          "item": "Temporal changes and structural visibility",
+          "item_zh": "连续帧中的突兀跳变或结构消失",
+          "observation": "No L-only abrupt structural disappearance was localized in frames 51–60. Moving bright points do not establish geometric flicker.",
+          "observation_zh": "逐帧核对51–60帧，未定位到L独有的突兀跳变或结构消失；亮点变化未证实为几何闪烁。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Both are acceptable at this view. L favors cache size; K has the shorter reported stage sum. Fewer faces do not prove faster processing.",
+          "observation_zh": "K、L均可接受。L适合优先节省缓存；K本次阶段总用时更短，不能仅凭L面数更少就认定它全面更快。"
+        }
+      ]
+    },
+    "HI": {
+      "left": "H",
+      "reference": "I",
+      "scope": "Same scale 0.50; Polygon 0.020 versus VDB method 1.",
+      "items": [
+        {
+          "item": "Folds, openings and narrow links",
+          "item_zh": "液片弯折、孔洞与窄连接",
+          "observation": "Principal contours and curved sheets are close; the former large-bias darkening is absent.",
+          "observation_zh": "整体轮廓、弧形液片及主要弯折接近，未出现先前大Bias造成的大面积明暗反差。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "液丝、分叉与分离液滴",
+          "observation": "Main openings, links, strands and drops correspond; no required I-only visible structure was established.",
+          "observation_zh": "主要开口、细连接、液丝和液滴可对应，未确认I保留了H明显遗漏的镜头可见结构。"
+        },
+        {
+          "item": "Highlights, shading and faceting",
+          "item_zh": "高光、局部明暗与面片感",
+          "observation": "Central and lower-sheet highlights and grey-white patterns differ at 51,55,60. This does not establish a geometric quality ranking.",
+          "observation_zh": "51、55、60帧中央弯折和下段液片的亮斑位置、灰白纹理不同；差异不能单独证明几何质量优劣。"
+        },
+        {
+          "item": "Temporal changes and structural visibility",
+          "item_zh": "连续帧中的突兀跳变或结构消失",
+          "observation": "No candidate-only gross disappearance or clear geometric stability winner was identified over 51–60.",
+          "observation_zh": "51–60帧未定位到某一组独有的明显突兀跳变或结构消失，未建立几何稳定性优劣。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Both are visually viable here. No clear I benefit was found that offsets its much larger cache and longer rendering.",
+          "observation_zh": "两者在当前镜头下均可接受；I未显示足以抵偿显著更大缓存和更长渲染时间的明确视觉收益。"
+        }
+      ]
+    },
+    "KM": {
+      "left": "K",
+      "reference": "M",
+      "scope": "Same scale 1.00; Polygon 0.005 versus VDB method 1.",
+      "items": [
+        {
+          "item": "Folds, openings and narrow links",
+          "item_zh": "液片弯折、孔洞与窄连接",
+          "observation": "Principal contours and bends are close, with no clear overall structural winner.",
+          "observation_zh": "主要轮廓与弯折形态接近，未观察到明确的整体结构优劣。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "液丝、分叉与分离液滴",
+          "observation": "Main holes, links, strands and drops correspond; no necessary extra M detail was established.",
+          "observation_zh": "主要孔洞、连接、液丝和液滴仍可对应，未确认M具有必须保留的额外可见细节。"
+        },
+        {
+          "item": "Highlights, shading and faceting",
+          "item_zh": "高光、局部明暗与面片感",
+          "observation": "Central highlights, grey-white patches and edge shading differ at 51,55,58–60. M is not thereby more accurate.",
+          "observation_zh": "51、55、58–60帧中央弯折的高光、灰白斑块及边缘明暗可辨不同；M不因此自动更准确。"
+        },
+        {
+          "item": "Temporal changes and structural visibility",
+          "item_zh": "连续帧中的突兀跳变或结构消失",
+          "observation": "No K-only or M-only large abnormal disappearance or clear geometric stability preference was established.",
+          "observation_zh": "51–60帧未定位到K或M独有的大范围异常结构消失，未见明确几何稳定性优劣。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Both are acceptable here. No required M-only appearance was found to offset its higher rendering and storage costs.",
+          "observation_zh": "两者均可接受；当前没有发现必须付出M额外渲染和缓存成本才能得到的表现，K成本更有吸引力。"
+        }
+      ]
+    },
+    "LM": {
+      "left": "L",
+      "reference": "M",
+      "scope": "Same scale 1.00; Polygon 0.020 versus VDB method 1.",
+      "items": [
+        {
+          "item": "Folds, openings and narrow links",
+          "item_zh": "液片弯折、孔洞与窄连接",
+          "observation": "Principal contours and folds are close; no clear structural degradation caused by L simplification was established.",
+          "observation_zh": "主要轮廓及液片弯折接近，未确认L因减面出现明确结构退化。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "液丝、分叉与分离液滴",
+          "observation": "Main openings, links, strands and drops remain visible; no clear M retention advantage was identified.",
+          "observation_zh": "主要开口、细连接、液丝和液滴仍可辨，未观察到M具有明确的结构保留优势。"
+        },
+        {
+          "item": "Highlights, shading and faceting",
+          "item_zh": "高光、局部明暗与面片感",
+          "observation": "Central and lower-fold highlights and shading differ at 51,55,58–60; brightness and smoothness do not independently rank quality.",
+          "observation_zh": "51、55、58–60帧中央及下段弯折的局部高光和明暗纹理不同，不能据亮、暗或平滑程度直接判优。"
+        },
+        {
+          "item": "Temporal changes and structural visibility",
+          "item_zh": "连续帧中的突兀跳变或结构消失",
+          "observation": "No candidate-only abrupt structural disappearance was localized; bright-point changes are not proven geometric flicker.",
+          "observation_zh": "51–60帧未定位到L或M独有的突兀结构消失；细碎亮点变化不等于已证实的几何闪烁。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Both are acceptable. L has less storage and a shorter stage sum. M processes faster but has no established compensating visual benefit.",
+          "observation_zh": "两者均可接受；L的缓存与阶段总用时更低，M虽处理更快，但未观察到足以抵偿额外渲染和存储的明确视觉收益。"
+        }
+      ]
+    },
+    "HJ": {
+      "left": "H",
+      "reference": "J",
+      "scope": "Polygon adaptivity 0.020; scale 0.50 versus 0.75.",
+      "items": [
+        {
+          "item": "Folds, openings and narrow links",
+          "item_zh": "液片弯折、孔洞与窄连接",
+          "observation": "Main folds, holes and links correspond. Local boundaries differ, but no necessary H-only structure was identified.",
+          "observation_zh": "主要液片弯折、孔洞与窄连接仍可对应；局部小结构边界有变化，未定位到H新增且当前镜头必须保留的结构。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "液丝、分叉与分离液滴",
+          "observation": "Main strands, branches and drops are close; local changes at 0.50 do not establish an additional visible-detail benefit.",
+          "observation_zh": "主要液丝、分叉和液滴接近；0.50的局部形状变化未构成明确的新增细节收益。"
+        },
+        {
+          "item": "Highlights, shading and faceting",
+          "item_zh": "高光、局部明暗与面片感",
+          "observation": "Fine central highlights and reflection/refraction texture differ at 51,55,58–60. Enlarged differences do not prove better quality.",
+          "observation_zh": "51、55、58–60帧中央弯折的细碎高光及反射折射纹理变化；放大可辨，不等于视觉质量提高。"
+        },
+        {
+          "item": "Temporal changes and structural visibility",
+          "item_zh": "连续帧中的突兀跳变或结构消失",
+          "observation": "No clear H stability improvement or J-only gross omission was identified in 51–60.",
+          "observation_zh": "51–60帧未见H相对J具有明确的连续帧稳定性改善，也未定位到J独有的明显结构丢失。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Both are acceptable here; no clear visual improvement was identified that justifies H cost over J.",
+          "observation_zh": "两者均可接受；未观察到H相对J明确且值得增加成本的视觉改善。"
+        }
+      ]
+    },
+    "LJ": {
+      "left": "L",
+      "reference": "J",
+      "scope": "Polygon adaptivity 0.020; scale 1.00 versus 0.75.",
+      "items": [
+        {
+          "item": "Folds, openings and narrow links",
+          "item_zh": "液片弯折、孔洞与窄连接",
+          "observation": "Main folds, holes and narrow links correspond. No obvious hole closure or extensive missing bridges at 1.00 was identified.",
+          "observation_zh": "主要弯折、孔洞与窄连接仍可对应，未观察到1.00造成明显的孔洞封闭或液桥整片丢失。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "液丝、分叉与分离液滴",
+          "observation": "Principal strands, branches and drops remain visible. Local boundaries differ without an established broad visible-detail loss.",
+          "observation_zh": "主要液丝、分叉与分离液滴仍可辨，局部边界有变化，但未见影响当前镜头的明确成片细节损失。"
+        },
+        {
+          "item": "Highlights, shading and faceting",
+          "item_zh": "高光、局部明暗与面片感",
+          "observation": "Central and right-edge highlights and shading change locally at 51,55,60. No clear normal-view quality degradation was identified.",
+          "observation_zh": "51、55、60帧中央弯折及右侧边缘的高光与灰白纹理有局部变化，正常观看未见明确质量退化。"
+        },
+        {
+          "item": "Temporal changes and structural visibility",
+          "item_zh": "连续帧中的突兀跳变或结构消失",
+          "observation": "No clear L-only abrupt structural disappearance was localized. Exact subpixel equivalence is not established.",
+          "observation_zh": "51–60帧未定位到L独有的明显突兀跳变或结构消失；未证明所有亚像素结构均相同。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Both are acceptable here. L substantially reduces geometry and storage without an identified need to retain J extra cost.",
+          "observation_zh": "两者均可接受；L显著降低面数和缓存，当前画面未显示必须保留J额外成本的明确收益。"
+        }
+      ]
+    },
+    "MI": {
+      "left": "M",
+      "reference": "I",
+      "scope": "VDB method 1; scale 1.00 versus 0.50.",
+      "items": [
+        {
+          "item": "Folds, openings and narrow links",
+          "item_zh": "液片弯折、孔洞与窄连接",
+          "observation": "Main contours, folds, openings and links are close. Local boundaries change with resolution; no gross degradation was identified.",
+          "observation_zh": "主要轮廓、弯折、孔洞与连接形态接近；分辨率改变了局部边界，未观察到明显整体结构劣化。"
+        },
+        {
+          "item": "Strands, branches and detached drops",
+          "item_zh": "液丝、分叉与分离液滴",
+          "observation": "Principal strands and drop distributions correspond; no required additional structure at 0.50 was established.",
+          "observation_zh": "主要液丝和液滴分布可对应；当前视频未显示0.50相比1.00具有明确且必须保留的新增结构。"
+        },
+        {
+          "item": "Highlights, shading and faceting",
+          "item_zh": "高光、局部明暗与面片感",
+          "observation": "Central and lower-fold highlights and reflection/refraction texture differ at 51,55,59–60. This pair has large image differences, not an established M quality deficit.",
+          "observation_zh": "51、55、59–60帧中央弯折及下段亮斑、反射折射纹理有差异，是本轮图像指标差异较大的配对；不能直接解释为M质量更差。"
+        },
+        {
+          "item": "Temporal changes and structural visibility",
+          "item_zh": "连续帧中的突兀跳变或结构消失",
+          "observation": "No M-only gross abnormal disappearance or clear geometric stability preference was established.",
+          "observation_zh": "51–60帧未定位到M独有的大范围异常结构消失，未建立哪档分辨率几何稳定性更好的结论。"
+        },
+        {
+          "item": "Acceptability at the tested view",
+          "item_zh": "当前镜头下是否可接受及理由",
+          "observation": "Both are acceptable here. Scale 1.00 greatly reduces VDB cost without an identified need for 0.50 at this view.",
+          "observation_zh": "两者均可接受；1.00显著降低VDB成本，未观察到必须保留0.50的当前镜头收益。"
+        }
+      ]
+    }
+  },
+  "analysis": [
+    {
+      "question_zh": "0.50是否增加了明确可见的细节？相对0.75的adt0.020，具体改善在哪里，成本增加多少？",
+      "finding_zh": "H（0.50、Polygon adt0.020）与J（0.75、Polygon adt0.020）的主要液片、孔洞、液丝与液滴接近。51、55、58–60帧中央高光和局部边界存在差异，但未观察到明确且当前镜头必须保留的新增细节。H处理1522秒，J为637秒，为2.39倍；渲染231／205秒，为1.13倍；阶段总和1753／842秒，为2.08倍。缓存约0.99 GB／667 MB，按1024 MB/GB换算约1.52倍；第60帧面数增加57.2%。本轮未找到足以抵偿这些成本的明确视觉改善。",
+      "finding": "Scale 0.50 Polygon H has no established necessary visible-detail benefit over scale 0.75 J. Processing is 2.39x, approximate cache 1.52x, stage sum 2.08x, and frame-60 faces +57.2%."
+    },
+    {
+      "question_zh": "1.00是否节省处理、缓存或渲染成本？相对0.75的adt0.020，是否造成当前镜头能辨认的结构或连续帧退化？",
+      "finding_zh": "同为adt0.020，L相对J的面数减少32.6%、缓存减少31.2%、处理时间减少38.5%、渲染减少9.3%，阶段总和从14:02降至9:38，减少31.4%。主要弯折、孔洞、连接和液丝仍可对应，局部高光与边界有变化，未观察到影响当前镜头的明确结构或连续帧退化。K（1.00、adt0.005）的阶段总和8:30，比J短39.4%，缓存642 MB，比J少3.7%；但K与J同时改变了Voxel Scale和Adaptivity，这只能作为候选成本比较，不能当成仅改变Voxel Scale的效应。",
+      "finding": "At adaptivity 0.020, scale 1.00 L reduces faces 32.6%, cache 31.2%, processing 38.5%, rendering 9.3%, and stage sum 31.4% versus J. No clear view-relevant structural degradation was identified. K versus J changes both scale and adaptivity."
+    },
+    {
+      "question_zh": "在0.50与1.00下，adt0.020相对adt0.005分别减少多少面数和成本？是否有需要降低Adaptivity才能避免的可见损失？",
+      "finding_zh": "0.50只测了adt0.020，无法计算这一档从adt0.005提高到0.020的收益，不补写未开展数据。1.00下，L相对K面数减少26.2%、缓存减少28.5%、渲染时间减少6.1%。但本次处理时间从312秒升到392秒，增加25.6%；阶段总和从8:30升到9:38，增加13.3%。这次不能把adt0.020描述为全面更快。57、60帧放大可见少量局部高光变化，正常观看未观察到必须降低Adaptivity才能避免的明确视觉损失。处理较慢的原因本轮未验证，单次计时不支持普遍规律。",
+      "finding": "At scale 1.00, L reduces faces 26.2%, cache 28.5% and rendering 6.1% versus K, but processing rises 25.6% and the stage sum rises 13.3% in this run. No required visible advantage of K was established. There is no scale 0.50 adaptivity comparison."
+    },
+    {
+      "question_zh": "同一分辨率下，直接VDB method 1、Bias=1e-5是否提供了两种Polygon难以获得的可见收益，或某项成本优势？代价是什么？",
+      "finding_zh": "0.50下只能比较H与I：I的处理比H少72秒（约4.7%），但渲染614／231秒，为2.66倍；缓存3.49／0.99 GB，为3.53倍；阶段总和增加17.7%。1.00下，M相比K处理多13秒（4.2%），渲染为2.60倍，缓存多30.4%，阶段总和多64.5%；相比L，M处理少17.1%，但渲染为2.76倍，缓存多82.4%，阶段总和多45.2%。各组主要结构接近，中央高光、明暗和反射折射纹理不同，未观察到VDB具有足以抵偿额外成本的明确可见结构或稳定性收益。",
+      "finding": "No necessary VDB-only visible structure or clear geometric-stability advantage was established. VDB processing benefits are candidate-dependent; rendering and cache costs are substantially larger than the paired Polygon candidates."
+    },
+    {
+      "question_zh": "在本轮同帧段实测范围内，哪些候选可接受，哪些更省时间或存储？是否改变了0.75、Polygon adt0.020的优先候选地位？",
+      "finding_zh": "六组在当前镜头下都可作为视觉上可接受的候选，未建立物理准确性排名。按本轮单次计时，K（1.00、adt0.005）阶段总和最短，为8:30；L（1.00、adt0.020）缓存最小，为459 MB，渲染也最短，为3:06，但其阶段总和9:38长于K。因此本阶段更适合优先展示K作为时间取向候选、L作为存储取向候选；J（0.75、adt0.020）保留为较细分辨率参照，尚未显示必须支付其额外成本的可见收益。M的阶段总和13:59与J的14:02仅差3秒，不能据此认定VDB稳定更快，而且其缓存更大。H/I的0.50设置成本明显增加，当前未观察到相应的必要视觉改善。本结论只针对51–60帧的Voxel Scale阶段，暂不写成场景四最终结论。",
+      "finding": "Interim candidates: K for the shortest reported stage sum (8:30); L for the smallest cache (459 MB) and shortest rendering (3:06). J remains a finer-resolution reference. M versus J differs by only 3 seconds in stage sums; this is not evidence of stable speed superiority. This stage does not finalize Scene 4."
+    }
+  ],
+  "variant_id_mapping": {
+    "H": "I",
+    "I": "J",
+    "J": "K",
+    "K": "L",
+    "L": "M",
+    "M": "N"
+  },
+  "evidence": {
+    "viewer": "analysis/scene4_voxel_scale_20261124/viewer.html",
+    "frame_metrics": "analysis/scene4_voxel_scale_20261124/frame_metrics.csv",
+    "protocol": "analysis/scene4_voxel_scale_20261124/metrics_summary.json",
+    "filled_record": "deliverables/SCENE4_VOXEL_SCALE_INTERIM_20261124.txt"
+  },
+  "scope": "Current view, material and 10-frame MP4 sequence. Pairwise differences are not quality scores or physical ground truth."
+}

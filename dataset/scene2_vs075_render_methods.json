@@ -1,0 +1,100 @@
+{
+  "scene_id": "S02",
+  "voxel_scale": 0.75,
+  "particle_separation": 0.015,
+  "voxel_size": 0.01125,
+  "frame_start": 91,
+  "frame_end": 120,
+  "frame_count": 30,
+  "source": "User-reported times, storage, geometry counts and earlier surface errors; fixed simulation input and PFS base settings confirmed by user",
+  "timing_scope": "User-reported render duration; exact start/stop boundary, process mode and repeat count not supplied",
+  "results": [
+    {
+      "input": "polygon_adt0005",
+      "representation": "Polygon",
+      "polygon_adaptivity": 0.005,
+      "levelset_method": null,
+      "render_seconds": 344,
+      "reconstruction_seconds": 6,
+      "cache_mb_reported": 21.3,
+      "per_frame_cache_reported": "677-779 KB",
+      "geometry_frame": 120,
+      "primitive_count": 14394,
+      "point_count": 13186,
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null
+    },
+    {
+      "input": "polygon_adt0",
+      "representation": "Polygon",
+      "polygon_adaptivity": 0.0,
+      "levelset_method": null,
+      "render_seconds": 396,
+      "reconstruction_seconds": 6,
+      "cache_mb_reported": 26.8,
+      "per_frame_cache_reported": "831-998 KB",
+      "geometry_frame": 120,
+      "primitive_count": 16994,
+      "point_count": 16996,
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null
+    },
+    {
+      "input": "vdb_m0",
+      "representation": "Surface VDB",
+      "polygon_adaptivity": null,
+      "levelset_method": 0,
+      "render_seconds": 418,
+      "reconstruction_seconds": 6,
+      "cache_mb_reported": 29.9,
+      "per_frame_cache_reported": "936 KB-1.08 MB",
+      "geometry_frame": 120,
+      "active_voxels": 73425,
+      "active_voxel_dimensions_reported": [
+        62,
+        102,
+        75
+      ],
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null
+    },
+    {
+      "input": "vdb_m1",
+      "representation": "Surface VDB",
+      "polygon_adaptivity": null,
+      "levelset_method": 1,
+      "render_seconds": 844,
+      "reconstruction_seconds": 6,
+      "cache_mb_reported": 29.9,
+      "per_frame_cache_reported": "936 KB-1.08 MB",
+      "geometry_frame": 120,
+      "active_voxels": 73425,
+      "active_voxel_dimensions_reported": [
+        62,
+        102,
+        75
+      ],
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null,
+      "geometry_shared_with": "vdb_m0; same cache, not an additional stored geometry dataset"
+    }
+  ],
+  "ratios": {
+    "method1_over_method0": 2.0191387559808613,
+    "method1_over_polygon_adt0005": 2.453488372093023,
+    "method1_over_polygon_adt0": 2.1313131313131315
+  },
+  "visual_metrics_and_evidence": "analysis/scene2_v075_methods_20261028/metrics_summary.json",
+  "common_configuration": "dataset/scene2_configuration.json",
+  "performance_units": {
+    "time": "seconds",
+    "cache_size": "User-reported MB/KB; exact byte convention not supplied"
+  },
+  "surface_error_records": [
+    "dataset/surface_errors_S02_vs075_adt0005_f0091_0106_0120.json",
+    "dataset/surface_errors_S02_vs075_adt0_f0091_0106_0120.json"
+  ],
+  "memory_note": "Not measured; cache size is disk storage, not RAM or VRAM",
+  "cache_format_followup_record": "dataset/scene2_cache_formats.json",
+  "historical_cost_scope_note": "Original performance fields retain the historical measurements and original cache conditions. Compressed-cache follow-up is separate; no new render timings are inferred."
+}

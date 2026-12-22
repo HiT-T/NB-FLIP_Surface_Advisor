@@ -1,0 +1,5 @@
+﻿variant_id,representation,voxel_scale,actual_voxel_size,cache_format,polygon_adaptivity,levelset_method,frame_start,frame_end,frame_count,pfs_processing_seconds_reported,cache_total_mb_reported,cache_total_bytes_verified,whole_render_job_seconds_reported,geometry_count_frame,polygon_primitives,polygon_points,active_voxels,shared_geometry_with,peak_ram,peak_vram
+A,Polygon,0.75,0.015,Houdini JSON Geometry (hjson),0.005,,51,80,30,44,330,346398146,386,80,186641,172197,,,,
+B,Polygon,0.75,0.015,Houdini JSON Geometry (hjson),0.0,,51,80,30,45,550,577622901,384,80,286066,286038,,,,
+C,Surface VDB,0.75,0.015,Houdini JSON Geometry (hjson),,0,51,80,30,44,494,518116341,646,80,,,1209474,,,
+D,Surface VDB,0.75,0.015,Houdini JSON Geometry (hjson),,1,51,80,30,44,494,518116341,741,80,,,1209474,C,,

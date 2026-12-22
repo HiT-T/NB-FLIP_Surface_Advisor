@@ -1,0 +1,2681 @@
+{
+  "run_id": "S04_bias_corrected_20261121",
+  "scene_id": "S04",
+  "scene_name": "双液柱碰撞引起的液片翻动与破碎",
+  "scene_name_en": "Impinging-jet sheet flapping and breakup",
+  "frame_range": [
+    31,
+    60
+  ],
+  "frame_count": 30,
+  "voxel_scale": 0.75,
+  "actual_voxel_size": 0.001125,
+  "particle_separation": 0.0015,
+  "material": "/mat/whitewater",
+  "variants": [
+    {
+      "variant_id": "A",
+      "representation": "Polygon",
+      "polygon_adaptivity": 0,
+      "levelset_method": null,
+      "voxel_scale": 0.75,
+      "particle_separation": 0.0015,
+      "actual_voxel_size": 0.001125,
+      "cache_format": ".bgeo.sc",
+      "frame_start": 31,
+      "frame_end": 60,
+      "frame_count": 30,
+      "pfs_processing_time_mm_ss_reported": "38:06",
+      "pfs_processing_seconds_reported": 2286,
+      "cache_total_gb_reported": 3.29,
+      "cache_frame_mb_range_reported": [
+        81.5,
+        137
+      ],
+      "cache_total_bytes_verified": 3541696413,
+      "cache_total_gib_verified": 3.298461821861565,
+      "cache_frame_bytes_range_verified": [
+        85469234,
+        143846435
+      ],
+      "cache_frame_mib_range_verified": [
+        81.50981330871582,
+        137.18265056610107
+      ],
+      "cache_sequence": "E:\\experiments\\Scene_4\\polygon_adt0\\adt0_f{f}.bgeo.sc",
+      "cache_files": [
+        {
+          "scene_frame": 31,
+          "bytes": 85469234
+        },
+        {
+          "scene_frame": 32,
+          "bytes": 89564502
+        },
+        {
+          "scene_frame": 33,
+          "bytes": 93786793
+        },
+        {
+          "scene_frame": 34,
+          "bytes": 96736352
+        },
+        {
+          "scene_frame": 35,
+          "bytes": 99867523
+        },
+        {
+          "scene_frame": 36,
+          "bytes": 103006987
+        },
+        {
+          "scene_frame": 37,
+          "bytes": 105715347
+        },
+        {
+          "scene_frame": 38,
+          "bytes": 108418558
+        },
+        {
+          "scene_frame": 39,
+          "bytes": 109761734
+        },
+        {
+          "scene_frame": 40,
+          "bytes": 110343229
+        },
+        {
+          "scene_frame": 41,
+          "bytes": 110951078
+        },
+        {
+          "scene_frame": 42,
+          "bytes": 112154928
+        },
+        {
+          "scene_frame": 43,
+          "bytes": 113912399
+        },
+        {
+          "scene_frame": 44,
+          "bytes": 114625777
+        },
+        {
+          "scene_frame": 45,
+          "bytes": 115714099
+        },
+        {
+          "scene_frame": 46,
+          "bytes": 116811348
+        },
+        {
+          "scene_frame": 47,
+          "bytes": 118775730
+        },
+        {
+          "scene_frame": 48,
+          "bytes": 120833158
+        },
+        {
+          "scene_frame": 49,
+          "bytes": 123691355
+        },
+        {
+          "scene_frame": 50,
+          "bytes": 125358049
+        },
+        {
+          "scene_frame": 51,
+          "bytes": 127484605
+        },
+        {
+          "scene_frame": 52,
+          "bytes": 130380492
+        },
+        {
+          "scene_frame": 53,
+          "bytes": 132755921
+        },
+        {
+          "scene_frame": 54,
+          "bytes": 134519000
+        },
+        {
+          "scene_frame": 55,
+          "bytes": 136350523
+        },
+        {
+          "scene_frame": 56,
+          "bytes": 137782393
+        },
+        {
+          "scene_frame": 57,
+          "bytes": 139123903
+        },
+        {
+          "scene_frame": 58,
+          "bytes": 141216741
+        },
+        {
+          "scene_frame": 59,
+          "bytes": 142738220
+        },
+        {
+          "scene_frame": 60,
+          "bytes": 143846435
+        }
+      ],
+      "whole_render_job_time_mm_ss_reported": "10:48",
+      "whole_render_job_seconds_reported": 648,
+      "geometry_count_frame": 60,
+      "polygon_primitives_reported": 10646600,
+      "polygon_points_reported": 10646422,
+      "active_voxels_reported": null,
+      "active_voxel_dimensions_reported": null,
+      "shared_geometry_with": null,
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null,
+      "processing_plus_render_seconds_reported": 2934,
+      "ray_bias": 0.001,
+      "measurement_source": "dataset/scene4_vs075_whitewater_continuous_20261121_results.json",
+      "record_role": "retained_polygon_candidate",
+      "polygon_small_bias_check_frames": [
+        31,
+        45,
+        60
+      ]
+    },
+    {
+      "variant_id": "B",
+      "representation": "Polygon",
+      "polygon_adaptivity": 0.005,
+      "levelset_method": null,
+      "voxel_scale": 0.75,
+      "particle_separation": 0.0015,
+      "actual_voxel_size": 0.001125,
+      "cache_format": ".bgeo.sc",
+      "frame_start": 31,
+      "frame_end": 60,
+      "frame_count": 30,
+      "pfs_processing_time_mm_ss_reported": "31:16",
+      "pfs_processing_seconds_reported": 1876,
+      "cache_total_gb_reported": 2.63,
+      "cache_frame_mb_range_reported": [
+        65.1,
+        110
+      ],
+      "cache_total_bytes_verified": 2833308374,
+      "cache_total_gib_verified": 2.638724049553275,
+      "cache_frame_bytes_range_verified": [
+        68305322,
+        116119062
+      ],
+      "cache_frame_mib_range_verified": [
+        65.14103126525879,
+        110.73976707458496
+      ],
+      "cache_sequence": "E:\\experiments\\Scene_4\\polygon_adt005\\adt005_f{f}.bgeo.sc",
+      "cache_files": [
+        {
+          "scene_frame": 31,
+          "bytes": 68305322
+        },
+        {
+          "scene_frame": 32,
+          "bytes": 71453750
+        },
+        {
+          "scene_frame": 33,
+          "bytes": 74704709
+        },
+        {
+          "scene_frame": 34,
+          "bytes": 76790458
+        },
+        {
+          "scene_frame": 35,
+          "bytes": 79152337
+        },
+        {
+          "scene_frame": 36,
+          "bytes": 81535567
+        },
+        {
+          "scene_frame": 37,
+          "bytes": 83758631
+        },
+        {
+          "scene_frame": 38,
+          "bytes": 85948231
+        },
+        {
+          "scene_frame": 39,
+          "bytes": 87208709
+        },
+        {
+          "scene_frame": 40,
+          "bytes": 88232588
+        },
+        {
+          "scene_frame": 41,
+          "bytes": 88776250
+        },
+        {
+          "scene_frame": 42,
+          "bytes": 89680967
+        },
+        {
+          "scene_frame": 43,
+          "bytes": 90905210
+        },
+        {
+          "scene_frame": 44,
+          "bytes": 91519909
+        },
+        {
+          "scene_frame": 45,
+          "bytes": 92167819
+        },
+        {
+          "scene_frame": 46,
+          "bytes": 92797718
+        },
+        {
+          "scene_frame": 47,
+          "bytes": 94336720
+        },
+        {
+          "scene_frame": 48,
+          "bytes": 95759554
+        },
+        {
+          "scene_frame": 49,
+          "bytes": 98395424
+        },
+        {
+          "scene_frame": 50,
+          "bytes": 100062418
+        },
+        {
+          "scene_frame": 51,
+          "bytes": 102307124
+        },
+        {
+          "scene_frame": 52,
+          "bytes": 104641752
+        },
+        {
+          "scene_frame": 53,
+          "bytes": 106963424
+        },
+        {
+          "scene_frame": 54,
+          "bytes": 108632376
+        },
+        {
+          "scene_frame": 55,
+          "bytes": 110354280
+        },
+        {
+          "scene_frame": 56,
+          "bytes": 111215183
+        },
+        {
+          "scene_frame": 57,
+          "bytes": 112229737
+        },
+        {
+          "scene_frame": 58,
+          "bytes": 114004463
+        },
+        {
+          "scene_frame": 59,
+          "bytes": 115348682
+        },
+        {
+          "scene_frame": 60,
+          "bytes": 116119062
+        }
+      ],
+      "whole_render_job_time_mm_ss_reported": "9:59",
+      "whole_render_job_seconds_reported": 599,
+      "geometry_count_frame": 60,
+      "polygon_primitives_reported": 8920231,
+      "polygon_points_reported": 8260298,
+      "active_voxels_reported": null,
+      "active_voxel_dimensions_reported": null,
+      "shared_geometry_with": null,
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null,
+      "processing_plus_render_seconds_reported": 2475,
+      "ray_bias": 0.001,
+      "measurement_source": "dataset/scene4_vs075_whitewater_continuous_20261121_results.json",
+      "record_role": "retained_polygon_candidate",
+      "polygon_small_bias_check_frames": [
+        31,
+        45,
+        60
+      ]
+    },
+    {
+      "variant_id": "C",
+      "representation": "Polygon",
+      "polygon_adaptivity": 0.02,
+      "levelset_method": null,
+      "voxel_scale": 0.75,
+      "particle_separation": 0.0015,
+      "actual_voxel_size": 0.001125,
+      "cache_format": ".bgeo.sc",
+      "frame_start": 31,
+      "frame_end": 60,
+      "frame_count": 30,
+      "pfs_processing_time_mm_ss_reported": "26:19",
+      "pfs_processing_seconds_reported": 1579,
+      "cache_total_gb_reported": 1.67,
+      "cache_frame_mb_range_reported": [
+        40.8,
+        70.5
+      ],
+      "cache_total_bytes_verified": 1794161168,
+      "cache_total_gib_verified": 1.670942798256874,
+      "cache_frame_bytes_range_verified": [
+        42841095,
+        74018060
+      ],
+      "cache_frame_mib_range_verified": [
+        40.856451988220215,
+        70.5891227722168
+      ],
+      "cache_sequence": "E:\\experiments\\Scene_4\\polygon_adt020\\adt020_f{f}.bgeo.sc",
+      "cache_files": [
+        {
+          "scene_frame": 31,
+          "bytes": 42841095
+        },
+        {
+          "scene_frame": 32,
+          "bytes": 44657073
+        },
+        {
+          "scene_frame": 33,
+          "bytes": 46676304
+        },
+        {
+          "scene_frame": 34,
+          "bytes": 47833283
+        },
+        {
+          "scene_frame": 35,
+          "bytes": 49447226
+        },
+        {
+          "scene_frame": 36,
+          "bytes": 51035479
+        },
+        {
+          "scene_frame": 37,
+          "bytes": 52503013
+        },
+        {
+          "scene_frame": 38,
+          "bytes": 54147138
+        },
+        {
+          "scene_frame": 39,
+          "bytes": 55229162
+        },
+        {
+          "scene_frame": 40,
+          "bytes": 56227827
+        },
+        {
+          "scene_frame": 41,
+          "bytes": 56861798
+        },
+        {
+          "scene_frame": 42,
+          "bytes": 57199944
+        },
+        {
+          "scene_frame": 43,
+          "bytes": 57970540
+        },
+        {
+          "scene_frame": 44,
+          "bytes": 58351712
+        },
+        {
+          "scene_frame": 45,
+          "bytes": 58621779
+        },
+        {
+          "scene_frame": 46,
+          "bytes": 58838880
+        },
+        {
+          "scene_frame": 47,
+          "bytes": 59706622
+        },
+        {
+          "scene_frame": 48,
+          "bytes": 60440431
+        },
+        {
+          "scene_frame": 49,
+          "bytes": 62205046
+        },
+        {
+          "scene_frame": 50,
+          "bytes": 63275597
+        },
+        {
+          "scene_frame": 51,
+          "bytes": 64736436
+        },
+        {
+          "scene_frame": 52,
+          "bytes": 66248098
+        },
+        {
+          "scene_frame": 53,
+          "bytes": 67802570
+        },
+        {
+          "scene_frame": 54,
+          "bytes": 69040430
+        },
+        {
+          "scene_frame": 55,
+          "bytes": 70261259
+        },
+        {
+          "scene_frame": 56,
+          "bytes": 70747114
+        },
+        {
+          "scene_frame": 57,
+          "bytes": 71312735
+        },
+        {
+          "scene_frame": 58,
+          "bytes": 72363688
+        },
+        {
+          "scene_frame": 59,
+          "bytes": 73560829
+        },
+        {
+          "scene_frame": 60,
+          "bytes": 74018060
+        }
+      ],
+      "whole_render_job_time_mm_ss_reported": "8:32",
+      "whole_render_job_seconds_reported": 512,
+      "geometry_count_frame": 60,
+      "polygon_primitives_reported": 5834574,
+      "polygon_points_reported": 5148091,
+      "active_voxels_reported": null,
+      "active_voxel_dimensions_reported": null,
+      "shared_geometry_with": null,
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null,
+      "processing_plus_render_seconds_reported": 2091,
+      "ray_bias": 0.001,
+      "measurement_source": "dataset/scene4_vs075_whitewater_continuous_20261121_results.json",
+      "record_role": "retained_polygon_candidate",
+      "polygon_small_bias_check_frames": [
+        31,
+        45,
+        60
+      ]
+    },
+    {
+      "variant_id": "D",
+      "representation": "Surface VDB",
+      "polygon_adaptivity": null,
+      "levelset_method": 0,
+      "voxel_scale": 0.75,
+      "particle_separation": 0.0015,
+      "actual_voxel_size": 0.001125,
+      "cache_format": ".bgeo.sc",
+      "frame_start": 31,
+      "frame_end": 60,
+      "frame_count": 30,
+      "pfs_processing_time_mm_ss_reported": "23:24",
+      "pfs_processing_seconds_reported": 1404,
+      "cache_total_gb_reported": 3.85,
+      "cache_frame_mb_range_reported": [
+        93.8,
+        161
+      ],
+      "cache_total_bytes_verified": 4135977223,
+      "cache_total_gib_verified": 3.851928955875337,
+      "cache_frame_bytes_range_verified": [
+        98434367,
+        169689505
+      ],
+      "cache_frame_mib_range_verified": [
+        93.87432765960693,
+        161.82852268218994
+      ],
+      "cache_sequence": "E:\\experiments\\Scene_4\\VDB\\vdb_f{f}.bgeo.sc",
+      "cache_files": [
+        {
+          "scene_frame": 31,
+          "bytes": 98434367
+        },
+        {
+          "scene_frame": 32,
+          "bytes": 103202172
+        },
+        {
+          "scene_frame": 33,
+          "bytes": 108271383
+        },
+        {
+          "scene_frame": 34,
+          "bytes": 111713055
+        },
+        {
+          "scene_frame": 35,
+          "bytes": 115396887
+        },
+        {
+          "scene_frame": 36,
+          "bytes": 119059538
+        },
+        {
+          "scene_frame": 37,
+          "bytes": 122308916
+        },
+        {
+          "scene_frame": 38,
+          "bytes": 125440878
+        },
+        {
+          "scene_frame": 39,
+          "bytes": 127088380
+        },
+        {
+          "scene_frame": 40,
+          "bytes": 127964747
+        },
+        {
+          "scene_frame": 41,
+          "bytes": 128896906
+        },
+        {
+          "scene_frame": 42,
+          "bytes": 130725247
+        },
+        {
+          "scene_frame": 43,
+          "bytes": 132744422
+        },
+        {
+          "scene_frame": 44,
+          "bytes": 133937770
+        },
+        {
+          "scene_frame": 45,
+          "bytes": 135330526
+        },
+        {
+          "scene_frame": 46,
+          "bytes": 136549324
+        },
+        {
+          "scene_frame": 47,
+          "bytes": 138687424
+        },
+        {
+          "scene_frame": 48,
+          "bytes": 141130490
+        },
+        {
+          "scene_frame": 49,
+          "bytes": 144380908
+        },
+        {
+          "scene_frame": 50,
+          "bytes": 146887975
+        },
+        {
+          "scene_frame": 51,
+          "bytes": 149837287
+        },
+        {
+          "scene_frame": 52,
+          "bytes": 153251846
+        },
+        {
+          "scene_frame": 53,
+          "bytes": 156051492
+        },
+        {
+          "scene_frame": 54,
+          "bytes": 158018086
+        },
+        {
+          "scene_frame": 55,
+          "bytes": 160213867
+        },
+        {
+          "scene_frame": 56,
+          "bytes": 162128135
+        },
+        {
+          "scene_frame": 57,
+          "bytes": 163803310
+        },
+        {
+          "scene_frame": 58,
+          "bytes": 166359936
+        },
+        {
+          "scene_frame": 59,
+          "bytes": 168472444
+        },
+        {
+          "scene_frame": 60,
+          "bytes": 169689505
+        }
+      ],
+      "whole_render_job_time_mm_ss_reported": "16:41",
+      "whole_render_job_seconds_reported": 1001,
+      "geometry_count_frame": 60,
+      "polygon_primitives_reported": null,
+      "polygon_points_reported": null,
+      "active_voxels_reported": 41180802,
+      "active_voxel_dimensions_reported": [
+        357,
+        1633,
+        1105
+      ],
+      "shared_geometry_with": null,
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null,
+      "processing_plus_render_seconds_reported": 2405,
+      "ray_bias": 0.001,
+      "measurement_source": "dataset/scene4_vs075_whitewater_continuous_20261121_results.json",
+      "record_role": "bias_diagnostic_baseline",
+      "polygon_small_bias_check_frames": []
+    },
+    {
+      "variant_id": "E",
+      "representation": "Surface VDB",
+      "polygon_adaptivity": null,
+      "levelset_method": 1,
+      "voxel_scale": 0.75,
+      "particle_separation": 0.0015,
+      "actual_voxel_size": 0.001125,
+      "cache_format": ".bgeo.sc",
+      "frame_start": 31,
+      "frame_end": 60,
+      "frame_count": 30,
+      "pfs_processing_time_mm_ss_reported": "23:24",
+      "pfs_processing_seconds_reported": 1404,
+      "cache_total_gb_reported": 3.85,
+      "cache_frame_mb_range_reported": [
+        93.8,
+        161
+      ],
+      "cache_total_bytes_verified": 4135977223,
+      "cache_total_gib_verified": 3.851928955875337,
+      "cache_frame_bytes_range_verified": [
+        98434367,
+        169689505
+      ],
+      "cache_frame_mib_range_verified": [
+        93.87432765960693,
+        161.82852268218994
+      ],
+      "cache_sequence": "E:\\experiments\\Scene_4\\VDB\\vdb_f{f}.bgeo.sc",
+      "cache_files": [
+        {
+          "scene_frame": 31,
+          "bytes": 98434367
+        },
+        {
+          "scene_frame": 32,
+          "bytes": 103202172
+        },
+        {
+          "scene_frame": 33,
+          "bytes": 108271383
+        },
+        {
+          "scene_frame": 34,
+          "bytes": 111713055
+        },
+        {
+          "scene_frame": 35,
+          "bytes": 115396887
+        },
+        {
+          "scene_frame": 36,
+          "bytes": 119059538
+        },
+        {
+          "scene_frame": 37,
+          "bytes": 122308916
+        },
+        {
+          "scene_frame": 38,
+          "bytes": 125440878
+        },
+        {
+          "scene_frame": 39,
+          "bytes": 127088380
+        },
+        {
+          "scene_frame": 40,
+          "bytes": 127964747
+        },
+        {
+          "scene_frame": 41,
+          "bytes": 128896906
+        },
+        {
+          "scene_frame": 42,
+          "bytes": 130725247
+        },
+        {
+          "scene_frame": 43,
+          "bytes": 132744422
+        },
+        {
+          "scene_frame": 44,
+          "bytes": 133937770
+        },
+        {
+          "scene_frame": 45,
+          "bytes": 135330526
+        },
+        {
+          "scene_frame": 46,
+          "bytes": 136549324
+        },
+        {
+          "scene_frame": 47,
+          "bytes": 138687424
+        },
+        {
+          "scene_frame": 48,
+          "bytes": 141130490
+        },
+        {
+          "scene_frame": 49,
+          "bytes": 144380908
+        },
+        {
+          "scene_frame": 50,
+          "bytes": 146887975
+        },
+        {
+          "scene_frame": 51,
+          "bytes": 149837287
+        },
+        {
+          "scene_frame": 52,
+          "bytes": 153251846
+        },
+        {
+          "scene_frame": 53,
+          "bytes": 156051492
+        },
+        {
+          "scene_frame": 54,
+          "bytes": 158018086
+        },
+        {
+          "scene_frame": 55,
+          "bytes": 160213867
+        },
+        {
+          "scene_frame": 56,
+          "bytes": 162128135
+        },
+        {
+          "scene_frame": 57,
+          "bytes": 163803310
+        },
+        {
+          "scene_frame": 58,
+          "bytes": 166359936
+        },
+        {
+          "scene_frame": 59,
+          "bytes": 168472444
+        },
+        {
+          "scene_frame": 60,
+          "bytes": 169689505
+        }
+      ],
+      "whole_render_job_time_mm_ss_reported": "20:26",
+      "whole_render_job_seconds_reported": 1226,
+      "geometry_count_frame": 60,
+      "polygon_primitives_reported": null,
+      "polygon_points_reported": null,
+      "active_voxels_reported": 41180802,
+      "active_voxel_dimensions_reported": [
+        357,
+        1633,
+        1105
+      ],
+      "shared_geometry_with": "D",
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null,
+      "processing_plus_render_seconds_reported": 2630,
+      "ray_bias": 0.001,
+      "measurement_source": "dataset/scene4_vs075_whitewater_continuous_20261121_results.json",
+      "record_role": "bias_diagnostic_baseline",
+      "polygon_small_bias_check_frames": []
+    },
+    {
+      "variant_id": "F",
+      "representation": "Surface VDB",
+      "polygon_adaptivity": null,
+      "levelset_method": 0,
+      "voxel_scale": 0.75,
+      "particle_separation": 0.0015,
+      "actual_voxel_size": 0.001125,
+      "cache_format": ".bgeo.sc",
+      "frame_start": 31,
+      "frame_end": 60,
+      "frame_count": 30,
+      "pfs_processing_time_mm_ss_reported": "23:24",
+      "pfs_processing_seconds_reported": 1404,
+      "cache_total_gb_reported": 3.85,
+      "cache_frame_mb_range_reported": [
+        93.8,
+        161
+      ],
+      "cache_total_bytes_verified": 4135977223,
+      "cache_total_gib_verified": 3.851928955875337,
+      "cache_frame_bytes_range_verified": [
+        98434367,
+        169689505
+      ],
+      "cache_frame_mib_range_verified": [
+        93.87432765960693,
+        161.82852268218994
+      ],
+      "cache_sequence": "E:\\experiments\\Scene_4\\VDB\\vdb_f{f}.bgeo.sc",
+      "cache_files": [
+        {
+          "scene_frame": 31,
+          "bytes": 98434367
+        },
+        {
+          "scene_frame": 32,
+          "bytes": 103202172
+        },
+        {
+          "scene_frame": 33,
+          "bytes": 108271383
+        },
+        {
+          "scene_frame": 34,
+          "bytes": 111713055
+        },
+        {
+          "scene_frame": 35,
+          "bytes": 115396887
+        },
+        {
+          "scene_frame": 36,
+          "bytes": 119059538
+        },
+        {
+          "scene_frame": 37,
+          "bytes": 122308916
+        },
+        {
+          "scene_frame": 38,
+          "bytes": 125440878
+        },
+        {
+          "scene_frame": 39,
+          "bytes": 127088380
+        },
+        {
+          "scene_frame": 40,
+          "bytes": 127964747
+        },
+        {
+          "scene_frame": 41,
+          "bytes": 128896906
+        },
+        {
+          "scene_frame": 42,
+          "bytes": 130725247
+        },
+        {
+          "scene_frame": 43,
+          "bytes": 132744422
+        },
+        {
+          "scene_frame": 44,
+          "bytes": 133937770
+        },
+        {
+          "scene_frame": 45,
+          "bytes": 135330526
+        },
+        {
+          "scene_frame": 46,
+          "bytes": 136549324
+        },
+        {
+          "scene_frame": 47,
+          "bytes": 138687424
+        },
+        {
+          "scene_frame": 48,
+          "bytes": 141130490
+        },
+        {
+          "scene_frame": 49,
+          "bytes": 144380908
+        },
+        {
+          "scene_frame": 50,
+          "bytes": 146887975
+        },
+        {
+          "scene_frame": 51,
+          "bytes": 149837287
+        },
+        {
+          "scene_frame": 52,
+          "bytes": 153251846
+        },
+        {
+          "scene_frame": 53,
+          "bytes": 156051492
+        },
+        {
+          "scene_frame": 54,
+          "bytes": 158018086
+        },
+        {
+          "scene_frame": 55,
+          "bytes": 160213867
+        },
+        {
+          "scene_frame": 56,
+          "bytes": 162128135
+        },
+        {
+          "scene_frame": 57,
+          "bytes": 163803310
+        },
+        {
+          "scene_frame": 58,
+          "bytes": 166359936
+        },
+        {
+          "scene_frame": 59,
+          "bytes": 168472444
+        },
+        {
+          "scene_frame": 60,
+          "bytes": 169689505
+        }
+      ],
+      "whole_render_job_time_mm_ss_reported": "18:35",
+      "whole_render_job_seconds_reported": 1115,
+      "geometry_count_frame": 60,
+      "polygon_primitives_reported": null,
+      "polygon_points_reported": null,
+      "active_voxels_reported": 41180802,
+      "active_voxel_dimensions_reported": [
+        357,
+        1633,
+        1105
+      ],
+      "shared_geometry_with": "D",
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null,
+      "processing_plus_render_seconds_reported": 2519,
+      "ray_bias": 1e-05,
+      "measurement_source": "dataset/scene4_vs075_whitewater_continuous_20261121_results.json",
+      "record_role": "corrected_vdb_candidate",
+      "polygon_small_bias_check_frames": [],
+      "render_time_source": "User-reported corrected render total for frames31-60.",
+      "geometry_cost_scope": "Reuses the original VDB cache and processing measurement; no new geometry generation implied."
+    },
+    {
+      "variant_id": "G",
+      "representation": "Surface VDB",
+      "polygon_adaptivity": null,
+      "levelset_method": 1,
+      "voxel_scale": 0.75,
+      "particle_separation": 0.0015,
+      "actual_voxel_size": 0.001125,
+      "cache_format": ".bgeo.sc",
+      "frame_start": 31,
+      "frame_end": 60,
+      "frame_count": 30,
+      "pfs_processing_time_mm_ss_reported": "23:24",
+      "pfs_processing_seconds_reported": 1404,
+      "cache_total_gb_reported": 3.85,
+      "cache_frame_mb_range_reported": [
+        93.8,
+        161
+      ],
+      "cache_total_bytes_verified": 4135977223,
+      "cache_total_gib_verified": 3.851928955875337,
+      "cache_frame_bytes_range_verified": [
+        98434367,
+        169689505
+      ],
+      "cache_frame_mib_range_verified": [
+        93.87432765960693,
+        161.82852268218994
+      ],
+      "cache_sequence": "E:\\experiments\\Scene_4\\VDB\\vdb_f{f}.bgeo.sc",
+      "cache_files": [
+        {
+          "scene_frame": 31,
+          "bytes": 98434367
+        },
+        {
+          "scene_frame": 32,
+          "bytes": 103202172
+        },
+        {
+          "scene_frame": 33,
+          "bytes": 108271383
+        },
+        {
+          "scene_frame": 34,
+          "bytes": 111713055
+        },
+        {
+          "scene_frame": 35,
+          "bytes": 115396887
+        },
+        {
+          "scene_frame": 36,
+          "bytes": 119059538
+        },
+        {
+          "scene_frame": 37,
+          "bytes": 122308916
+        },
+        {
+          "scene_frame": 38,
+          "bytes": 125440878
+        },
+        {
+          "scene_frame": 39,
+          "bytes": 127088380
+        },
+        {
+          "scene_frame": 40,
+          "bytes": 127964747
+        },
+        {
+          "scene_frame": 41,
+          "bytes": 128896906
+        },
+        {
+          "scene_frame": 42,
+          "bytes": 130725247
+        },
+        {
+          "scene_frame": 43,
+          "bytes": 132744422
+        },
+        {
+          "scene_frame": 44,
+          "bytes": 133937770
+        },
+        {
+          "scene_frame": 45,
+          "bytes": 135330526
+        },
+        {
+          "scene_frame": 46,
+          "bytes": 136549324
+        },
+        {
+          "scene_frame": 47,
+          "bytes": 138687424
+        },
+        {
+          "scene_frame": 48,
+          "bytes": 141130490
+        },
+        {
+          "scene_frame": 49,
+          "bytes": 144380908
+        },
+        {
+          "scene_frame": 50,
+          "bytes": 146887975
+        },
+        {
+          "scene_frame": 51,
+          "bytes": 149837287
+        },
+        {
+          "scene_frame": 52,
+          "bytes": 153251846
+        },
+        {
+          "scene_frame": 53,
+          "bytes": 156051492
+        },
+        {
+          "scene_frame": 54,
+          "bytes": 158018086
+        },
+        {
+          "scene_frame": 55,
+          "bytes": 160213867
+        },
+        {
+          "scene_frame": 56,
+          "bytes": 162128135
+        },
+        {
+          "scene_frame": 57,
+          "bytes": 163803310
+        },
+        {
+          "scene_frame": 58,
+          "bytes": 166359936
+        },
+        {
+          "scene_frame": 59,
+          "bytes": 168472444
+        },
+        {
+          "scene_frame": 60,
+          "bytes": 169689505
+        }
+      ],
+      "whole_render_job_time_mm_ss_reported": "22:42",
+      "whole_render_job_seconds_reported": 1362,
+      "geometry_count_frame": 60,
+      "polygon_primitives_reported": null,
+      "polygon_points_reported": null,
+      "active_voxels_reported": 41180802,
+      "active_voxel_dimensions_reported": [
+        357,
+        1633,
+        1105
+      ],
+      "shared_geometry_with": "D",
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null,
+      "processing_plus_render_seconds_reported": 2766,
+      "ray_bias": 1e-05,
+      "measurement_source": "dataset/scene4_vs075_whitewater_continuous_20261121_results.json",
+      "record_role": "corrected_vdb_candidate",
+      "polygon_small_bias_check_frames": [],
+      "render_time_source": "User-reported corrected render total for frames31-60.",
+      "geometry_cost_scope": "Reuses the original VDB cache and processing measurement; no new geometry generation implied."
+    }
+  ],
+  "provenance": {
+    "extension_of": "dataset/scene4_vs075_whitewater_continuous_20261121_results.json",
+    "group_identity": "A-E retain their old identities. F=VDBm0 bias1e-5; G=VDBm1 bias1e-5. D/E are retained as bias diagnostics.",
+    "timing": "Reported mm:ss converted to seconds. F/G are new30-frame rendering totals; geometry costs are inherited shared-cache measurements.",
+    "geometry": "D/E/F/G share exactly one VDB cache; do not add their cache or processing costs together.",
+    "polygon_scope": "A/B/C whole videos remain at bias.001 with automatic bias enabled. Their supplied frames31/45/60 at1e-5 are checked separately; no full Polygon rerender at a common bias is claimed.",
+    "method": "KARMA_LEVELSET_METHOD identity is user-supplied and identified by filenames; method is not stored in cached geometry.",
+    "memory": "No formal peak RAM/VRAM measurement added; disk cache is not runtime memory.",
+    "time_sums": "Processing+render is an arithmetic sum of reported stage timings for31-60, not a separately measured production wall clock.",
+    "future_resolution_labels": "The old template reserved F/G for scale.50. F/G now mean bias corrections; use VS050_P/VS050_V/VS100_P/VS100_V for unperformed resolution experiments."
+  },
+  "corrected_render_metadata_checks": [
+    {
+      "variant": "F",
+      "frame": 31,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f31.exr",
+      "bytes": 2395580,
+      "mtime_ns": 1795243723685639300,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 32,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f32.exr",
+      "bytes": 2462038,
+      "mtime_ns": 1795243751496311700,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 33,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f33.exr",
+      "bytes": 2531573,
+      "mtime_ns": 1795243779995060400,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 34,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f34.exr",
+      "bytes": 2559919,
+      "mtime_ns": 1795243809449836800,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 35,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f35.exr",
+      "bytes": 2596533,
+      "mtime_ns": 1795243840057978200,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 36,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f36.exr",
+      "bytes": 2626905,
+      "mtime_ns": 1795243871695930600,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 37,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f37.exr",
+      "bytes": 2651168,
+      "mtime_ns": 1795243904008371700,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 38,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f38.exr",
+      "bytes": 2675345,
+      "mtime_ns": 1795243937405675500,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 39,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f39.exr",
+      "bytes": 2677196,
+      "mtime_ns": 1795243971312398600,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 40,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f40.exr",
+      "bytes": 2685193,
+      "mtime_ns": 1795244005853629000,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 41,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f41.exr",
+      "bytes": 2669299,
+      "mtime_ns": 1795244040825287200,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 42,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f42.exr",
+      "bytes": 2661696,
+      "mtime_ns": 1795244076105903800,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 43,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f43.exr",
+      "bytes": 2688045,
+      "mtime_ns": 1795244111960168000,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 44,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f44.exr",
+      "bytes": 2681936,
+      "mtime_ns": 1795244147894788400,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 45,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f45.exr",
+      "bytes": 2715200,
+      "mtime_ns": 1795244184405717900,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 46,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f46.exr",
+      "bytes": 2727867,
+      "mtime_ns": 1795244221381100500,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 47,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f47.exr",
+      "bytes": 2754131,
+      "mtime_ns": 1795244258887589800,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 48,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f48.exr",
+      "bytes": 2782837,
+      "mtime_ns": 1795244297207063500,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 49,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f49.exr",
+      "bytes": 2789357,
+      "mtime_ns": 1795244336388582400,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 50,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f50.exr",
+      "bytes": 2775878,
+      "mtime_ns": 1795244376093852400,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 51,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f51.exr",
+      "bytes": 2805328,
+      "mtime_ns": 1795244416716842200,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 52,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f52.exr",
+      "bytes": 2852902,
+      "mtime_ns": 1795244458662035800,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 53,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f53.exr",
+      "bytes": 2874896,
+      "mtime_ns": 1795244501140947100,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 54,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f54.exr",
+      "bytes": 2882568,
+      "mtime_ns": 1795244544328818900,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 55,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f55.exr",
+      "bytes": 2873767,
+      "mtime_ns": 1795244587799875200,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 56,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f56.exr",
+      "bytes": 2887728,
+      "mtime_ns": 1795244631795819700,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 57,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f57.exr",
+      "bytes": 2898758,
+      "mtime_ns": 1795244676165556600,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 58,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f58.exr",
+      "bytes": 2934153,
+      "mtime_ns": 1795244721664517600,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 59,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f59.exr",
+      "bytes": 2961949,
+      "mtime_ns": 1795244767317416500,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "F",
+      "frame": 60,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m0_unbiased_f60.exr",
+      "bytes": 2967236,
+      "mtime_ns": 1795244813310105900,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 31,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f31.exr",
+      "bytes": 2385854,
+      "mtime_ns": 1795245041852834100,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 32,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f32.exr",
+      "bytes": 2449801,
+      "mtime_ns": 1795245074961951800,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 33,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f33.exr",
+      "bytes": 2519870,
+      "mtime_ns": 1795245108930555700,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 34,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f34.exr",
+      "bytes": 2551031,
+      "mtime_ns": 1795245144006215500,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 35,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f35.exr",
+      "bytes": 2586684,
+      "mtime_ns": 1795245180456606600,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 36,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f36.exr",
+      "bytes": 2621020,
+      "mtime_ns": 1795245218671556400,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 37,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f37.exr",
+      "bytes": 2643691,
+      "mtime_ns": 1795245257821778200,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 38,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f38.exr",
+      "bytes": 2665942,
+      "mtime_ns": 1795245298062443900,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 39,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f39.exr",
+      "bytes": 2672369,
+      "mtime_ns": 1795245339130269500,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 40,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f40.exr",
+      "bytes": 2680292,
+      "mtime_ns": 1795245380912954600,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 41,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f41.exr",
+      "bytes": 2664626,
+      "mtime_ns": 1795245423301290200,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 42,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f42.exr",
+      "bytes": 2655836,
+      "mtime_ns": 1795245466080249300,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 43,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f43.exr",
+      "bytes": 2682329,
+      "mtime_ns": 1795245509730268600,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 44,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f44.exr",
+      "bytes": 2677100,
+      "mtime_ns": 1795245553587828100,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 45,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f45.exr",
+      "bytes": 2709438,
+      "mtime_ns": 1795245597364119400,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 46,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f46.exr",
+      "bytes": 2724936,
+      "mtime_ns": 1795245642448532200,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 47,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f47.exr",
+      "bytes": 2747405,
+      "mtime_ns": 1795245688115464300,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 48,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f48.exr",
+      "bytes": 2778257,
+      "mtime_ns": 1795245734804173300,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 49,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f49.exr",
+      "bytes": 2788478,
+      "mtime_ns": 1795245782880818100,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 50,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f50.exr",
+      "bytes": 2772029,
+      "mtime_ns": 1795245831609477500,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 51,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f51.exr",
+      "bytes": 2802492,
+      "mtime_ns": 1795245881651950400,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 52,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f52.exr",
+      "bytes": 2849766,
+      "mtime_ns": 1795245933664081400,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 53,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f53.exr",
+      "bytes": 2870598,
+      "mtime_ns": 1795245986246457300,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 54,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f54.exr",
+      "bytes": 2879220,
+      "mtime_ns": 1795246039634849300,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 55,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f55.exr",
+      "bytes": 2873518,
+      "mtime_ns": 1795246093234338500,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 56,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f56.exr",
+      "bytes": 2885261,
+      "mtime_ns": 1795246147485458500,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 57,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f57.exr",
+      "bytes": 2898570,
+      "mtime_ns": 1795246202594804200,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 58,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f58.exr",
+      "bytes": 2933452,
+      "mtime_ns": 1795246258732551500,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 59,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f59.exr",
+      "bytes": 2959657,
+      "mtime_ns": 1795246315525140600,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    },
+    {
+      "variant": "G",
+      "frame": 60,
+      "path": "E:\\experiments\\Scene_4\\RENDER_RESULT\\VDB_m1_unbiased_f60.exr",
+      "bytes": 2965073,
+      "mtime_ns": 1795246372638751300,
+      "ray_bias": 9.999999747378752e-06,
+      "automatic_ray_bias": true,
+      "samples": 64,
+      "global_setting_differences_from_old": {
+        "raybias": [
+          0.0010000000474974513,
+          9.999999747378752e-06
+        ]
+      },
+      "camera_matrix_unchanged": true,
+      "camera": "/cameras/cam_4_overview",
+      "software": "Karma (xpu) 21.0.440",
+      "optix_participated": true,
+      "device_errors": [
+        "",
+        ""
+      ]
+    }
+  ],
+  "analysis_report": "analysis/scene4_v075_bias_corrected_20261121/REPORT.md",
+  "interactive_viewer": "analysis/scene4_v075_bias_corrected_20261121/viewer.html",
+  "experiment_txt": "deliverables/SCENE4_EXPERIMENT_RECORD_FG_20261121.txt"
+}

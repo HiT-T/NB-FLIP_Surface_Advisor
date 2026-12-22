@@ -1,0 +1,7 @@
+scene_id,experiment,frame_start,frame_end,output_mode,voxel_scale,particle_separation,polygon_adaptivity,reconstruction_seconds,cache_mb_reported,render_seconds,geometry_frame,primitive_count,point_count,active_voxels,vdb_resolution,source
+S01,experiment_3,30,40,polygon,0.75,0.04,0.005,83,355,343,35,530433,503818,,,user_reported_scene1_experiment3
+S01,experiment_3,30,40,vdb,0.75,0.04,,83,540,566,35,,,4883148,395x256x663,user_reported_scene1_experiment3
+S01,experiment_3,30,40,polygon,1.0,0.04,0.005,57,195,308,35,294122,279828,,,user_reported_scene1_experiment3
+S01,experiment_3,30,40,vdb,1.0,0.04,,57,298,519,35,,,2699715,299x194x499,user_reported_scene1_experiment3
+S01,experiment_3,30,40,polygon,1.25,0.04,0.005,45,97.3,280,35,149001,140952,,,user_reported_scene1_experiment3
+S01,experiment_3,30,40,vdb,1.25,0.04,,46,182,458,35,,,1647909,241x157x401,user_reported_scene1_experiment3
